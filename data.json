@@ -265,7 +265,12 @@
       "shortInterestPct": 1.08,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 69
     },
     {
       "ticker": "TLS",
@@ -526,13 +531,18 @@
       "shortInterestPct": 1.22,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 68
     },
     {
       "ticker": "XRO",
       "name": "XRO",
       "price": 78.33,
-      "opp": 68,
+      "opp": 69,
       "edge": "UNDER-NOTICED",
       "quality": 41,
       "valuation": 39,
@@ -742,7 +752,36 @@
       "shortInterestPct": 2.66,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [
+        {
+          "theme": "RATE EASING",
+          "score": 15,
+          "direction": "POSITIVE",
+          "weight": 0.3,
+          "headlines": [
+            {
+              "title": "A Lever on Rate Cuts: Betashares Geared Long Australian Government Bond Fund (ASX:GGAB) - Kalkine",
+              "source": "Kalkine",
+              "signal": 2
+            },
+            {
+              "title": "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts - Realtor.com",
+              "source": "Realtor.com",
+              "signal": 2
+            },
+            {
+              "title": "Rate cuts may fail to revive credit, hurt small savers - The Financial Express",
+              "source": "The Financial Express",
+              "signal": 2
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 68,
+      "globalTrendScore": 15,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "CPU",
@@ -932,13 +971,18 @@
       "shortInterestPct": 0.84,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "LOW / SUPPORTIVE",
-      "shortAdjustment": 2
+      "shortAdjustment": 2,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 69
     },
     {
       "ticker": "STO",
       "name": "STO",
       "price": 10.1,
-      "opp": 69,
+      "opp": 68,
       "edge": "INFLECTING",
       "quality": 55,
       "valuation": 62,
@@ -1146,7 +1190,36 @@
       "shortInterestPct": 0.97,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "LOW / SUPPORTIVE",
-      "shortAdjustment": 2
+      "shortAdjustment": 2,
+      "globalThemes": [
+        {
+          "theme": "OIL / ENERGY",
+          "score": -10,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Oil Falls as Supply Recovery Outweighs Attacks - Rigzone",
+              "source": "Rigzone",
+              "signal": -2
+            },
+            {
+              "title": "European Natural Gas Prices Fall 3.5% Amid Global Supply Surplus Forecasts and Iranian Dialogue Signals - Yahoo Finance UK",
+              "source": "Yahoo Finance UK",
+              "signal": -2
+            },
+            {
+              "title": "Oil Prices Fall 1.2% as Supply Glut Outlook Offsets Middle East Risks - Realnews Magazine",
+              "source": "Realnews Magazine",
+              "signal": -2
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 69,
+      "globalTrendScore": -10,
+      "globalTrendAdjustment": -1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "DMP",
@@ -1358,7 +1431,12 @@
       "shortInterestPct": 7.53,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "ELEVATED / BEARISH",
-      "shortAdjustment": -4
+      "shortAdjustment": -4,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 63
     },
     {
       "ticker": "ALL",
@@ -1579,7 +1657,12 @@
       "shortInterestPct": 0.97,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "LOW / SUPPORTIVE",
-      "shortAdjustment": 2
+      "shortAdjustment": 2,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 68
     },
     {
       "ticker": "JHX",
@@ -1865,7 +1948,12 @@
       "shortInterestPct": 3.83,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 66
     },
     {
       "ticker": "CSL",
@@ -2093,7 +2181,12 @@
       "shortInterestPct": 0.71,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "LOW / SUPPORTIVE",
-      "shortAdjustment": 2
+      "shortAdjustment": 2,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 65
     },
     {
       "ticker": "SUN",
@@ -2320,7 +2413,12 @@
       "shortInterestPct": 1.63,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 63
     },
     {
       "ticker": "SHL",
@@ -2519,7 +2617,12 @@
       "shortInterestPct": 1.11,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 62
     },
     {
       "ticker": "QBE",
@@ -2719,7 +2822,12 @@
       "shortInterestPct": 0.38,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "LOW / SUPPORTIVE",
-      "shortAdjustment": 2
+      "shortAdjustment": 2,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 63
     },
     {
       "ticker": "IAG",
@@ -2901,13 +3009,18 @@
       "shortInterestPct": 2.19,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 61
     },
     {
       "ticker": "DTL",
       "name": "DTL",
       "price": 15.89,
-      "opp": 61,
+      "opp": 63,
       "edge": "WATCH",
       "quality": 50,
       "valuation": 24,
@@ -3104,7 +3217,36 @@
       "shortInterestPct": 2.41,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 21,
+          "direction": "POSITIVE",
+          "weight": 0.65,
+          "headlines": [
+            {
+              "title": "AI Boom Fuels $1.8 Trillion Data Center Financing as Electricity Demand Doubles - CarbonCredits.com",
+              "source": "CarbonCredits.com",
+              "signal": 2
+            },
+            {
+              "title": "Indonesia targets US$20B in data centre investment as capacity tops 3 GW by 2030 - Indonesia Business Post",
+              "source": "Indonesia Business Post",
+              "signal": 2
+            },
+            {
+              "title": "Rhodium maps China's data centre surge in Southeast Asia - Certified Strategic",
+              "source": "Certified Strategic",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 61,
+      "globalTrendScore": 21,
+      "globalTrendAdjustment": 2,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "ANZ",
@@ -3303,7 +3445,12 @@
       "shortInterestPct": 1.94,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 60
     },
     {
       "ticker": "ASX",
@@ -3512,7 +3659,12 @@
       "shortInterestPct": 5.49,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "ELEVATED / BEARISH",
-      "shortAdjustment": -4
+      "shortAdjustment": -4,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 56
     },
     {
       "ticker": "MPL",
@@ -3705,7 +3857,12 @@
       "shortInterestPct": 3.75,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 60
     },
     {
       "ticker": "RMD",
@@ -3900,13 +4057,18 @@
       "shortInterestPct": 0.77,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "LOW / SUPPORTIVE",
-      "shortAdjustment": 2
+      "shortAdjustment": 2,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 61
     },
     {
       "ticker": "ORG",
       "name": "ORG",
       "price": 12.86,
-      "opp": 61,
+      "opp": 60,
       "edge": "WATCH",
       "quality": 65,
       "valuation": 54,
@@ -4104,7 +4266,36 @@
       "shortInterestPct": 0.97,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "LOW / SUPPORTIVE",
-      "shortAdjustment": 2
+      "shortAdjustment": 2,
+      "globalThemes": [
+        {
+          "theme": "OIL / ENERGY",
+          "score": -10,
+          "direction": "NEUTRAL",
+          "weight": 0.4,
+          "headlines": [
+            {
+              "title": "Oil Falls as Supply Recovery Outweighs Attacks - Rigzone",
+              "source": "Rigzone",
+              "signal": -2
+            },
+            {
+              "title": "European Natural Gas Prices Fall 3.5% Amid Global Supply Surplus Forecasts and Iranian Dialogue Signals - Yahoo Finance UK",
+              "source": "Yahoo Finance UK",
+              "signal": -2
+            },
+            {
+              "title": "Oil Prices Fall 1.2% as Supply Glut Outlook Offsets Middle East Risks - Realnews Magazine",
+              "source": "Realnews Magazine",
+              "signal": -2
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 61,
+      "globalTrendScore": -10,
+      "globalTrendAdjustment": -1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "APA",
@@ -4318,7 +4509,12 @@
       "shortInterestPct": 1.28,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 59
     },
     {
       "ticker": "PME",
@@ -4524,13 +4720,18 @@
       "shortInterestPct": 4.06,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 59
     },
     {
       "ticker": "S32",
       "name": "S32",
       "price": 4.54,
-      "opp": 58,
+      "opp": 59,
       "edge": "UNDER-NOTICED",
       "quality": 42,
       "valuation": 54,
@@ -4771,7 +4972,36 @@
       "shortInterestPct": 3.26,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [
+        {
+          "theme": "COPPER",
+          "score": 8,
+          "direction": "NEUTRAL",
+          "weight": 0.4,
+          "headlines": [
+            {
+              "title": "Copper price falls to one-week low as AI fears return to equities - Mining.com",
+              "source": "Mining.com",
+              "signal": -2
+            },
+            {
+              "title": "Supply Shortage Drives China\u2019s Copper Anode RCs to Record Low - Shanghai Metals Market",
+              "source": "Shanghai Metals Market",
+              "signal": 2
+            },
+            {
+              "title": "[Brokerage Focus] Everbright Securities: Tight Supply-Demand Imbalance Persists; Bullish on Copper Price Rebound - Moomoo",
+              "source": "Moomoo",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 58,
+      "globalTrendScore": 8,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "AMC",
@@ -4971,7 +5201,12 @@
       "shortInterestPct": 1.34,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 58
     },
     {
       "ticker": "TWE",
@@ -5167,7 +5402,12 @@
       "shortInterestPct": 8.31,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "HIGH / BEARISH",
-      "shortAdjustment": -8
+      "shortAdjustment": -8,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 50
     },
     {
       "ticker": "WOR",
@@ -5371,7 +5611,12 @@
       "shortInterestPct": 1.95,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 58
     },
     {
       "ticker": "AIA",
@@ -5566,7 +5811,12 @@
       "shortInterestPct": 1.19,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 58
     },
     {
       "ticker": "CBA",
@@ -5782,7 +6032,12 @@
       "shortInterestPct": 2.87,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 57
     },
     {
       "ticker": "TCL",
@@ -6033,7 +6288,12 @@
       "shortInterestPct": 3.0,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 57
     },
     {
       "ticker": "WBC",
@@ -6214,7 +6474,12 @@
       "shortInterestPct": 2.81,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 55
     },
     {
       "ticker": "WOW",
@@ -6420,13 +6685,18 @@
       "shortInterestPct": 1.83,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 55
     },
     {
       "ticker": "WDS",
       "name": "WDS",
       "price": 34.13,
-      "opp": 55,
+      "opp": 54,
       "edge": "WATCH",
       "quality": 55,
       "valuation": 60,
@@ -6638,7 +6908,36 @@
       "shortInterestPct": 3.06,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [
+        {
+          "theme": "OIL / ENERGY",
+          "score": -10,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Oil Falls as Supply Recovery Outweighs Attacks - Rigzone",
+              "source": "Rigzone",
+              "signal": -2
+            },
+            {
+              "title": "European Natural Gas Prices Fall 3.5% Amid Global Supply Surplus Forecasts and Iranian Dialogue Signals - Yahoo Finance UK",
+              "source": "Yahoo Finance UK",
+              "signal": -2
+            },
+            {
+              "title": "Oil Prices Fall 1.2% as Supply Glut Outlook Offsets Middle East Risks - Realnews Magazine",
+              "source": "Realnews Magazine",
+              "signal": -2
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 55,
+      "globalTrendScore": -10,
+      "globalTrendAdjustment": -1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "NEC",
@@ -6873,7 +7172,12 @@
       "shortInterestPct": 4.66,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 52
     },
     {
       "ticker": "MQG",
@@ -7089,13 +7393,18 @@
       "shortInterestPct": 0.75,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "LOW / SUPPORTIVE",
-      "shortAdjustment": 2
+      "shortAdjustment": 2,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 53
     },
     {
       "ticker": "CAR",
       "name": "CAR",
       "price": 25.59,
-      "opp": 47,
+      "opp": 48,
       "edge": "WATCH",
       "quality": 58,
       "valuation": 54,
@@ -7292,7 +7601,36 @@
       "shortInterestPct": 6.19,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "ELEVATED / BEARISH",
-      "shortAdjustment": -4
+      "shortAdjustment": -4,
+      "globalThemes": [
+        {
+          "theme": "RATE EASING",
+          "score": 15,
+          "direction": "POSITIVE",
+          "weight": 0.2,
+          "headlines": [
+            {
+              "title": "A Lever on Rate Cuts: Betashares Geared Long Australian Government Bond Fund (ASX:GGAB) - Kalkine",
+              "source": "Kalkine",
+              "signal": 2
+            },
+            {
+              "title": "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts - Realtor.com",
+              "source": "Realtor.com",
+              "signal": 2
+            },
+            {
+              "title": "Rate cuts may fail to revive credit, hurt small savers - The Financial Express",
+              "source": "The Financial Express",
+              "signal": 2
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 47,
+      "globalTrendScore": 15,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "ALD",
@@ -7506,13 +7844,18 @@
       "shortInterestPct": 3.59,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 51
     },
     {
       "ticker": "LYC",
       "name": "LYC",
       "price": 14.29,
-      "opp": 39,
+      "opp": 40,
       "edge": "WATCH",
       "quality": 24,
       "valuation": 55,
@@ -7757,7 +8100,36 @@
       "shortInterestPct": 16.23,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "VERY HIGH / BEARISH",
-      "shortAdjustment": -12
+      "shortAdjustment": -12,
+      "globalThemes": [
+        {
+          "theme": "RARE EARTHS",
+          "score": 10,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Australia faces uphill battle to loosen China's critical minerals grip - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+              "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+              "signal": 1
+            },
+            {
+              "title": "US to Allow Chinese Critical Minerals Despite Trump Ban - Bloomberg.com",
+              "source": "Bloomberg.com",
+              "signal": 1
+            },
+            {
+              "title": "Greenland Mines: Widening Rare Earth Supply Deficit and Rising Global Supply Risks Underscore Strategic Importance of Sarfartoq - InvestorNews",
+              "source": "InvestorNews",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 39,
+      "globalTrendScore": 10,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "BHP",
@@ -7965,7 +8337,59 @@
       "shortInterestPct": 1.61,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [
+        {
+          "theme": "COPPER",
+          "score": 8,
+          "direction": "NEUTRAL",
+          "weight": 0.6,
+          "headlines": [
+            {
+              "title": "Copper price falls to one-week low as AI fears return to equities - Mining.com",
+              "source": "Mining.com",
+              "signal": -2
+            },
+            {
+              "title": "Supply Shortage Drives China\u2019s Copper Anode RCs to Record Low - Shanghai Metals Market",
+              "source": "Shanghai Metals Market",
+              "signal": 2
+            },
+            {
+              "title": "[Brokerage Focus] Everbright Securities: Tight Supply-Demand Imbalance Persists; Bullish on Copper Price Rebound - Moomoo",
+              "source": "Moomoo",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "CHINA / IRON ORE",
+          "score": 0,
+          "direction": "NEUTRAL",
+          "weight": 0.7,
+          "headlines": [
+            {
+              "title": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall - CommBank",
+              "source": "CommBank",
+              "signal": -1
+            },
+            {
+              "title": "The ASX 200 Materials Index (ASX:XMJ) Leads Again as Miners Rally - Kalkine Media",
+              "source": "Kalkine Media",
+              "signal": 1
+            },
+            {
+              "title": "[SMM Analysis] Steel Industry Struggles: High Costs and Weak Demand Squeeze Profits - Shanghai Metals Market",
+              "source": "Shanghai Metals Market",
+              "signal": 0
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 50,
+      "globalTrendScore": 4,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "NAB",
@@ -8173,7 +8597,12 @@
       "shortInterestPct": 2.58,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 50
     },
     {
       "ticker": "WES",
@@ -8383,13 +8812,18 @@
       "shortInterestPct": 2.0,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 50
     },
     {
       "ticker": "REA",
       "name": "REA",
       "price": 160.56,
-      "opp": 50,
+      "opp": 51,
       "edge": "WATCH",
       "quality": 52,
       "valuation": 39,
@@ -8565,7 +8999,36 @@
       "shortInterestPct": 2.45,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [
+        {
+          "theme": "RATE EASING",
+          "score": 15,
+          "direction": "POSITIVE",
+          "weight": 0.35,
+          "headlines": [
+            {
+              "title": "A Lever on Rate Cuts: Betashares Geared Long Australian Government Bond Fund (ASX:GGAB) - Kalkine",
+              "source": "Kalkine",
+              "signal": 2
+            },
+            {
+              "title": "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts - Realtor.com",
+              "source": "Realtor.com",
+              "signal": 2
+            },
+            {
+              "title": "Rate cuts may fail to revive credit, hurt small savers - The Financial Express",
+              "source": "The Financial Express",
+              "signal": 2
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 50,
+      "globalTrendScore": 15,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "RIO",
@@ -8822,7 +9285,59 @@
       "shortInterestPct": 9.3,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "HIGH / BEARISH",
-      "shortAdjustment": -8
+      "shortAdjustment": -8,
+      "globalThemes": [
+        {
+          "theme": "COPPER",
+          "score": 8,
+          "direction": "NEUTRAL",
+          "weight": 0.4,
+          "headlines": [
+            {
+              "title": "Copper price falls to one-week low as AI fears return to equities - Mining.com",
+              "source": "Mining.com",
+              "signal": -2
+            },
+            {
+              "title": "Supply Shortage Drives China\u2019s Copper Anode RCs to Record Low - Shanghai Metals Market",
+              "source": "Shanghai Metals Market",
+              "signal": 2
+            },
+            {
+              "title": "[Brokerage Focus] Everbright Securities: Tight Supply-Demand Imbalance Persists; Bullish on Copper Price Rebound - Moomoo",
+              "source": "Moomoo",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "CHINA / IRON ORE",
+          "score": 0,
+          "direction": "NEUTRAL",
+          "weight": 0.85,
+          "headlines": [
+            {
+              "title": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall - CommBank",
+              "source": "CommBank",
+              "signal": -1
+            },
+            {
+              "title": "The ASX 200 Materials Index (ASX:XMJ) Leads Again as Miners Rally - Kalkine Media",
+              "source": "Kalkine Media",
+              "signal": 1
+            },
+            {
+              "title": "[SMM Analysis] Steel Industry Struggles: High Costs and Weak Demand Squeeze Profits - Shanghai Metals Market",
+              "source": "Shanghai Metals Market",
+              "signal": 0
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 41,
+      "globalTrendScore": 3,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "COL",
@@ -8966,13 +9481,18 @@
       "shortInterestPct": 1.98,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 49
     },
     {
       "ticker": "GOLD",
       "name": "GOLD",
       "price": 52.32,
-      "opp": 49,
+      "opp": 50,
       "edge": "WATCH",
       "quality": 57,
       "valuation": 50,
@@ -9067,7 +9587,36 @@
       "shortInterestPct": null,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "N/A",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [
+        {
+          "theme": "GOLD",
+          "score": 8,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "International Gold Prices Rise for Third Straight Session to Reclaim $3,800; Poland's Central Bank 1,000-Ton Gold Purchase Plan Reinforces Long-Term Support - BigGo Finance",
+              "source": "BigGo Finance",
+              "signal": 2
+            },
+            {
+              "title": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says \u2018Buy\u2019 Before Prices Climb Higher - TradingView",
+              "source": "TradingView",
+              "signal": 1
+            },
+            {
+              "title": "Gold Climbs: Bullion's Push Toward Record Territory Puts the Perth Mint Gold ETF (ASX:PMGOLD) in Focus - Kalkine Media",
+              "source": "Kalkine Media",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 49,
+      "globalTrendScore": 8,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "GMG",
@@ -9203,7 +9752,12 @@
       "shortInterestPct": 1.68,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 48
     },
     {
       "ticker": "SEK",
@@ -9352,7 +9906,12 @@
       "shortInterestPct": 0.77,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "LOW / SUPPORTIVE",
-      "shortAdjustment": 2
+      "shortAdjustment": 2,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 50
     },
     {
       "ticker": "FMG",
@@ -9477,7 +10036,36 @@
       "shortInterestPct": 3.73,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [
+        {
+          "theme": "CHINA / IRON ORE",
+          "score": 0,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall - CommBank",
+              "source": "CommBank",
+              "signal": -1
+            },
+            {
+              "title": "The ASX 200 Materials Index (ASX:XMJ) Leads Again as Miners Rally - Kalkine Media",
+              "source": "Kalkine Media",
+              "signal": 1
+            },
+            {
+              "title": "[SMM Analysis] Steel Industry Struggles: High Costs and Weak Demand Squeeze Profits - Shanghai Metals Market",
+              "source": "Shanghai Metals Market",
+              "signal": 0
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 45,
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "ETPMAG",
@@ -9578,13 +10166,18 @@
       "shortInterestPct": null,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "N/A",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 43
     },
     {
       "ticker": "DRO",
       "name": "DRO",
       "price": 1.29,
-      "opp": 29,
+      "opp": 30,
       "edge": "WATCH",
       "quality": 2,
       "valuation": 12,
@@ -9792,7 +10385,59 @@
       "shortInterestPct": 15.12,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "VERY HIGH / BEARISH",
-      "shortAdjustment": -12
+      "shortAdjustment": -12,
+      "globalThemes": [
+        {
+          "theme": "DEFENCE",
+          "score": 11,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Global Space Defence Spending Reaches $71.8 Billion: What the Build-Up Means for the Gulf - defensearabia.com",
+              "source": "defensearabia.com",
+              "signal": 1
+            },
+            {
+              "title": "SIPRI puts China\u2019s defense spending at 1.35 times the official budget - Envanter Medya",
+              "source": "Envanter Medya",
+              "signal": 1
+            },
+            {
+              "title": "Australia Shields Defence Budget as Military Spending Rises - www.suaralandak.co.id",
+              "source": "www.suaralandak.co.id",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 21,
+          "direction": "POSITIVE",
+          "weight": 0.2,
+          "headlines": [
+            {
+              "title": "AI Boom Fuels $1.8 Trillion Data Center Financing as Electricity Demand Doubles - CarbonCredits.com",
+              "source": "CarbonCredits.com",
+              "signal": 2
+            },
+            {
+              "title": "Indonesia targets US$20B in data centre investment as capacity tops 3 GW by 2030 - Indonesia Business Post",
+              "source": "Indonesia Business Post",
+              "signal": 2
+            },
+            {
+              "title": "Rhodium maps China's data centre surge in Southeast Asia - Certified Strategic",
+              "source": "Certified Strategic",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 29,
+      "globalTrendScore": 13,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "ZIP",
@@ -9966,7 +10611,12 @@
       "shortInterestPct": 5.51,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "ELEVATED / BEARISH",
-      "shortAdjustment": -4
+      "shortAdjustment": -4,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 35
     },
     {
       "ticker": "BRN",
@@ -10100,7 +10750,12 @@
       "shortInterestPct": 1.15,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 38
     },
     {
       "ticker": "MIN",
@@ -10324,13 +10979,65 @@
       "shortInterestPct": 6.6,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "ELEVATED / BEARISH",
-      "shortAdjustment": -4
+      "shortAdjustment": -4,
+      "globalThemes": [
+        {
+          "theme": "LITHIUM",
+          "score": 9,
+          "direction": "NEUTRAL",
+          "weight": 0.75,
+          "headlines": [
+            {
+              "title": "Polypropylene Separator Film Market To 2035: EV Battery Demand Supports 8\u201312% CAGR - News and Statistics - IndexBox",
+              "source": "IndexBox",
+              "signal": 2
+            },
+            {
+              "title": "Solidion Wins Silane-Free Silicon Anode Patent, EV Range Could Rise 40% - BigGo Finance",
+              "source": "BigGo Finance",
+              "signal": 1
+            },
+            {
+              "title": "DHL expands battery logistics network in India amid rising EV demand - Breakbulk.News",
+              "source": "Breakbulk.News",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "CHINA / IRON ORE",
+          "score": 0,
+          "direction": "NEUTRAL",
+          "weight": 0.55,
+          "headlines": [
+            {
+              "title": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall - CommBank",
+              "source": "CommBank",
+              "signal": -1
+            },
+            {
+              "title": "The ASX 200 Materials Index (ASX:XMJ) Leads Again as Miners Rally - Kalkine Media",
+              "source": "Kalkine Media",
+              "signal": 1
+            },
+            {
+              "title": "[SMM Analysis] Steel Industry Struggles: High Costs and Weak Demand Squeeze Profits - Shanghai Metals Market",
+              "source": "Shanghai Metals Market",
+              "signal": 0
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 33,
+      "globalTrendScore": 5,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "NXT",
       "name": "NXT",
       "price": 9.54,
-      "opp": 25,
+      "opp": 27,
       "edge": "WATCH",
       "quality": 0,
       "valuation": 15,
@@ -10477,13 +11184,65 @@
       "shortInterestPct": 14.54,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "VERY HIGH / BEARISH",
-      "shortAdjustment": -12
+      "shortAdjustment": -12,
+      "globalThemes": [
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 21,
+          "direction": "POSITIVE",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "AI Boom Fuels $1.8 Trillion Data Center Financing as Electricity Demand Doubles - CarbonCredits.com",
+              "source": "CarbonCredits.com",
+              "signal": 2
+            },
+            {
+              "title": "Indonesia targets US$20B in data centre investment as capacity tops 3 GW by 2030 - Indonesia Business Post",
+              "source": "Indonesia Business Post",
+              "signal": 2
+            },
+            {
+              "title": "Rhodium maps China's data centre surge in Southeast Asia - Certified Strategic",
+              "source": "Certified Strategic",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "RATE EASING",
+          "score": 15,
+          "direction": "POSITIVE",
+          "weight": 0.45,
+          "headlines": [
+            {
+              "title": "A Lever on Rate Cuts: Betashares Geared Long Australian Government Bond Fund (ASX:GGAB) - Kalkine",
+              "source": "Kalkine",
+              "signal": 2
+            },
+            {
+              "title": "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts - Realtor.com",
+              "source": "Realtor.com",
+              "signal": 2
+            },
+            {
+              "title": "Rate cuts may fail to revive credit, hurt small savers - The Financial Express",
+              "source": "The Financial Express",
+              "signal": 2
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 25,
+      "globalTrendScore": 19,
+      "globalTrendAdjustment": 2,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "PLS",
       "name": "PLS",
       "price": 2.65,
-      "opp": 29,
+      "opp": 30,
       "edge": "WATCH",
       "quality": 8,
       "valuation": 62,
@@ -10673,13 +11432,42 @@
       "shortInterestPct": 11.98,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "HIGH / BEARISH",
-      "shortAdjustment": -8
+      "shortAdjustment": -8,
+      "globalThemes": [
+        {
+          "theme": "LITHIUM",
+          "score": 9,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Polypropylene Separator Film Market To 2035: EV Battery Demand Supports 8\u201312% CAGR - News and Statistics - IndexBox",
+              "source": "IndexBox",
+              "signal": 2
+            },
+            {
+              "title": "Solidion Wins Silane-Free Silicon Anode Patent, EV Range Could Rise 40% - BigGo Finance",
+              "source": "BigGo Finance",
+              "signal": 1
+            },
+            {
+              "title": "DHL expands battery logistics network in India amid rising EV demand - Breakbulk.News",
+              "source": "Breakbulk.News",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 29,
+      "globalTrendScore": 9,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "WBT",
       "name": "WBT",
       "price": 1.985,
-      "opp": 26,
+      "opp": 28,
       "edge": "WATCH",
       "quality": 0,
       "valuation": 57,
@@ -10917,13 +11705,42 @@
       "shortInterestPct": 5.78,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "ELEVATED / BEARISH",
-      "shortAdjustment": -4
+      "shortAdjustment": -4,
+      "globalThemes": [
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 21,
+          "direction": "POSITIVE",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "AI Boom Fuels $1.8 Trillion Data Center Financing as Electricity Demand Doubles - CarbonCredits.com",
+              "source": "CarbonCredits.com",
+              "signal": 2
+            },
+            {
+              "title": "Indonesia targets US$20B in data centre investment as capacity tops 3 GW by 2030 - Indonesia Business Post",
+              "source": "Indonesia Business Post",
+              "signal": 2
+            },
+            {
+              "title": "Rhodium maps China's data centre surge in Southeast Asia - Certified Strategic",
+              "source": "Certified Strategic",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 26,
+      "globalTrendScore": 21,
+      "globalTrendAdjustment": 2,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "MP1",
       "name": "MP1",
       "price": 14.08,
-      "opp": 30,
+      "opp": 32,
       "edge": "WATCH",
       "quality": 1,
       "valuation": 60,
@@ -11087,13 +11904,65 @@
       "shortInterestPct": 4.96,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "NORMAL",
-      "shortAdjustment": 0
+      "shortAdjustment": 0,
+      "globalThemes": [
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 21,
+          "direction": "POSITIVE",
+          "weight": 0.75,
+          "headlines": [
+            {
+              "title": "AI Boom Fuels $1.8 Trillion Data Center Financing as Electricity Demand Doubles - CarbonCredits.com",
+              "source": "CarbonCredits.com",
+              "signal": 2
+            },
+            {
+              "title": "Indonesia targets US$20B in data centre investment as capacity tops 3 GW by 2030 - Indonesia Business Post",
+              "source": "Indonesia Business Post",
+              "signal": 2
+            },
+            {
+              "title": "Rhodium maps China's data centre surge in Southeast Asia - Certified Strategic",
+              "source": "Certified Strategic",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "RATE EASING",
+          "score": 15,
+          "direction": "POSITIVE",
+          "weight": 0.25,
+          "headlines": [
+            {
+              "title": "A Lever on Rate Cuts: Betashares Geared Long Australian Government Bond Fund (ASX:GGAB) - Kalkine",
+              "source": "Kalkine",
+              "signal": 2
+            },
+            {
+              "title": "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts - Realtor.com",
+              "source": "Realtor.com",
+              "signal": 2
+            },
+            {
+              "title": "Rate cuts may fail to revive credit, hurt small savers - The Financial Express",
+              "source": "The Financial Express",
+              "signal": 2
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 30,
+      "globalTrendScore": 20,
+      "globalTrendAdjustment": 2,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "LTR",
       "name": "LTR",
       "price": 0.55,
-      "opp": 17,
+      "opp": 18,
       "edge": "WATCH",
       "quality": 0,
       "valuation": 65,
@@ -11233,7 +12102,36 @@
       "shortInterestPct": 13.46,
       "shortInterestDate": "2026-12-01",
       "shortSignal": "VERY HIGH / BEARISH",
-      "shortAdjustment": -12
+      "shortAdjustment": -12,
+      "globalThemes": [
+        {
+          "theme": "LITHIUM",
+          "score": 9,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Polypropylene Separator Film Market To 2035: EV Battery Demand Supports 8\u201312% CAGR - News and Statistics - IndexBox",
+              "source": "IndexBox",
+              "signal": 2
+            },
+            {
+              "title": "Solidion Wins Silane-Free Silicon Anode Patent, EV Range Could Rise 40% - BigGo Finance",
+              "source": "BigGo Finance",
+              "signal": 1
+            },
+            {
+              "title": "DHL expands battery logistics network in India amid rising EV demand - Breakbulk.News",
+              "source": "Breakbulk.News",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 17,
+      "globalTrendScore": 9,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "NEUTRAL"
     }
   ],
   "fundamentalsUpdated": "2026-12-07T20:45:19.050732+00:00",
@@ -11241,5 +12139,329 @@
   "shortInterestSource": "ASIC daily aggregated short positions",
   "shortInterestReportDate": "2026-12-01",
   "shortInterestReportUrl": "https://download.asic.gov.au/short-selling/RR20261201-001-SSDailyAggShortPos.pdf",
-  "shortInterestMatched": 54
+  "shortInterestMatched": 54,
+  "globalTrendUpdated": "2026-12-07T21:00:59.597099+00:00",
+  "globalTrendSource": "Google News RSS world-news headlines, weighted toward major news sources",
+  "globalTrendThemes": [
+    {
+      "name": "AI / DATA CENTRES",
+      "score": 21,
+      "direction": "POSITIVE",
+      "headlines": [
+        {
+          "title": "AI Boom Fuels $1.8 Trillion Data Center Financing as Electricity Demand Doubles - CarbonCredits.com",
+          "source": "CarbonCredits.com",
+          "signal": 2
+        },
+        {
+          "title": "Indonesia targets US$20B in data centre investment as capacity tops 3 GW by 2030 - Indonesia Business Post",
+          "source": "Indonesia Business Post",
+          "signal": 2
+        },
+        {
+          "title": "Rhodium maps China's data centre surge in Southeast Asia - Certified Strategic",
+          "source": "Certified Strategic",
+          "signal": 1
+        },
+        {
+          "title": "Connecting the archipelago: what Indonesia\u2019s infrastructure opportunity can teach island nations - Capacity Media",
+          "source": "Capacity Media",
+          "signal": 1
+        },
+        {
+          "title": "Ko\u00e7 Holding Signs G\u00fcntner Deal to Expand Into AI Data Center Cooling - Unite.AI",
+          "source": "Unite.AI",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "DEFENCE",
+      "score": 11,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Global Space Defence Spending Reaches $71.8 Billion: What the Build-Up Means for the Gulf - defensearabia.com",
+          "source": "defensearabia.com",
+          "signal": 1
+        },
+        {
+          "title": "SIPRI puts China\u2019s defense spending at 1.35 times the official budget - Envanter Medya",
+          "source": "Envanter Medya",
+          "signal": 1
+        },
+        {
+          "title": "Australia Shields Defence Budget as Military Spending Rises - www.suaralandak.co.id",
+          "source": "www.suaralandak.co.id",
+          "signal": 1
+        },
+        {
+          "title": "European Defence Market Outlook to 2030: How Spending Approaching $300 Billion a Year Will Reshape the Industry - EIN Presswire",
+          "source": "EIN Presswire",
+          "signal": 1
+        },
+        {
+          "title": "Estonia\u2019s defence industry: companies, products and new investment - Envanter Medya",
+          "source": "Envanter Medya",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "GOLD",
+      "score": 8,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "International Gold Prices Rise for Third Straight Session to Reclaim $3,800; Poland's Central Bank 1,000-Ton Gold Purchase Plan Reinforces Long-Term Support - BigGo Finance",
+          "source": "BigGo Finance",
+          "signal": 2
+        },
+        {
+          "title": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says \u2018Buy\u2019 Before Prices Climb Higher - TradingView",
+          "source": "TradingView",
+          "signal": 1
+        },
+        {
+          "title": "Gold Climbs: Bullion's Push Toward Record Territory Puts the Perth Mint Gold ETF (ASX:PMGOLD) in Focus - Kalkine Media",
+          "source": "Kalkine Media",
+          "signal": 1
+        },
+        {
+          "title": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand - Bloomberg",
+          "source": "Bloomberg",
+          "signal": 1
+        },
+        {
+          "title": "GOLD: A Safe Haven Amid Economic Uncertainty for OANDA:XAUUSD by Paradise_Noir - TradingView",
+          "source": "TradingView",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "OIL / ENERGY",
+      "score": -10,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Oil Falls as Supply Recovery Outweighs Attacks - Rigzone",
+          "source": "Rigzone",
+          "signal": -2
+        },
+        {
+          "title": "European Natural Gas Prices Fall 3.5% Amid Global Supply Surplus Forecasts and Iranian Dialogue Signals - Yahoo Finance UK",
+          "source": "Yahoo Finance UK",
+          "signal": -2
+        },
+        {
+          "title": "Oil Prices Fall 1.2% as Supply Glut Outlook Offsets Middle East Risks - Realnews Magazine",
+          "source": "Realnews Magazine",
+          "signal": -2
+        },
+        {
+          "title": "Oil rises as much as $1.50 a barrel on supply concerns and Middle East tanker attacks - PrimeXBT",
+          "source": "PrimeXBT",
+          "signal": 2
+        },
+        {
+          "title": "European Gas Falls Below 80 for First Time Since October - Crude Oil Prices Today | OilPrice.com",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "signal": -2
+        }
+      ]
+    },
+    {
+      "name": "URANIUM",
+      "score": 7,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Global Net-Zero Initiatives Point to Greater Uranium Investment Needs - Crux Investor",
+          "source": "Crux Investor",
+          "signal": 1
+        },
+        {
+          "title": "Uranium funding jumps sevenfold as investors back new supply - Australian Resources & Investment",
+          "source": "Australian Resources & Investment",
+          "signal": 1
+        },
+        {
+          "title": "US Microreactor Company Secures Uranium Supply For Ambitious Deployment Programme - NucNet",
+          "source": "NucNet",
+          "signal": 1
+        },
+        {
+          "title": "Nuclear Energy News: Fuel, SMRs and Reactor Projects - Neutron Bytes",
+          "source": "Neutron Bytes",
+          "signal": 1
+        },
+        {
+          "title": "Uranium Hits Record Contract Price as Partners Fund Athabasca Explorer's Drilling - Streetwise Reports",
+          "source": "Streetwise Reports",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "COPPER",
+      "score": 8,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Copper price falls to one-week low as AI fears return to equities - Mining.com",
+          "source": "Mining.com",
+          "signal": -2
+        },
+        {
+          "title": "Supply Shortage Drives China\u2019s Copper Anode RCs to Record Low - Shanghai Metals Market",
+          "source": "Shanghai Metals Market",
+          "signal": 2
+        },
+        {
+          "title": "[Brokerage Focus] Everbright Securities: Tight Supply-Demand Imbalance Persists; Bullish on Copper Price Rebound - Moomoo",
+          "source": "Moomoo",
+          "signal": 1
+        },
+        {
+          "title": "Charted: What\u2019s Driving Copper Demand Through 2040? - Visual Capitalist",
+          "source": "Visual Capitalist",
+          "signal": 1
+        },
+        {
+          "title": "Import comparison moves higher, imported copper premiums remain firm [SMM Yangshan spot copper] - Shanghai Metals Market",
+          "source": "Shanghai Metals Market",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "LITHIUM",
+      "score": 9,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Polypropylene Separator Film Market To 2035: EV Battery Demand Supports 8\u201312% CAGR - News and Statistics - IndexBox",
+          "source": "IndexBox",
+          "signal": 2
+        },
+        {
+          "title": "Solidion Wins Silane-Free Silicon Anode Patent, EV Range Could Rise 40% - BigGo Finance",
+          "source": "BigGo Finance",
+          "signal": 1
+        },
+        {
+          "title": "DHL expands battery logistics network in India amid rising EV demand - Breakbulk.News",
+          "source": "Breakbulk.News",
+          "signal": 1
+        },
+        {
+          "title": "BNEF survey reveals global battery pack price rise in 2026 - Mining.com.au",
+          "source": "Mining.com.au",
+          "signal": 1
+        },
+        {
+          "title": "Lithium: Unpacking Whether It\u2019s Time to Buy the Crash - Fat Tail Daily",
+          "source": "Fat Tail Daily",
+          "signal": 0
+        }
+      ]
+    },
+    {
+      "name": "CHINA / IRON ORE",
+      "score": 0,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall - CommBank",
+          "source": "CommBank",
+          "signal": -1
+        },
+        {
+          "title": "The ASX 200 Materials Index (ASX:XMJ) Leads Again as Miners Rally - Kalkine Media",
+          "source": "Kalkine Media",
+          "signal": 1
+        },
+        {
+          "title": "[SMM Analysis] Steel Industry Struggles: High Costs and Weak Demand Squeeze Profits - Shanghai Metals Market",
+          "source": "Shanghai Metals Market",
+          "signal": 0
+        },
+        {
+          "title": "Vale bets on Iron Ore Quality and Logistics to expand Global Competitiveness, says Rog\u00e9rio Nogueira - Cyprus Shipping News",
+          "source": "Cyprus Shipping News",
+          "signal": 0
+        },
+        {
+          "title": "Rio Tinto (ASX:RIO): ASX 20 Miner Steadies Its Course After China Supply Talks - Kalkine Media",
+          "source": "Kalkine Media",
+          "signal": 0
+        }
+      ]
+    },
+    {
+      "name": "RARE EARTHS",
+      "score": 10,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Australia faces uphill battle to loosen China's critical minerals grip - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+          "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+          "signal": 1
+        },
+        {
+          "title": "US to Allow Chinese Critical Minerals Despite Trump Ban - Bloomberg.com",
+          "source": "Bloomberg.com",
+          "signal": 1
+        },
+        {
+          "title": "Greenland Mines: Widening Rare Earth Supply Deficit and Rising Global Supply Risks Underscore Strategic Importance of Sarfartoq - InvestorNews",
+          "source": "InvestorNews",
+          "signal": 1
+        },
+        {
+          "title": "Trump's Crackdown on Chinese Critical Minerals Reportedly Has a Pentagon Escape Hatch. USA Rare Earth Is Sinking 10% as Rare Earth Stocks Extend Their Slide - 24/7 Wall St.",
+          "source": "24/7 Wall St.",
+          "signal": 1
+        },
+        {
+          "title": "United States Antimony Rises 5% as Critical Minerals Extend Week's Rebound; Critical Metals Jumps 8%, USA Rare Earth Gains 6% - 24/7 Wall St.",
+          "source": "24/7 Wall St.",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "RATE EASING",
+      "score": 15,
+      "direction": "POSITIVE",
+      "headlines": [
+        {
+          "title": "A Lever on Rate Cuts: Betashares Geared Long Australian Government Bond Fund (ASX:GGAB) - Kalkine",
+          "source": "Kalkine",
+          "signal": 2
+        },
+        {
+          "title": "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts - Realtor.com",
+          "source": "Realtor.com",
+          "signal": 2
+        },
+        {
+          "title": "Rate cuts may fail to revive credit, hurt small savers - The Financial Express",
+          "source": "The Financial Express",
+          "signal": 2
+        },
+        {
+          "title": "Trump Calls for Giant Rate Cut as Fed Hike Looms - TradingView",
+          "source": "TradingView",
+          "signal": 1
+        },
+        {
+          "title": "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
+          "source": "The Washington Post",
+          "signal": -1
+        }
+      ]
+    }
+  ]
 }
