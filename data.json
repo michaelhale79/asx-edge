@@ -50,7 +50,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 1
+      "wholeAsxRank": 1,
+      "oppPreTrend": 96
     },
     {
       "ticker": "SHV",
@@ -97,7 +98,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 2
+      "wholeAsxRank": 2,
+      "oppPreTrend": 86
     },
     {
       "ticker": "WAF",
@@ -144,7 +146,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 3
+      "wholeAsxRank": 3,
+      "oppPreTrend": 85
     },
     {
       "ticker": "BGL",
@@ -191,7 +194,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 4
+      "wholeAsxRank": 4,
+      "oppPreTrend": 84
     },
     {
       "ticker": "3PL",
@@ -238,7 +242,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 5
+      "wholeAsxRank": 5,
+      "oppPreTrend": 80
     },
     {
       "ticker": "SKM",
@@ -285,7 +290,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 6
+      "wholeAsxRank": 6,
+      "oppPreTrend": 80
     },
     {
       "ticker": "ELD",
@@ -332,7 +338,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 8
+      "wholeAsxRank": 8,
+      "oppPreTrend": 79
     },
     {
       "ticker": "BRI",
@@ -379,7 +386,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 10
+      "wholeAsxRank": 10,
+      "oppPreTrend": 79
     },
     {
       "ticker": "TPG",
@@ -426,7 +434,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 11
+      "wholeAsxRank": 11,
+      "oppPreTrend": 78
     },
     {
       "ticker": "KOA",
@@ -473,7 +482,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 12
+      "wholeAsxRank": 12,
+      "oppPreTrend": 78
     },
     {
       "ticker": "BH6",
@@ -520,7 +530,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 13
+      "wholeAsxRank": 13,
+      "oppPreTrend": 77
     },
     {
       "ticker": "BPT",
@@ -560,14 +571,39 @@
       "shortInterestPct": null,
       "shortSignal": "N/A",
       "shortAdjustment": 0,
-      "globalTrendScore": 0,
+      "globalTrendScore": 2,
       "globalTrendAdjustment": 0,
       "globalTrendSignal": "NEUTRAL",
-      "globalThemes": [],
+      "globalThemes": [
+        {
+          "theme": "OIL / ENERGY",
+          "score": 2,
+          "direction": "NEUTRAL",
+          "weight": 0.8,
+          "headlines": [
+            {
+              "title": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions - WSJ",
+              "source": "WSJ",
+              "signal": 2
+            },
+            {
+              "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms - Crude Oil Prices Today | OilPrice.com",
+              "source": "Crude Oil Prices Today | OilPrice.com",
+              "signal": -1
+            },
+            {
+              "title": "Why Oil Prices Could Fall Below $90 a Barrel in 2027 - Caspian Post",
+              "source": "Caspian Post",
+              "signal": -1
+            }
+          ]
+        }
+      ],
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 14
+      "wholeAsxRank": 14,
+      "oppPreTrend": 77
     },
     {
       "ticker": "EMR",
@@ -614,7 +650,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 16
+      "wholeAsxRank": 16,
+      "oppPreTrend": 76
     },
     {
       "ticker": "MSV",
@@ -661,7 +698,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 17
+      "wholeAsxRank": 17,
+      "oppPreTrend": 76
     },
     {
       "ticker": "WTC",
@@ -708,7 +746,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 18
+      "wholeAsxRank": 18,
+      "oppPreTrend": 75
     },
     {
       "ticker": "NXL",
@@ -755,7 +794,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 19
+      "wholeAsxRank": 19,
+      "oppPreTrend": 75
     },
     {
       "ticker": "RDV",
@@ -802,7 +842,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 20
+      "wholeAsxRank": 20,
+      "oppPreTrend": 75
     },
     {
       "ticker": "JIN",
@@ -849,7 +890,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 21
+      "wholeAsxRank": 21,
+      "oppPreTrend": 75
     },
     {
       "ticker": "RDY",
@@ -896,7 +938,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 22
+      "wholeAsxRank": 22,
+      "oppPreTrend": 75
     },
     {
       "ticker": "PRU",
@@ -943,7 +986,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 23
+      "wholeAsxRank": 23,
+      "oppPreTrend": 74
     },
     {
       "ticker": "CUP",
@@ -990,7 +1034,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 24
+      "wholeAsxRank": 24,
+      "oppPreTrend": 74
     },
     {
       "ticker": "CLV",
@@ -1037,7 +1082,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 25
+      "wholeAsxRank": 25,
+      "oppPreTrend": 74
     },
     {
       "ticker": "TCG",
@@ -1084,7 +1130,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 26
+      "wholeAsxRank": 26,
+      "oppPreTrend": 74
     },
     {
       "ticker": "GHM",
@@ -1131,7 +1178,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 27
+      "wholeAsxRank": 27,
+      "oppPreTrend": 74
     },
     {
       "ticker": "RWC",
@@ -1178,7 +1226,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 28
+      "wholeAsxRank": 28,
+      "oppPreTrend": 73
     },
     {
       "ticker": "ORA",
@@ -1225,7 +1274,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 29
+      "wholeAsxRank": 29,
+      "oppPreTrend": 73
     },
     {
       "ticker": "SPK",
@@ -1272,7 +1322,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 30
+      "wholeAsxRank": 30,
+      "oppPreTrend": 73
     },
     {
       "ticker": "AAC",
@@ -1319,7 +1370,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 31
+      "wholeAsxRank": 31,
+      "oppPreTrend": 73
     },
     {
       "ticker": "MCP",
@@ -1366,7 +1418,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 32
+      "wholeAsxRank": 32,
+      "oppPreTrend": 73
     },
     {
       "ticker": "RGN",
@@ -1413,7 +1466,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 34
+      "wholeAsxRank": 34,
+      "oppPreTrend": 72
     },
     {
       "ticker": "BVS",
@@ -1460,7 +1514,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 35
+      "wholeAsxRank": 35,
+      "oppPreTrend": 72
     },
     {
       "ticker": "PWH",
@@ -1507,7 +1562,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 36
+      "wholeAsxRank": 36,
+      "oppPreTrend": 72
     },
     {
       "ticker": "SIQ",
@@ -1554,7 +1610,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 37
+      "wholeAsxRank": 37,
+      "oppPreTrend": 72
     },
     {
       "ticker": "BFL",
@@ -1601,7 +1658,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 38
+      "wholeAsxRank": 38,
+      "oppPreTrend": 72
     },
     {
       "ticker": "AVH",
@@ -1648,7 +1706,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 39
+      "wholeAsxRank": 39,
+      "oppPreTrend": 71
     },
     {
       "ticker": "ACL",
@@ -1695,7 +1754,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 40
+      "wholeAsxRank": 40,
+      "oppPreTrend": 71
     },
     {
       "ticker": "ANG",
@@ -1742,7 +1802,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 41
+      "wholeAsxRank": 41,
+      "oppPreTrend": 71
     },
     {
       "ticker": "BXB",
@@ -2015,7 +2076,12 @@
       "wholeAsxTechnicalScore": 70,
       "wholeAsxDollarTurnover20d": 88349657,
       "wholeAsxRelative1m": 5.7,
-      "wholeAsxRelative3m": 18.8
+      "wholeAsxRelative3m": 18.8,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 71
     },
     {
       "ticker": "SBM",
@@ -2062,7 +2128,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 42
+      "wholeAsxRank": 42,
+      "oppPreTrend": 71
     },
     {
       "ticker": "DUR",
@@ -2109,7 +2176,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 43
+      "wholeAsxRank": 43,
+      "oppPreTrend": 71
     },
     {
       "ticker": "FPH",
@@ -2156,7 +2224,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 45
+      "wholeAsxRank": 45,
+      "oppPreTrend": 70
     },
     {
       "ticker": "AUB",
@@ -2203,7 +2272,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 46
+      "wholeAsxRank": 46,
+      "oppPreTrend": 70
     },
     {
       "ticker": "NHF",
@@ -2250,7 +2320,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 47
+      "wholeAsxRank": 47,
+      "oppPreTrend": 70
     },
     {
       "ticker": "APX",
@@ -2297,13 +2368,14 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 48
+      "wholeAsxRank": 48,
+      "oppPreTrend": 70
     },
     {
       "ticker": "XRO",
       "name": "XERO LIMITED",
       "price": 81.73,
-      "opp": 70,
+      "opp": 71,
       "edge": "UNDER-NOTICED",
       "quality": 46,
       "valuation": 38,
@@ -2534,7 +2606,36 @@
       "wholeAsxTechnicalScore": 68,
       "wholeAsxDollarTurnover20d": 208243484,
       "wholeAsxRelative1m": 9.5,
-      "wholeAsxRelative3m": 20.4
+      "wholeAsxRelative3m": 20.4,
+      "globalThemes": [
+        {
+          "theme": "RATE EASING",
+          "score": 13,
+          "direction": "POSITIVE",
+          "weight": 0.3,
+          "headlines": [
+            {
+              "title": "Markets eye early rate cuts after Bullock\u2019s \u2018hold-hold\u2019 decision - AFR",
+              "source": "AFR",
+              "signal": 2
+            },
+            {
+              "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg",
+              "source": "Bloomberg",
+              "signal": 2
+            },
+            {
+              "title": "Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters",
+              "source": "Reuters",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 70,
+      "globalTrendScore": 13,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "DXI",
@@ -2581,7 +2682,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 50
+      "wholeAsxRank": 50,
+      "oppPreTrend": 69
     },
     {
       "ticker": "ALI",
@@ -2628,7 +2730,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 51
+      "wholeAsxRank": 51,
+      "oppPreTrend": 69
     },
     {
       "ticker": "DUG",
@@ -2675,7 +2778,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 52
+      "wholeAsxRank": 52,
+      "oppPreTrend": 69
     },
     {
       "ticker": "CMM",
@@ -2722,7 +2826,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 56
+      "wholeAsxRank": 56,
+      "oppPreTrend": 68
     },
     {
       "ticker": "CTD",
@@ -2769,7 +2874,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 57
+      "wholeAsxRank": 57,
+      "oppPreTrend": 68
     },
     {
       "ticker": "ALL",
@@ -3001,7 +3107,12 @@
       "wholeAsxTechnicalScore": 66,
       "wholeAsxDollarTurnover20d": 109284720,
       "wholeAsxRelative1m": 6.1,
-      "wholeAsxRelative3m": 6.8
+      "wholeAsxRelative3m": 6.8,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 68
     },
     {
       "ticker": "TLS",
@@ -3257,7 +3368,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:25:00.435757+00:00"
+      "evidenceUpdated": "2026-12-09T22:25:00.435757+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 68
     },
     {
       "ticker": "BSL",
@@ -3304,7 +3420,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 60
+      "wholeAsxRank": 60,
+      "oppPreTrend": 67
     },
     {
       "ticker": "BOQ",
@@ -3351,7 +3468,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 61
+      "wholeAsxRank": 61,
+      "oppPreTrend": 67
     },
     {
       "ticker": "PNR",
@@ -3398,7 +3516,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 62
+      "wholeAsxRank": 62,
+      "oppPreTrend": 67
     },
     {
       "ticker": "MYX",
@@ -3445,7 +3564,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 63
+      "wholeAsxRank": 63,
+      "oppPreTrend": 67
     },
     {
       "ticker": "HLS",
@@ -3492,7 +3612,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 64
+      "wholeAsxRank": 64,
+      "oppPreTrend": 67
     },
     {
       "ticker": "MVE",
@@ -3539,7 +3660,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 65
+      "wholeAsxRank": 65,
+      "oppPreTrend": 67
     },
     {
       "ticker": "MMA",
@@ -3586,7 +3708,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 66
+      "wholeAsxRank": 66,
+      "oppPreTrend": 67
     },
     {
       "ticker": "CPU",
@@ -3783,7 +3906,12 @@
       "wholeAsxTechnicalScore": 79,
       "wholeAsxDollarTurnover20d": 97690772,
       "wholeAsxRelative1m": 15.2,
-      "wholeAsxRelative3m": 18.1
+      "wholeAsxRelative3m": 18.1,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 67
     },
     {
       "ticker": "AMH",
@@ -3830,7 +3958,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 67
+      "wholeAsxRank": 67,
+      "oppPreTrend": 67
     },
     {
       "ticker": "FDR",
@@ -3877,7 +4006,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 68
+      "wholeAsxRank": 68,
+      "oppPreTrend": 67
     },
     {
       "ticker": "FGX",
@@ -3924,7 +4054,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 70
+      "wholeAsxRank": 70,
+      "oppPreTrend": 66
     },
     {
       "ticker": "GDI",
@@ -3971,7 +4102,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 71
+      "wholeAsxRank": 71,
+      "oppPreTrend": 66
     },
     {
       "ticker": "GMD",
@@ -4018,7 +4150,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 72
+      "wholeAsxRank": 72,
+      "oppPreTrend": 66
     },
     {
       "ticker": "CLW",
@@ -4065,7 +4198,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 73
+      "wholeAsxRank": 73,
+      "oppPreTrend": 66
     },
     {
       "ticker": "GOZ",
@@ -4112,7 +4246,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 74
+      "wholeAsxRank": 74,
+      "oppPreTrend": 66
     },
     {
       "ticker": "BKI",
@@ -4159,7 +4294,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 75
+      "wholeAsxRank": 75,
+      "oppPreTrend": 66
     },
     {
       "ticker": "CSL",
@@ -4397,7 +4533,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:25:14.517919+00:00"
+      "evidenceUpdated": "2026-12-09T22:25:14.517919+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 66
     },
     {
       "ticker": "BGA",
@@ -4444,7 +4585,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 76
+      "wholeAsxRank": 76,
+      "oppPreTrend": 65
     },
     {
       "ticker": "FGG",
@@ -4491,7 +4633,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 77
+      "wholeAsxRank": 77,
+      "oppPreTrend": 65
     },
     {
       "ticker": "A11",
@@ -4538,7 +4681,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 78
+      "wholeAsxRank": 78,
+      "oppPreTrend": 65
     },
     {
       "ticker": "DN1",
@@ -4585,7 +4729,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 79
+      "wholeAsxRank": 79,
+      "oppPreTrend": 65
     },
     {
       "ticker": "SHL",
@@ -4796,7 +4941,12 @@
       "wholeAsxTechnicalScore": 76,
       "wholeAsxDollarTurnover20d": 38881087,
       "wholeAsxRelative1m": 13.6,
-      "wholeAsxRelative3m": 10.1
+      "wholeAsxRelative3m": 10.1,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 65
     },
     {
       "ticker": "NWH",
@@ -4843,7 +4993,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 80
+      "wholeAsxRank": 80,
+      "oppPreTrend": 65
     },
     {
       "ticker": "IPG",
@@ -4890,7 +5041,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 81
+      "wholeAsxRank": 81,
+      "oppPreTrend": 65
     },
     {
       "ticker": "AXE",
@@ -4937,7 +5089,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 82
+      "wholeAsxRank": 82,
+      "oppPreTrend": 65
     },
     {
       "ticker": "MND",
@@ -4984,7 +5137,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 83
+      "wholeAsxRank": 83,
+      "oppPreTrend": 64
     },
     {
       "ticker": "REH",
@@ -5031,7 +5185,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 84
+      "wholeAsxRank": 84,
+      "oppPreTrend": 64
     },
     {
       "ticker": "CCP",
@@ -5078,7 +5233,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 85
+      "wholeAsxRank": 85,
+      "oppPreTrend": 64
     },
     {
       "ticker": "AUI",
@@ -5125,13 +5281,14 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 86
+      "wholeAsxRank": 86,
+      "oppPreTrend": 64
     },
     {
       "ticker": "DTL",
       "name": "DATA#3 LIMITED",
       "price": 16.45,
-      "opp": 64,
+      "opp": 66,
       "edge": "WATCH",
       "quality": 50,
       "valuation": 22,
@@ -5324,7 +5481,36 @@
       "wholeAsxTechnicalScore": 79,
       "wholeAsxDollarTurnover20d": 7285221,
       "wholeAsxRelative1m": 9.9,
-      "wholeAsxRelative3m": 48.8
+      "wholeAsxRelative3m": 48.8,
+      "globalThemes": [
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 24,
+          "direction": "POSITIVE",
+          "weight": 0.65,
+          "headlines": [
+            {
+              "title": "Etisalat Targets 500 Tbps Connectivity and 200 MW Data Centre Capacity for AI Growth - Konsulteer",
+              "source": "Konsulteer",
+              "signal": 2
+            },
+            {
+              "title": "ESIE 2027 to Spotlight AI Data Centers and Power Integration as Global AI Growth Reshapes Energy Demand - Renewables Now",
+              "source": "Renewables Now",
+              "signal": 2
+            },
+            {
+              "title": "Montera Infrastructure Hires Ex-Oracle Leader for AI Growth - Data Centre Magazine",
+              "source": "Data Centre Magazine",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 64,
+      "globalTrendScore": 24,
+      "globalTrendAdjustment": 2,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "PDI",
@@ -5371,7 +5557,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 87
+      "wholeAsxRank": 87,
+      "oppPreTrend": 64
     },
     {
       "ticker": "CMW",
@@ -5418,7 +5605,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 88
+      "wholeAsxRank": 88,
+      "oppPreTrend": 64
     },
     {
       "ticker": "TYR",
@@ -5465,7 +5653,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 89
+      "wholeAsxRank": 89,
+      "oppPreTrend": 64
     },
     {
       "ticker": "FID",
@@ -5512,7 +5701,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 90
+      "wholeAsxRank": 90,
+      "oppPreTrend": 64
     },
     {
       "ticker": "SUN",
@@ -5740,7 +5930,12 @@
       "wholeAsxTechnicalScore": 63,
       "wholeAsxDollarTurnover20d": 61972167,
       "wholeAsxRelative1m": 5.8,
-      "wholeAsxRelative3m": 8.3
+      "wholeAsxRelative3m": 8.3,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 64
     },
     {
       "ticker": "IOV",
@@ -5787,7 +5982,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 91
+      "wholeAsxRank": 91,
+      "oppPreTrend": 64
     },
     {
       "ticker": "DXS",
@@ -5834,7 +6030,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 95
+      "wholeAsxRank": 95,
+      "oppPreTrend": 63
     },
     {
       "ticker": "AFI",
@@ -5881,7 +6078,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 96
+      "wholeAsxRank": 96,
+      "oppPreTrend": 63
     },
     {
       "ticker": "KGN",
@@ -5928,7 +6126,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 98
+      "wholeAsxRank": 98,
+      "oppPreTrend": 63
     },
     {
       "ticker": "DXC",
@@ -5975,7 +6174,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 99
+      "wholeAsxRank": 99,
+      "oppPreTrend": 63
     },
     {
       "ticker": "QBE",
@@ -6166,7 +6366,12 @@
       "wholeAsxTechnicalScore": 69,
       "wholeAsxDollarTurnover20d": 116358751,
       "wholeAsxRelative1m": 7.9,
-      "wholeAsxRelative3m": 19.4
+      "wholeAsxRelative3m": 19.4,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 63
     },
     {
       "ticker": "AMI",
@@ -6213,7 +6418,8 @@
       "trendCandidate": false,
       "wholeAsxCandidate": true,
       "opportunitySource": "WHOLE_ASX",
-      "wholeAsxRank": 100
+      "wholeAsxRank": 100,
+      "oppPreTrend": 63
     },
     {
       "ticker": "JHX",
@@ -6499,7 +6705,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:26:01.245525+00:00"
+      "evidenceUpdated": "2026-12-09T22:26:01.245525+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 63
     },
     {
       "ticker": "STO",
@@ -6714,7 +6925,36 @@
       "wholeAsxTechnicalScore": 72,
       "wholeAsxDollarTurnover20d": 283278182,
       "wholeAsxRelative1m": 9.0,
-      "wholeAsxRelative3m": 6.7
+      "wholeAsxRelative3m": 6.7,
+      "globalThemes": [
+        {
+          "theme": "OIL / ENERGY",
+          "score": 2,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions - WSJ",
+              "source": "WSJ",
+              "signal": 2
+            },
+            {
+              "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms - Crude Oil Prices Today | OilPrice.com",
+              "source": "Crude Oil Prices Today | OilPrice.com",
+              "signal": -1
+            },
+            {
+              "title": "Why Oil Prices Could Fall Below $90 a Barrel in 2027 - Caspian Post",
+              "source": "Caspian Post",
+              "signal": -1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 62,
+      "globalTrendScore": 2,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "WOR",
@@ -6913,7 +7153,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:26:23.675986+00:00"
+      "evidenceUpdated": "2026-12-09T22:26:23.675986+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 62
     },
     {
       "ticker": "IAG",
@@ -7096,7 +7341,12 @@
       "wholeAsxTechnicalScore": 63,
       "wholeAsxDollarTurnover20d": 58022921,
       "wholeAsxRelative1m": 5.7,
-      "wholeAsxRelative3m": 12.6
+      "wholeAsxRelative3m": 12.6,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 62
     },
     {
       "ticker": "ASX",
@@ -7306,7 +7556,12 @@
       "wholeAsxTechnicalScore": 67,
       "wholeAsxDollarTurnover20d": 49953277,
       "wholeAsxRelative1m": 5.7,
-      "wholeAsxRelative3m": 23.4
+      "wholeAsxRelative3m": 23.4,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 61
     },
     {
       "ticker": "RMD",
@@ -7502,7 +7757,12 @@
       "wholeAsxTechnicalScore": 68,
       "wholeAsxDollarTurnover20d": 54523715,
       "wholeAsxRelative1m": 5.2,
-      "wholeAsxRelative3m": 8.1
+      "wholeAsxRelative3m": 8.1,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 61
     },
     {
       "ticker": "PME",
@@ -7714,13 +7974,18 @@
       "wholeAsxTechnicalScore": 67,
       "wholeAsxDollarTurnover20d": 54542509,
       "wholeAsxRelative1m": 7.3,
-      "wholeAsxRelative3m": 23.2
+      "wholeAsxRelative3m": 23.2,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 61
     },
     {
       "ticker": "S32",
       "name": "SOUTH32 LIMITED",
       "price": 4.54,
-      "opp": 61,
+      "opp": 62,
       "edge": "UNDER-NOTICED",
       "quality": 42,
       "valuation": 58,
@@ -7971,7 +8236,36 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:27:09.486540+00:00"
+      "evidenceUpdated": "2026-12-09T22:27:09.486540+00:00",
+      "globalThemes": [
+        {
+          "theme": "COPPER",
+          "score": 14,
+          "direction": "POSITIVE",
+          "weight": 0.4,
+          "headlines": [
+            {
+              "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting - Bloomberg",
+              "source": "Bloomberg",
+              "signal": 2
+            },
+            {
+              "title": "The multi-billion-dollar investments lighting up Arizona\u2019s next copper chapter - Stockhead",
+              "source": "Stockhead",
+              "signal": 1
+            },
+            {
+              "title": "Rio Tinto doubles down as copper\u2019s battleground takes shape - Australian Resources & Investment",
+              "source": "Australian Resources & Investment",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 61,
+      "globalTrendScore": 14,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "TCL",
@@ -8217,7 +8511,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:27:17.505567+00:00"
+      "evidenceUpdated": "2026-12-09T22:27:17.505567+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 60
     },
     {
       "ticker": "AIA",
@@ -8418,7 +8717,12 @@
       "wholeAsxTechnicalScore": 63,
       "wholeAsxDollarTurnover20d": 5488621,
       "wholeAsxRelative1m": 2.9,
-      "wholeAsxRelative3m": 7.3
+      "wholeAsxRelative3m": 7.3,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 60
     },
     {
       "ticker": "ORG",
@@ -8617,7 +8921,36 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:27:35.149397+00:00"
+      "evidenceUpdated": "2026-12-09T22:27:35.149397+00:00",
+      "globalThemes": [
+        {
+          "theme": "OIL / ENERGY",
+          "score": 2,
+          "direction": "NEUTRAL",
+          "weight": 0.4,
+          "headlines": [
+            {
+              "title": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions - WSJ",
+              "source": "WSJ",
+              "signal": 2
+            },
+            {
+              "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms - Crude Oil Prices Today | OilPrice.com",
+              "source": "Crude Oil Prices Today | OilPrice.com",
+              "signal": -1
+            },
+            {
+              "title": "Why Oil Prices Could Fall Below $90 a Barrel in 2027 - Caspian Post",
+              "source": "Caspian Post",
+              "signal": -1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 60,
+      "globalTrendScore": 2,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "APA",
@@ -8827,7 +9160,12 @@
       "wholeAsxTechnicalScore": 68,
       "wholeAsxDollarTurnover20d": 40227812,
       "wholeAsxRelative1m": 3.9,
-      "wholeAsxRelative3m": 2.2
+      "wholeAsxRelative3m": 2.2,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 60
     },
     {
       "ticker": "MPL",
@@ -9015,7 +9353,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:27:59.237045+00:00"
+      "evidenceUpdated": "2026-12-09T22:27:59.237045+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 60
     },
     {
       "ticker": "TWE",
@@ -9211,7 +9554,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:28:08.381166+00:00"
+      "evidenceUpdated": "2026-12-09T22:28:08.381166+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 59
     },
     {
       "ticker": "ANZ",
@@ -9400,7 +9748,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:28:24.481559+00:00"
+      "evidenceUpdated": "2026-12-09T22:28:24.481559+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 59
     },
     {
       "ticker": "AMC",
@@ -9606,7 +9959,12 @@
       "wholeAsxTechnicalScore": 63,
       "wholeAsxDollarTurnover20d": 32627690,
       "wholeAsxRelative1m": 4.7,
-      "wholeAsxRelative3m": 9.5
+      "wholeAsxRelative3m": 9.5,
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 59
     },
     {
       "ticker": "WOW",
@@ -9812,7 +10170,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:28:43.097937+00:00"
+      "evidenceUpdated": "2026-12-09T22:28:43.097937+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 58
     },
     {
       "ticker": "CBA",
@@ -10023,13 +10386,18 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:28:56.904210+00:00"
+      "evidenceUpdated": "2026-12-09T22:28:56.904210+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 57
     },
     {
       "ticker": "CAR",
       "name": "CAR GROUP LIMITED",
       "price": 26.92,
-      "opp": 57,
+      "opp": 58,
       "edge": "WATCH",
       "quality": 59,
       "valuation": 52,
@@ -10216,7 +10584,36 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:29:06.777146+00:00"
+      "evidenceUpdated": "2026-12-09T22:29:06.777146+00:00",
+      "globalThemes": [
+        {
+          "theme": "RATE EASING",
+          "score": 13,
+          "direction": "POSITIVE",
+          "weight": 0.2,
+          "headlines": [
+            {
+              "title": "Markets eye early rate cuts after Bullock\u2019s \u2018hold-hold\u2019 decision - AFR",
+              "source": "AFR",
+              "signal": 2
+            },
+            {
+              "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg",
+              "source": "Bloomberg",
+              "signal": 2
+            },
+            {
+              "title": "Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters",
+              "source": "Reuters",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 57,
+      "globalTrendScore": 13,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "WBC",
@@ -10397,7 +10794,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:29:18.637914+00:00"
+      "evidenceUpdated": "2026-12-09T22:29:18.637914+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 56
     },
     {
       "ticker": "DMP",
@@ -10609,7 +11011,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:29:26.859784+00:00"
+      "evidenceUpdated": "2026-12-09T22:29:26.859784+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 56
     },
     {
       "ticker": "WDS",
@@ -10822,7 +11229,36 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:29:36.890150+00:00"
+      "evidenceUpdated": "2026-12-09T22:29:36.890150+00:00",
+      "globalThemes": [
+        {
+          "theme": "OIL / ENERGY",
+          "score": 2,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions - WSJ",
+              "source": "WSJ",
+              "signal": 2
+            },
+            {
+              "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms - Crude Oil Prices Today | OilPrice.com",
+              "source": "Crude Oil Prices Today | OilPrice.com",
+              "signal": -1
+            },
+            {
+              "title": "Why Oil Prices Could Fall Below $90 a Barrel in 2027 - Caspian Post",
+              "source": "Caspian Post",
+              "signal": -1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 56,
+      "globalTrendScore": 2,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "NEC",
@@ -11067,13 +11503,18 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:29:45.660363+00:00"
+      "evidenceUpdated": "2026-12-09T22:29:45.660363+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 56
     },
     {
       "ticker": "REA",
       "name": "REA GROUP LTD",
       "price": 164.44,
-      "opp": 54,
+      "opp": 55,
       "edge": "WATCH",
       "quality": 52,
       "valuation": 38,
@@ -11239,7 +11680,36 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:29:52.686586+00:00"
+      "evidenceUpdated": "2026-12-09T22:29:52.686586+00:00",
+      "globalThemes": [
+        {
+          "theme": "RATE EASING",
+          "score": 13,
+          "direction": "POSITIVE",
+          "weight": 0.35,
+          "headlines": [
+            {
+              "title": "Markets eye early rate cuts after Bullock\u2019s \u2018hold-hold\u2019 decision - AFR",
+              "source": "AFR",
+              "signal": 2
+            },
+            {
+              "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg",
+              "source": "Bloomberg",
+              "signal": 2
+            },
+            {
+              "title": "Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters",
+              "source": "Reuters",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 54,
+      "globalTrendScore": 13,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "MQG",
@@ -11470,7 +11940,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:30:00.782587+00:00"
+      "evidenceUpdated": "2026-12-09T22:30:00.782587+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 52
     },
     {
       "ticker": "COL",
@@ -11666,7 +12141,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:30:11.267608+00:00"
+      "evidenceUpdated": "2026-12-09T22:30:11.267608+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 52
     },
     {
       "ticker": "NAB",
@@ -11869,7 +12349,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:30:28.860194+00:00"
+      "evidenceUpdated": "2026-12-09T22:30:28.860194+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 51
     },
     {
       "ticker": "WES",
@@ -12084,13 +12569,18 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:30:41.178850+00:00"
+      "evidenceUpdated": "2026-12-09T22:30:41.178850+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 51
     },
     {
       "ticker": "BHP",
       "name": "BHP GROUP LIMITED",
       "price": 57.8,
-      "opp": 51,
+      "opp": 52,
       "edge": "WATCH",
       "quality": 47,
       "valuation": 49,
@@ -12287,7 +12777,59 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:30:53.694281+00:00"
+      "evidenceUpdated": "2026-12-09T22:30:53.694281+00:00",
+      "globalThemes": [
+        {
+          "theme": "COPPER",
+          "score": 14,
+          "direction": "POSITIVE",
+          "weight": 0.6,
+          "headlines": [
+            {
+              "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting - Bloomberg",
+              "source": "Bloomberg",
+              "signal": 2
+            },
+            {
+              "title": "The multi-billion-dollar investments lighting up Arizona\u2019s next copper chapter - Stockhead",
+              "source": "Stockhead",
+              "signal": 1
+            },
+            {
+              "title": "Rio Tinto doubles down as copper\u2019s battleground takes shape - Australian Resources & Investment",
+              "source": "Australian Resources & Investment",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "CHINA / IRON ORE",
+          "score": 8,
+          "direction": "NEUTRAL",
+          "weight": 0.7,
+          "headlines": [
+            {
+              "title": "Japan\u2019s Kanto Scrap Tender Falls to \u00a551,500/t as Asian Buyers Retreat - Discovery Alert",
+              "source": "Discovery Alert",
+              "signal": -2
+            },
+            {
+              "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists - Mining.com",
+              "source": "Mining.com",
+              "signal": 1
+            },
+            {
+              "title": "Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade - Bloomberg.com",
+              "source": "Bloomberg.com",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 51,
+      "globalTrendScore": 11,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "SEK",
@@ -12501,7 +13043,12 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:31:04.159600+00:00"
+      "evidenceUpdated": "2026-12-09T22:31:04.159600+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 51
     },
     {
       "ticker": "ALD",
@@ -12649,7 +13196,12 @@
           "text": "Estimated cash runway is only about 0.9 years at the current FCF burn rate."
         }
       ],
-      "fundamentalUpdated": "2026-12-09T22:23:57.338299+00:00"
+      "fundamentalUpdated": "2026-12-09T22:23:57.338299+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 50
     },
     {
       "ticker": "GOLD",
@@ -12740,13 +13292,42 @@
           "Opportunity score changed",
           "48 \u2192 49"
         ]
-      ]
+      ],
+      "globalThemes": [
+        {
+          "theme": "GOLD",
+          "score": 5,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000 - Moomoo",
+              "source": "Moomoo",
+              "signal": 2
+            },
+            {
+              "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000 - \u5bcc\u9014\u725b\u725b",
+              "source": "\u5bcc\u9014\u725b\u725b",
+              "signal": 2
+            },
+            {
+              "title": "International Gold Prices Rise for Third Straight Session to Reclaim $3,800; Poland's Central Bank 1,000-Ton Gold Purchase Plan Reinforces Long-Term Support - BigGo Finance",
+              "source": "BigGo Finance",
+              "signal": 2
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 50,
+      "globalTrendScore": 5,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "RIO",
       "name": "RIO TINTO LIMITED",
       "price": 149.83,
-      "opp": 50,
+      "opp": 51,
       "edge": "WATCH",
       "quality": 48,
       "valuation": 55,
@@ -13012,13 +13593,65 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:31:10.996483+00:00"
+      "evidenceUpdated": "2026-12-09T22:31:10.996483+00:00",
+      "globalThemes": [
+        {
+          "theme": "CHINA / IRON ORE",
+          "score": 8,
+          "direction": "NEUTRAL",
+          "weight": 0.85,
+          "headlines": [
+            {
+              "title": "Japan\u2019s Kanto Scrap Tender Falls to \u00a551,500/t as Asian Buyers Retreat - Discovery Alert",
+              "source": "Discovery Alert",
+              "signal": -2
+            },
+            {
+              "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists - Mining.com",
+              "source": "Mining.com",
+              "signal": 1
+            },
+            {
+              "title": "Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade - Bloomberg.com",
+              "source": "Bloomberg.com",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "COPPER",
+          "score": 14,
+          "direction": "POSITIVE",
+          "weight": 0.4,
+          "headlines": [
+            {
+              "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting - Bloomberg",
+              "source": "Bloomberg",
+              "signal": 2
+            },
+            {
+              "title": "The multi-billion-dollar investments lighting up Arizona\u2019s next copper chapter - Stockhead",
+              "source": "Stockhead",
+              "signal": 1
+            },
+            {
+              "title": "Rio Tinto doubles down as copper\u2019s battleground takes shape - Australian Resources & Investment",
+              "source": "Australian Resources & Investment",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 50,
+      "globalTrendScore": 10,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "LYC",
       "name": "LYNAS RARE EARTHS LIMITED",
       "price": 13.61,
-      "opp": 50,
+      "opp": 51,
       "edge": "WATCH",
       "quality": 23,
       "valuation": 56,
@@ -13167,7 +13800,36 @@
           "text": "High trailing P/E (61.9x)."
         }
       ],
-      "fundamentalUpdated": "2026-12-09T22:23:58.629658+00:00"
+      "fundamentalUpdated": "2026-12-09T22:23:58.629658+00:00",
+      "globalThemes": [
+        {
+          "theme": "RARE EARTHS",
+          "score": 18,
+          "direction": "POSITIVE",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Critical Minerals and the Law of Supply and Demand: Availability, Not Price, Is the Issue - InvestorNews",
+              "source": "InvestorNews",
+              "signal": 2
+            },
+            {
+              "title": "Australia faces uphill battle to loosen China's critical minerals grip - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+              "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+              "signal": 1
+            },
+            {
+              "title": "European Commission Names Rare Earths Norway's Fen Project as Strategic Under Critical Raw Materials Act - Shanghai Metals Market",
+              "source": "Shanghai Metals Market",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 50,
+      "globalTrendScore": 18,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "GMG",
@@ -13298,13 +13960,18 @@
       "fundamentalScore": 84,
       "fundamentalRisk": 35,
       "riskFlags": [],
-      "fundamentalUpdated": "2026-12-09T22:23:58.977933+00:00"
+      "fundamentalUpdated": "2026-12-09T22:23:58.977933+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 48
     },
     {
       "ticker": "NXT",
       "name": "NEXTDC LIMITED",
       "price": 10.37,
-      "opp": 46,
+      "opp": 48,
       "edge": "WATCH",
       "quality": 0,
       "valuation": 15,
@@ -13461,7 +14128,59 @@
           "text": "High trailing P/E (86.4x)."
         }
       ],
-      "fundamentalUpdated": "2026-12-09T22:23:59.388624+00:00"
+      "fundamentalUpdated": "2026-12-09T22:23:59.388624+00:00",
+      "globalThemes": [
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 24,
+          "direction": "POSITIVE",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Etisalat Targets 500 Tbps Connectivity and 200 MW Data Centre Capacity for AI Growth - Konsulteer",
+              "source": "Konsulteer",
+              "signal": 2
+            },
+            {
+              "title": "ESIE 2027 to Spotlight AI Data Centers and Power Integration as Global AI Growth Reshapes Energy Demand - Renewables Now",
+              "source": "Renewables Now",
+              "signal": 2
+            },
+            {
+              "title": "Montera Infrastructure Hires Ex-Oracle Leader for AI Growth - Data Centre Magazine",
+              "source": "Data Centre Magazine",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "RATE EASING",
+          "score": 13,
+          "direction": "POSITIVE",
+          "weight": 0.45,
+          "headlines": [
+            {
+              "title": "Markets eye early rate cuts after Bullock\u2019s \u2018hold-hold\u2019 decision - AFR",
+              "source": "AFR",
+              "signal": 2
+            },
+            {
+              "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg",
+              "source": "Bloomberg",
+              "signal": 2
+            },
+            {
+              "title": "Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters",
+              "source": "Reuters",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 46,
+      "globalTrendScore": 21,
+      "globalTrendAdjustment": 2,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "ZIP",
@@ -13630,13 +14349,18 @@
           "text": "Free cash flow is negative."
         }
       ],
-      "fundamentalUpdated": "2026-12-09T22:23:59.741201+00:00"
+      "fundamentalUpdated": "2026-12-09T22:23:59.741201+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 46
     },
     {
       "ticker": "FMG",
       "name": "FORTESCUE LTD",
       "price": 14.22,
-      "opp": 45,
+      "opp": 46,
       "edge": "WATCH",
       "quality": 43,
       "valuation": 52,
@@ -13761,13 +14485,42 @@
       "fundamentalScore": 68,
       "fundamentalRisk": 35,
       "riskFlags": [],
-      "fundamentalUpdated": "2026-12-09T22:24:00.185769+00:00"
+      "fundamentalUpdated": "2026-12-09T22:24:00.185769+00:00",
+      "globalThemes": [
+        {
+          "theme": "CHINA / IRON ORE",
+          "score": 8,
+          "direction": "NEUTRAL",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Japan\u2019s Kanto Scrap Tender Falls to \u00a551,500/t as Asian Buyers Retreat - Discovery Alert",
+              "source": "Discovery Alert",
+              "signal": -2
+            },
+            {
+              "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists - Mining.com",
+              "source": "Mining.com",
+              "signal": 1
+            },
+            {
+              "title": "Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade - Bloomberg.com",
+              "source": "Bloomberg.com",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 45,
+      "globalTrendScore": 8,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "DRO",
       "name": "DRONESHIELD LIMITED",
       "price": 1.3,
-      "opp": 44,
+      "opp": 45,
       "edge": "WATCH",
       "quality": 3,
       "valuation": 12,
@@ -13990,7 +14743,59 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:31:20.435535+00:00"
+      "evidenceUpdated": "2026-12-09T22:31:20.435535+00:00",
+      "globalThemes": [
+        {
+          "theme": "DEFENCE",
+          "score": 17,
+          "direction": "POSITIVE",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Drone factory in Milton Keynes has expanded to meet MoD demand - BBC",
+              "source": "BBC",
+              "signal": 2
+            },
+            {
+              "title": "Japan considers classifying AI and space spending as defence-related - Nation Thailand",
+              "source": "Nation Thailand",
+              "signal": 1
+            },
+            {
+              "title": "Lawmakers strip US-Israel integration section from Pentagon funding package - Al Jazeera",
+              "source": "Al Jazeera",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 24,
+          "direction": "POSITIVE",
+          "weight": 0.2,
+          "headlines": [
+            {
+              "title": "Etisalat Targets 500 Tbps Connectivity and 200 MW Data Centre Capacity for AI Growth - Konsulteer",
+              "source": "Konsulteer",
+              "signal": 2
+            },
+            {
+              "title": "ESIE 2027 to Spotlight AI Data Centers and Power Integration as Global AI Growth Reshapes Energy Demand - Renewables Now",
+              "source": "Renewables Now",
+              "signal": 2
+            },
+            {
+              "title": "Montera Infrastructure Hires Ex-Oracle Leader for AI Growth - Data Centre Magazine",
+              "source": "Data Centre Magazine",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 44,
+      "globalTrendScore": 18,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "ETPMAG",
@@ -14081,7 +14886,12 @@
           "Opportunity score changed",
           "44 \u2192 43"
         ]
-      ]
+      ],
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 43
     },
     {
       "ticker": "BRN",
@@ -14210,13 +15020,18 @@
           "text": "Company is currently loss-making on reported profit margin."
         }
       ],
-      "fundamentalUpdated": "2026-12-09T22:24:01.327398+00:00"
+      "fundamentalUpdated": "2026-12-09T22:24:01.327398+00:00",
+      "globalThemes": [],
+      "globalTrendScore": 0,
+      "globalTrendAdjustment": 0,
+      "globalTrendSignal": "NEUTRAL",
+      "oppPreTrend": 43
     },
     {
       "ticker": "MIN",
       "name": "MINERAL RESOURCES LIMITED",
       "price": 40.21,
-      "opp": 37,
+      "opp": 38,
       "edge": "WATCH",
       "quality": 23,
       "valuation": 63,
@@ -14449,13 +15264,65 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:31:31.490482+00:00"
+      "evidenceUpdated": "2026-12-09T22:31:31.490482+00:00",
+      "globalThemes": [
+        {
+          "theme": "LITHIUM",
+          "score": 12,
+          "direction": "POSITIVE",
+          "weight": 0.75,
+          "headlines": [
+            {
+              "title": "Polypropylene Separator Film Market To 2035: EV Battery Demand Supports 8\u201312% CAGR - News and Statistics - IndexBox",
+              "source": "IndexBox",
+              "signal": 2
+            },
+            {
+              "title": "Lithium\u2019s Next Demand Wave: BESS, Datacentres and the Supply Challenge - Benchmark Source",
+              "source": "Benchmark Source",
+              "signal": 1
+            },
+            {
+              "title": "How are battery metals changing sulphuric acid demand? - CRU Group",
+              "source": "CRU Group",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "CHINA / IRON ORE",
+          "score": 8,
+          "direction": "NEUTRAL",
+          "weight": 0.55,
+          "headlines": [
+            {
+              "title": "Japan\u2019s Kanto Scrap Tender Falls to \u00a551,500/t as Asian Buyers Retreat - Discovery Alert",
+              "source": "Discovery Alert",
+              "signal": -2
+            },
+            {
+              "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists - Mining.com",
+              "source": "Mining.com",
+              "signal": 1
+            },
+            {
+              "title": "Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade - Bloomberg.com",
+              "source": "Bloomberg.com",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 37,
+      "globalTrendScore": 10,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "NEUTRAL"
     },
     {
       "ticker": "PLS",
       "name": "PLS GROUP LIMITED",
       "price": 2.47,
-      "opp": 34,
+      "opp": 35,
       "edge": "WATCH",
       "quality": 7,
       "valuation": 63,
@@ -14645,13 +15512,42 @@
       "fundamentalScore": 80,
       "fundamentalRisk": 31,
       "riskFlags": [],
-      "fundamentalUpdated": "2026-12-09T22:24:02.029694+00:00"
+      "fundamentalUpdated": "2026-12-09T22:24:02.029694+00:00",
+      "globalThemes": [
+        {
+          "theme": "LITHIUM",
+          "score": 12,
+          "direction": "POSITIVE",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Polypropylene Separator Film Market To 2035: EV Battery Demand Supports 8\u201312% CAGR - News and Statistics - IndexBox",
+              "source": "IndexBox",
+              "signal": 2
+            },
+            {
+              "title": "Lithium\u2019s Next Demand Wave: BESS, Datacentres and the Supply Challenge - Benchmark Source",
+              "source": "Benchmark Source",
+              "signal": 1
+            },
+            {
+              "title": "How are battery metals changing sulphuric acid demand? - CRU Group",
+              "source": "CRU Group",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 34,
+      "globalTrendScore": 12,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "MP1",
       "name": "MEGAPORT LIMITED",
       "price": 13.63,
-      "opp": 32,
+      "opp": 34,
       "edge": "WATCH",
       "quality": 0,
       "valuation": 60,
@@ -14820,13 +15716,65 @@
           "text": "Company is currently loss-making on reported profit margin."
         }
       ],
-      "fundamentalUpdated": "2026-12-09T22:24:02.375020+00:00"
+      "fundamentalUpdated": "2026-12-09T22:24:02.375020+00:00",
+      "globalThemes": [
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 24,
+          "direction": "POSITIVE",
+          "weight": 0.75,
+          "headlines": [
+            {
+              "title": "Etisalat Targets 500 Tbps Connectivity and 200 MW Data Centre Capacity for AI Growth - Konsulteer",
+              "source": "Konsulteer",
+              "signal": 2
+            },
+            {
+              "title": "ESIE 2027 to Spotlight AI Data Centers and Power Integration as Global AI Growth Reshapes Energy Demand - Renewables Now",
+              "source": "Renewables Now",
+              "signal": 2
+            },
+            {
+              "title": "Montera Infrastructure Hires Ex-Oracle Leader for AI Growth - Data Centre Magazine",
+              "source": "Data Centre Magazine",
+              "signal": 1
+            }
+          ]
+        },
+        {
+          "theme": "RATE EASING",
+          "score": 13,
+          "direction": "POSITIVE",
+          "weight": 0.25,
+          "headlines": [
+            {
+              "title": "Markets eye early rate cuts after Bullock\u2019s \u2018hold-hold\u2019 decision - AFR",
+              "source": "AFR",
+              "signal": 2
+            },
+            {
+              "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg",
+              "source": "Bloomberg",
+              "signal": 2
+            },
+            {
+              "title": "Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters",
+              "source": "Reuters",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 32,
+      "globalTrendScore": 21,
+      "globalTrendAdjustment": 2,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "WBT",
       "name": "WEEBIT NANO LTD",
       "price": 2.0,
-      "opp": 31,
+      "opp": 33,
       "edge": "WATCH",
       "quality": 0,
       "valuation": 57,
@@ -15059,13 +16007,42 @@
         }
       ],
       "documentsRead": 3,
-      "evidenceUpdated": "2026-12-09T22:31:38.607539+00:00"
+      "evidenceUpdated": "2026-12-09T22:31:38.607539+00:00",
+      "globalThemes": [
+        {
+          "theme": "AI / DATA CENTRES",
+          "score": 24,
+          "direction": "POSITIVE",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Etisalat Targets 500 Tbps Connectivity and 200 MW Data Centre Capacity for AI Growth - Konsulteer",
+              "source": "Konsulteer",
+              "signal": 2
+            },
+            {
+              "title": "ESIE 2027 to Spotlight AI Data Centers and Power Integration as Global AI Growth Reshapes Energy Demand - Renewables Now",
+              "source": "Renewables Now",
+              "signal": 2
+            },
+            {
+              "title": "Montera Infrastructure Hires Ex-Oracle Leader for AI Growth - Data Centre Magazine",
+              "source": "Data Centre Magazine",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 31,
+      "globalTrendScore": 24,
+      "globalTrendAdjustment": 2,
+      "globalTrendSignal": "BULLISH"
     },
     {
       "ticker": "LTR",
       "name": "LIONTOWN LIMITED",
       "price": 0.515,
-      "opp": 30,
+      "opp": 31,
       "edge": "WATCH",
       "quality": 0,
       "valuation": 67,
@@ -15204,7 +16181,36 @@
           "text": "Company is currently loss-making on reported profit margin."
         }
       ],
-      "fundamentalUpdated": "2026-12-09T22:24:03.058548+00:00"
+      "fundamentalUpdated": "2026-12-09T22:24:03.058548+00:00",
+      "globalThemes": [
+        {
+          "theme": "LITHIUM",
+          "score": 12,
+          "direction": "POSITIVE",
+          "weight": 1.0,
+          "headlines": [
+            {
+              "title": "Polypropylene Separator Film Market To 2035: EV Battery Demand Supports 8\u201312% CAGR - News and Statistics - IndexBox",
+              "source": "IndexBox",
+              "signal": 2
+            },
+            {
+              "title": "Lithium\u2019s Next Demand Wave: BESS, Datacentres and the Supply Challenge - Benchmark Source",
+              "source": "Benchmark Source",
+              "signal": 1
+            },
+            {
+              "title": "How are battery metals changing sulphuric acid demand? - CRU Group",
+              "source": "CRU Group",
+              "signal": 1
+            }
+          ]
+        }
+      ],
+      "oppPreTrend": 30,
+      "globalTrendScore": 12,
+      "globalTrendAdjustment": 1,
+      "globalTrendSignal": "BULLISH"
     }
   ],
   "fundamentalsUpdated": "2026-12-09T22:24:03.178677+00:00",
@@ -15340,5 +16346,329 @@
         "rank": 20
       }
     ]
-  }
+  },
+  "globalTrendUpdated": "2026-12-09T22:45:46.070761+00:00",
+  "globalTrendSource": "Google News RSS world-news headlines, weighted toward major news sources",
+  "globalTrendThemes": [
+    {
+      "name": "AI / DATA CENTRES",
+      "score": 24,
+      "direction": "POSITIVE",
+      "headlines": [
+        {
+          "title": "Etisalat Targets 500 Tbps Connectivity and 200 MW Data Centre Capacity for AI Growth - Konsulteer",
+          "source": "Konsulteer",
+          "signal": 2
+        },
+        {
+          "title": "ESIE 2027 to Spotlight AI Data Centers and Power Integration as Global AI Growth Reshapes Energy Demand - Renewables Now",
+          "source": "Renewables Now",
+          "signal": 2
+        },
+        {
+          "title": "Montera Infrastructure Hires Ex-Oracle Leader for AI Growth - Data Centre Magazine",
+          "source": "Data Centre Magazine",
+          "signal": 1
+        },
+        {
+          "title": "The data center boom - Roland Berger",
+          "source": "Roland Berger",
+          "signal": 1
+        },
+        {
+          "title": "EdgeConneX enters Finland with \u20ac3 billion data centre investment - Intelligent CIO",
+          "source": "Intelligent CIO",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "DEFENCE",
+      "score": 17,
+      "direction": "POSITIVE",
+      "headlines": [
+        {
+          "title": "Drone factory in Milton Keynes has expanded to meet MoD demand - BBC",
+          "source": "BBC",
+          "signal": 2
+        },
+        {
+          "title": "Japan considers classifying AI and space spending as defence-related - Nation Thailand",
+          "source": "Nation Thailand",
+          "signal": 1
+        },
+        {
+          "title": "Lawmakers strip US-Israel integration section from Pentagon funding package - Al Jazeera",
+          "source": "Al Jazeera",
+          "signal": 1
+        },
+        {
+          "title": "Hypersonix wins US contract for second DART AE hypersonic vehicle - Australian Defence Magazine",
+          "source": "Australian Defence Magazine",
+          "signal": 1
+        },
+        {
+          "title": "FEATURE | Too many startups, too few Pentagon contracts: US defence tech industry heads toward consolidation - Baird Maritime",
+          "source": "Baird Maritime",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "GOLD",
+      "score": 5,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000 - Moomoo",
+          "source": "Moomoo",
+          "signal": 2
+        },
+        {
+          "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000 - \u5bcc\u9014\u725b\u725b",
+          "source": "\u5bcc\u9014\u725b\u725b",
+          "signal": 2
+        },
+        {
+          "title": "International Gold Prices Rise for Third Straight Session to Reclaim $3,800; Poland's Central Bank 1,000-Ton Gold Purchase Plan Reinforces Long-Term Support - BigGo Finance",
+          "source": "BigGo Finance",
+          "signal": 2
+        },
+        {
+          "title": "Gold falls below $3,800 with traders awaiting Fed rate decision - www.tmgm.com",
+          "source": "www.tmgm.com",
+          "signal": -2
+        },
+        {
+          "title": "Gold price climbs higher as markets await Fed rate decision - Mining.com.au",
+          "source": "Mining.com.au",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "OIL / ENERGY",
+      "score": 2,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions - WSJ",
+          "source": "WSJ",
+          "signal": 2
+        },
+        {
+          "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms - Crude Oil Prices Today | OilPrice.com",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "signal": -1
+        },
+        {
+          "title": "Why Oil Prices Could Fall Below $90 a Barrel in 2027 - Caspian Post",
+          "source": "Caspian Post",
+          "signal": -1
+        },
+        {
+          "title": "Oil prices fall on rising global supply outlook, Fed rate expectations - Anadolu Ajans\u0131",
+          "source": "Anadolu Ajans\u0131",
+          "signal": -1
+        },
+        {
+          "title": "Oil Prices Steady as US Crude Inventories Rise - grafa.com",
+          "source": "grafa.com",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "URANIUM",
+      "score": 10,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Global Net-Zero Initiatives Point to Greater Uranium Investment Needs - Crux Investor",
+          "source": "Crux Investor",
+          "signal": 1
+        },
+        {
+          "title": "Uranium funding jumps sevenfold as investors back new supply - Australian Resources & Investment",
+          "source": "Australian Resources & Investment",
+          "signal": 1
+        },
+        {
+          "title": "Almost no US nuclear investment since 2025 for uranium mining - Benchmark Source",
+          "source": "Benchmark Source",
+          "signal": 1
+        },
+        {
+          "title": "US Microreactor Company Secures Uranium Supply For Ambitious Deployment Programme - NucNet",
+          "source": "NucNet",
+          "signal": 1
+        },
+        {
+          "title": "Blast Resources Highlights Projected Global Uranium Supply Deficit Through 2045 - TradingView",
+          "source": "TradingView",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "COPPER",
+      "score": 14,
+      "direction": "POSITIVE",
+      "headlines": [
+        {
+          "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting - Bloomberg",
+          "source": "Bloomberg",
+          "signal": 2
+        },
+        {
+          "title": "The multi-billion-dollar investments lighting up Arizona\u2019s next copper chapter - Stockhead",
+          "source": "Stockhead",
+          "signal": 1
+        },
+        {
+          "title": "Rio Tinto doubles down as copper\u2019s battleground takes shape - Australian Resources & Investment",
+          "source": "Australian Resources & Investment",
+          "signal": 1
+        },
+        {
+          "title": "Loop Hydrometallurgy\u2019s \u2018elegant\u2019 solution to the copper supply gap - Australian Resources & Investment",
+          "source": "Australian Resources & Investment",
+          "signal": 1
+        },
+        {
+          "title": "US copper imports surge to record in October, set annual high in 10 months - Mining.com",
+          "source": "Mining.com",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "LITHIUM",
+      "score": 12,
+      "direction": "POSITIVE",
+      "headlines": [
+        {
+          "title": "Polypropylene Separator Film Market To 2035: EV Battery Demand Supports 8\u201312% CAGR - News and Statistics - IndexBox",
+          "source": "IndexBox",
+          "signal": 2
+        },
+        {
+          "title": "Lithium\u2019s Next Demand Wave: BESS, Datacentres and the Supply Challenge - Benchmark Source",
+          "source": "Benchmark Source",
+          "signal": 1
+        },
+        {
+          "title": "How are battery metals changing sulphuric acid demand? - CRU Group",
+          "source": "CRU Group",
+          "signal": 1
+        },
+        {
+          "title": "Solidion Wins Silane-Free Silicon Anode Patent, EV Range Could Rise 40% - BigGo Finance",
+          "source": "BigGo Finance",
+          "signal": 1
+        },
+        {
+          "title": "Passive Balancing Market To 2035: EV Battery Pack Demand Drives Expansion - News and Statistics - IndexBox",
+          "source": "IndexBox",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "CHINA / IRON ORE",
+      "score": 8,
+      "direction": "NEUTRAL",
+      "headlines": [
+        {
+          "title": "Japan\u2019s Kanto Scrap Tender Falls to \u00a551,500/t as Asian Buyers Retreat - Discovery Alert",
+          "source": "Discovery Alert",
+          "signal": -2
+        },
+        {
+          "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists - Mining.com",
+          "source": "Mining.com",
+          "signal": 1
+        },
+        {
+          "title": "Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade - Bloomberg.com",
+          "source": "Bloomberg.com",
+          "signal": 1
+        },
+        {
+          "title": "Nigeria partners with Chinese company on infrastructure works at Ajaokuta Steel Complex - SteelRadar",
+          "source": "SteelRadar",
+          "signal": 1
+        },
+        {
+          "title": "Indonesia\u2019s ore curbs offer nickel limited support - ing think",
+          "source": "ing think",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "RARE EARTHS",
+      "score": 18,
+      "direction": "POSITIVE",
+      "headlines": [
+        {
+          "title": "Critical Minerals and the Law of Supply and Demand: Availability, Not Price, Is the Issue - InvestorNews",
+          "source": "InvestorNews",
+          "signal": 2
+        },
+        {
+          "title": "Australia faces uphill battle to loosen China's critical minerals grip - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+          "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+          "signal": 1
+        },
+        {
+          "title": "European Commission Names Rare Earths Norway's Fen Project as Strategic Under Critical Raw Materials Act - Shanghai Metals Market",
+          "source": "Shanghai Metals Market",
+          "signal": 1
+        },
+        {
+          "title": "Rainbow Rare Earths Phalaborwa PFS estimates US$858M NPV - Mugglehead Investment Magazine",
+          "source": "Mugglehead Investment Magazine",
+          "signal": 1
+        },
+        {
+          "title": "Trump's Crackdown on Chinese Critical Minerals Reportedly Has a Pentagon Escape Hatch. USA Rare Earth Is Sinking 10% as Rare Earth Stocks Extend Their Slide - 24/7 Wall St.",
+          "source": "24/7 Wall St.",
+          "signal": 1
+        }
+      ]
+    },
+    {
+      "name": "RATE EASING",
+      "score": 13,
+      "direction": "POSITIVE",
+      "headlines": [
+        {
+          "title": "Markets eye early rate cuts after Bullock\u2019s \u2018hold-hold\u2019 decision - AFR",
+          "source": "AFR",
+          "signal": 2
+        },
+        {
+          "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg",
+          "source": "Bloomberg",
+          "signal": 2
+        },
+        {
+          "title": "Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters",
+          "source": "Reuters",
+          "signal": 1
+        },
+        {
+          "title": "The Reserve Bank of Australia holds rates steady after five consecutive hikes! A rate hike by the Federal Reserve this week is all but certain; will it provide clues about rate cut",
+          "source": "Moomoo",
+          "signal": 1
+        },
+        {
+          "title": "What a Fed rate hike means for your mortgage, car loan and credit cards - The Washington Post",
+          "source": "The Washington Post",
+          "signal": -1
+        }
+      ]
+    }
+  ]
 }
