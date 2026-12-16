@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:02:27.895904+00:00",
+  "updated": "2026-12-16T18:02:55.406638+00:00",
   "coverage": 43,
   "method": "Reads selected recent ASX announcement PDFs for leading candidates and core holdings. Detects guidance, capital raising/dilution, debt/liquidity, cash burn, capex, customer concentration, contracts and execution evidence, plus sector-specific disclosure snippets. Evidence is heuristic and retained with source document metadata for auditability.",
   "companies": [
@@ -62,9 +62,9 @@
           "textChars": 5121
         }
       ],
-      "announcementsReviewed": 224,
+      "announcementsReviewed": 220,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:56:50.979143+00:00"
+      "analysedAt": "2026-12-16T17:57:12.088425+00:00"
     },
     {
       "ticker": "ALL",
@@ -122,9 +122,9 @@
           "textChars": 4800
         }
       ],
-      "announcementsReviewed": 90,
+      "announcementsReviewed": 89,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:56:58.072981+00:00"
+      "analysedAt": "2026-12-16T17:57:20.370253+00:00"
     },
     {
       "ticker": "TLS",
@@ -204,9 +204,9 @@
           "textChars": 30161
         }
       ],
-      "announcementsReviewed": 86,
+      "announcementsReviewed": 87,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:57:07.134891+00:00"
+      "analysedAt": "2026-12-16T17:57:28.559489+00:00"
     },
     {
       "ticker": "XRO",
@@ -261,7 +261,7 @@
       ],
       "announcementsReviewed": 53,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:57:13.596704+00:00"
+      "analysedAt": "2026-12-16T17:57:35.254650+00:00"
     },
     {
       "ticker": "CSL",
@@ -339,7 +339,7 @@
       ],
       "announcementsReviewed": 82,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:57:19.852817+00:00"
+      "analysedAt": "2026-12-16T17:57:41.454490+00:00"
     },
     {
       "ticker": "SHL",
@@ -414,82 +414,7 @@
       ],
       "announcementsReviewed": 37,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:57:27.472606+00:00"
-    },
-    {
-      "ticker": "PME",
-      "status": "OK",
-      "evidenceScore": 62,
-      "evidenceRisk": 35,
-      "managementDeliveryScore": 58,
-      "evidencePositives": [
-        "Recent disclosures contain contract/customer win evidence.",
-        "Recent disclosures show delivery/commissioning milestones being achieved."
-      ],
-      "evidenceFlags": [
-        {
-          "severity": "LOW",
-          "text": "Options, performance rights or convertibles may add future dilution."
-        }
-      ],
-      "evidenceSummary": "Positive evidence: Recent disclosures contain contract/customer win evidence. Recent disclosures show delivery/commissioning milestones being achieved. Risks: Options, performance rights or convertibles may add future dilution.",
-      "evidenceSignals": {
-        "capital_raise": [],
-        "options_issue": [
-          "vanced our AI strategy further, entering a Heads of Agreement, with Sydney based AI cardiology company EchoIQ committing an initial A$10 million via convertible notes (with an option for a further A$10 million upon FDA clearance of EchoSolv HF). The Master Agreement for the convertible note was signed on 14 Augu",
-          "tial A$10 million via convertible notes (with an option for a further A$10 million upon FDA clearance of EchoSolv HF). The Master Agreement for the convertible note was signed on 14 August 2026. The Heads of Agreement also envisages that the company will become a reseller of the EchoSolv suite. This is in line w"
-        ],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [],
-        "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [
-          "plus cardiology announced in July 2025 and a 7-year A$90 million contract with Beth Israel Lahey Health announced in May 2026, with a further seven new contract wins across multiple market segments in North America. The company also successfully renewed six client contracts, each for a full 5-year term maint"
-        ],
-        "contract_loss": [],
-        "execution_positive": [
-          "urope, 9 US contracts signed worth total of $407m \u2022 Renewals \u2013 Renewed 6 out of 6 contracts on long term, 5-year extensions \u2022 Implementations \u2013 On or ahead of schedule \u2022 Cardiology \u2013 gaining traction UC Health Colorado, Vancouver Clinic & Others \u2022 New Products \u2013 Digital pathology and AI optimized Reporting module \u2022"
-        ],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "contract",
-          "evidence": "to $273.5m, an increase of 28.4% (refer to financial outcomes Page 19 for details of constant currency). \u2022 Minimum contracted revenue over the next 5 years increased to $1.3b, +41%. \u2022 Net cash inflows from operating activities for the curre"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-08-18",
-          "headline": "Annual Report FY26 98 pages 2.4MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126343",
-          "textChars": 28525
-        },
-        {
-          "date": "2026-11-25",
-          "headline": "Results AGM 2026 2 pages 317.1KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170465",
-          "textChars": 2536
-        },
-        {
-          "date": "2026-08-18",
-          "headline": "PME FY26 results presentation 67 pages 5.0MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126318",
-          "textChars": 4744
-        }
-      ],
-      "announcementsReviewed": 29,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:57:35.807409+00:00"
+      "analysedAt": "2026-12-16T17:57:49.959057+00:00"
     },
     {
       "ticker": "DTL",
@@ -561,7 +486,7 @@
       ],
       "announcementsReviewed": 21,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:57:43.232631+00:00"
+      "analysedAt": "2026-12-16T17:57:57.320529+00:00"
     },
     {
       "ticker": "CPU",
@@ -636,64 +561,82 @@
       ],
       "announcementsReviewed": 31,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:57:49.832708+00:00"
+      "analysedAt": "2026-12-16T17:58:03.781985+00:00"
     },
     {
-      "ticker": "AIA",
+      "ticker": "PME",
       "status": "OK",
-      "evidenceScore": 50,
-      "evidenceRisk": 30,
-      "managementDeliveryScore": 50,
-      "evidencePositives": [],
-      "evidenceFlags": [],
-      "evidenceSummary": "No strong positive or negative disclosure signal was detected in the selected recent documents.",
+      "evidenceScore": 62,
+      "evidenceRisk": 35,
+      "managementDeliveryScore": 58,
+      "evidencePositives": [
+        "Recent disclosures contain contract/customer win evidence.",
+        "Recent disclosures show delivery/commissioning milestones being achieved."
+      ],
+      "evidenceFlags": [
+        {
+          "severity": "LOW",
+          "text": "Options, performance rights or convertibles may add future dilution."
+        }
+      ],
+      "evidenceSummary": "Positive evidence: Recent disclosures contain contract/customer win evidence. Recent disclosures show delivery/commissioning milestones being achieved. Risks: Options, performance rights or convertibles may add future dilution.",
       "evidenceSignals": {
         "capital_raise": [],
-        "options_issue": [],
+        "options_issue": [
+          "vanced our AI strategy further, entering a Heads of Agreement, with Sydney based AI cardiology company EchoIQ committing an initial A$10 million via convertible notes (with an option for a further A$10 million upon FDA clearance of EchoSolv HF). The Master Agreement for the convertible note was signed on 14 Augu",
+          "tial A$10 million via convertible notes (with an option for a further A$10 million upon FDA clearance of EchoSolv HF). The Master Agreement for the convertible note was signed on 14 August 2026. The Heads of Agreement also envisages that the company will become a reseller of the EchoSolv suite. This is in line w"
+        ],
         "guidance_raise": [],
         "guidance_reaffirm": [],
         "guidance_cut": [],
         "debt_refi_positive": [],
         "debt_stress": [],
         "cash_burn": [],
-        "capex": [
-          "and runway, taxiways and aprons in 2026 and we have also reversed out the revaluations of land in 2025; \u2022 reversed out the impact of unrealised capital expenditure write - offs, impairments and termination cost expenses in 2025. These fixed asset write - offs, impairments and termination costs are not consid"
-        ],
+        "capex": [],
         "capex_overrun": [],
         "major_customer": [],
-        "contract_win": [],
+        "contract_win": [
+          "plus cardiology announced in July 2025 and a 7-year A$90 million contract with Beth Israel Lahey Health announced in May 2026, with a further seven new contract wins across multiple market segments in North America. The company also successfully renewed six client contracts, each for a full 5-year term maint"
+        ],
         "contract_loss": [],
-        "execution_positive": [],
+        "execution_positive": [
+          "urope, 9 US contracts signed worth total of $407m \u2022 Renewals \u2013 Renewed 6 out of 6 contracts on long term, 5-year extensions \u2022 Implementations \u2013 On or ahead of schedule \u2022 Cardiology \u2013 gaining traction UC Health Colorado, Vancouver Clinic & Others \u2022 New Products \u2013 Digital pathology and AI optimized Reporting module \u2022"
+        ],
         "execution_negative": []
       },
       "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [],
-      "evidenceDocuments": [
+      "sectorEvidence": [
         {
-          "date": "2026-08-20",
-          "headline": "AIA - FY26 Annual Results 254 pages 29.5MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127171",
-          "textChars": 20075
-        },
-        {
-          "date": "2026-07-22",
-          "headline": "AIA - Analyst and media webcast for FY26 annual results 1 page 337.4KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116916",
-          "textChars": 960
-        },
-        {
-          "date": "2026-12-15",
-          "headline": "November 2026 Monthly traffic update 1 page 730.0KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178668",
-          "textChars": 5467
+          "metric": "contract",
+          "evidence": "to $273.5m, an increase of 28.4% (refer to financial outcomes Page 19 for details of constant currency). \u2022 Minimum contracted revenue over the next 5 years increased to $1.3b, +41%. \u2022 Net cash inflows from operating activities for the curre"
         }
       ],
-      "announcementsReviewed": 39,
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-18",
+          "headline": "Annual Report FY26 98 pages 2.4MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126343",
+          "textChars": 28525
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "Results AGM 2026 2 pages 317.1KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170465",
+          "textChars": 2536
+        },
+        {
+          "date": "2026-08-18",
+          "headline": "PME FY26 results presentation 67 pages 5.0MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126318",
+          "textChars": 4744
+        }
+      ],
+      "announcementsReviewed": 29,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:57:57.912807+00:00"
+      "analysedAt": "2026-12-16T17:58:11.918300+00:00"
     },
     {
       "ticker": "S32",
@@ -772,82 +715,9 @@
           "textChars": 5757
         }
       ],
-      "announcementsReviewed": 93,
+      "announcementsReviewed": 92,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:58:07.335773+00:00"
-    },
-    {
-      "ticker": "WOR",
-      "status": "OK",
-      "evidenceScore": 42,
-      "evidenceRisk": 39,
-      "managementDeliveryScore": 40,
-      "evidencePositives": [],
-      "evidenceFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Recent disclosures contain delay, deferral or operating interruption language."
-        }
-      ],
-      "evidenceSummary": "Risks: Recent disclosures contain delay, deferral or operating interruption language.",
-      "evidenceSignals": {
-        "capital_raise": [],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [],
-        "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [],
-        "execution_negative": [
-          "Our financial performance for the year was impacted by the conflict in the Middle East, where we encountered supply chain disruption and customers\u2019 delayed investment in the region. Whilst the Middle East has been identified as a strong growth market, the duration of the conflict remains uncertain. The",
-          "was lower than the prior year. This reflected softer market conditions in parts of our business, the impact of disruptions to project execution and delayed customer investment in the Middle East, and the foreign currency translation impact resulting from a strengthening of the Australian dollar While t",
-          "ment FY26 headwinds, but medium-term growth drivers remain intact External dynamics Impact on Worley Looking ahead Middle East instability Project delays and lower work volumes impacted growth in FY26 While timing of a recovery is uncertain, Worley remains in regular dialogue with customers and m"
-        ]
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "backlog",
-          "evidence": "des progress on major project Venture Global\u2019s CP2 which reached Final Investment Decision on both Phase 1 and 2. Our backlog increased to $13.8 billion from $12.7 billion as at 30 June 2025 ($15.0 billion on a constant currency basis). This re"
-        },
-        {
-          "metric": "contract",
-          "evidence": "July 2025. Worley had been providing engineering, procurement and construction planning services under a reimbursable contract so that only the remaining scope of work was moved into backlog during the period. 3. ExxonMobil\u2019s Baytown Blue Hydro"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-08-26",
-          "headline": "Annual Report to shareholders 176 pages 26.0MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130216",
-          "textChars": 19386
-        },
-        {
-          "date": "2026-11-19",
-          "headline": "Results of Meeting 2 pages 174.2KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167931",
-          "textChars": 1263
-        },
-        {
-          "date": "2026-08-26",
-          "headline": "ASX presentation - Full year results 2026 47 pages 5.7MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130212",
-          "textChars": 15147
-        }
-      ],
-      "announcementsReviewed": 74,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:58:19.727529+00:00"
+      "analysedAt": "2026-12-16T17:58:20.540760+00:00"
     },
     {
       "ticker": "ASX",
@@ -925,7 +795,137 @@
       ],
       "announcementsReviewed": 52,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:58:27.088655+00:00"
+      "analysedAt": "2026-12-16T17:58:29.151206+00:00"
+    },
+    {
+      "ticker": "AIA",
+      "status": "OK",
+      "evidenceScore": 50,
+      "evidenceRisk": 30,
+      "managementDeliveryScore": 50,
+      "evidencePositives": [],
+      "evidenceFlags": [],
+      "evidenceSummary": "No strong positive or negative disclosure signal was detected in the selected recent documents.",
+      "evidenceSignals": {
+        "capital_raise": [],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [
+          "and runway, taxiways and aprons in 2026 and we have also reversed out the revaluations of land in 2025; \u2022 reversed out the impact of unrealised capital expenditure write - offs, impairments and termination cost expenses in 2025. These fixed asset write - offs, impairments and termination costs are not consid"
+        ],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [],
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-20",
+          "headline": "AIA - FY26 Annual Results 254 pages 29.5MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127171",
+          "textChars": 20075
+        },
+        {
+          "date": "2026-07-22",
+          "headline": "AIA - Analyst and media webcast for FY26 annual results 1 page 337.4KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116916",
+          "textChars": 960
+        },
+        {
+          "date": "2026-12-15",
+          "headline": "November 2026 Monthly traffic update 1 page 730.0KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178668",
+          "textChars": 5467
+        }
+      ],
+      "announcementsReviewed": 39,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T17:58:39.682617+00:00"
+    },
+    {
+      "ticker": "WOR",
+      "status": "OK",
+      "evidenceScore": 42,
+      "evidenceRisk": 39,
+      "managementDeliveryScore": 40,
+      "evidencePositives": [],
+      "evidenceFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Recent disclosures contain delay, deferral or operating interruption language."
+        }
+      ],
+      "evidenceSummary": "Risks: Recent disclosures contain delay, deferral or operating interruption language.",
+      "evidenceSignals": {
+        "capital_raise": [],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": [
+          "Our financial performance for the year was impacted by the conflict in the Middle East, where we encountered supply chain disruption and customers\u2019 delayed investment in the region. Whilst the Middle East has been identified as a strong growth market, the duration of the conflict remains uncertain. The",
+          "was lower than the prior year. This reflected softer market conditions in parts of our business, the impact of disruptions to project execution and delayed customer investment in the Middle East, and the foreign currency translation impact resulting from a strengthening of the Australian dollar While t",
+          "ment FY26 headwinds, but medium-term growth drivers remain intact External dynamics Impact on Worley Looking ahead Middle East instability Project delays and lower work volumes impacted growth in FY26 While timing of a recovery is uncertain, Worley remains in regular dialogue with customers and m"
+        ]
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [
+        {
+          "metric": "backlog",
+          "evidence": "des progress on major project Venture Global\u2019s CP2 which reached Final Investment Decision on both Phase 1 and 2. Our backlog increased to $13.8 billion from $12.7 billion as at 30 June 2025 ($15.0 billion on a constant currency basis). This re"
+        },
+        {
+          "metric": "contract",
+          "evidence": "July 2025. Worley had been providing engineering, procurement and construction planning services under a reimbursable contract so that only the remaining scope of work was moved into backlog during the period. 3. ExxonMobil\u2019s Baytown Blue Hydro"
+        }
+      ],
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-26",
+          "headline": "Annual Report to shareholders 176 pages 26.0MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130216",
+          "textChars": 19386
+        },
+        {
+          "date": "2026-11-19",
+          "headline": "Results of Meeting 2 pages 174.2KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167931",
+          "textChars": 1263
+        },
+        {
+          "date": "2026-08-26",
+          "headline": "ASX presentation - Full year results 2026 47 pages 5.7MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130212",
+          "textChars": 15147
+        }
+      ],
+      "announcementsReviewed": 74,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T17:58:53.295748+00:00"
     },
     {
       "ticker": "TWE",
@@ -987,7 +987,7 @@
       ],
       "announcementsReviewed": 40,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:58:35.992879+00:00"
+      "analysedAt": "2026-12-16T17:59:02.671942+00:00"
     },
     {
       "ticker": "RMD",
@@ -1056,7 +1056,7 @@
       ],
       "announcementsReviewed": 64,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:58:43.312520+00:00"
+      "analysedAt": "2026-12-16T17:59:09.963845+00:00"
     },
     {
       "ticker": "QBE",
@@ -1120,7 +1120,7 @@
       ],
       "announcementsReviewed": 39,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:58:50.383142+00:00"
+      "analysedAt": "2026-12-16T17:59:17.202589+00:00"
     },
     {
       "ticker": "LYC",
@@ -1221,7 +1221,7 @@
       ],
       "announcementsReviewed": 40,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:58:58.496575+00:00"
+      "analysedAt": "2026-12-16T17:59:25.030108+00:00"
     },
     {
       "ticker": "IAG",
@@ -1283,7 +1283,7 @@
       ],
       "announcementsReviewed": 34,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:59:06.363635+00:00"
+      "analysedAt": "2026-12-16T17:59:34.359271+00:00"
     },
     {
       "ticker": "MPL",
@@ -1355,7 +1355,74 @@
       ],
       "announcementsReviewed": 33,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:59:14.148984+00:00"
+      "analysedAt": "2026-12-16T17:59:42.636542+00:00"
+    },
+    {
+      "ticker": "CAR",
+      "status": "OK",
+      "evidenceScore": 46,
+      "evidenceRisk": 35,
+      "managementDeliveryScore": 50,
+      "evidencePositives": [],
+      "evidenceFlags": [
+        {
+          "severity": "LOW",
+          "text": "Options, performance rights or convertibles may add future dilution."
+        }
+      ],
+      "evidenceSummary": "Risks: Options, performance rights or convertibles may add future dilution.",
+      "evidenceSignals": {
+        "capital_raise": [],
+        "options_issue": [
+          "lculating the required majority on a poll. 4(a) Grant of Rights to the MD and CEO, in respect of the FY26 STI Ordinary 3,637,722 1.24% 4(b) Grant of Performance Rights to the MD and CEO, in respect of the FY27-29 LTI Ordinary 34,153,583 11.66% 3(a) Re-election of Mr. Walter Pisciotta OAM as a Director Ordinary 1,"
+        ],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [
+        {
+          "metric": "ebitda margin",
+          "evidence": "Cash Flow Conversion 100% Adjusted NPAT in constant currency $407m 11% Proforma EBITDA in constant currency with a 56% EBITDA margin $700m 12% These results reflect strong execution, balancing investment in growth with strong cost discipline which po"
+        }
+      ],
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-10",
+          "headline": "FY26 Appendix 4E and Annual Report 153 pages 7.1MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123323",
+          "textChars": 21241
+        },
+        {
+          "date": "2026-10-30",
+          "headline": "Results of Meeting 2 pages 296.9KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160195",
+          "textChars": 3128
+        },
+        {
+          "date": "2026-08-10",
+          "headline": "FY26 Results Presentation 46 pages 4.0MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123331",
+          "textChars": 6989
+        }
+      ],
+      "announcementsReviewed": 65,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T17:59:51.890624+00:00"
     },
     {
       "ticker": "STO",
@@ -1428,27 +1495,20 @@
       ],
       "announcementsReviewed": 32,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:59:22.544842+00:00"
+      "analysedAt": "2026-12-16T17:59:57.824686+00:00"
     },
     {
-      "ticker": "CAR",
+      "ticker": "DMP",
       "status": "OK",
-      "evidenceScore": 46,
-      "evidenceRisk": 35,
+      "evidenceScore": 50,
+      "evidenceRisk": 30,
       "managementDeliveryScore": 50,
       "evidencePositives": [],
-      "evidenceFlags": [
-        {
-          "severity": "LOW",
-          "text": "Options, performance rights or convertibles may add future dilution."
-        }
-      ],
-      "evidenceSummary": "Risks: Options, performance rights or convertibles may add future dilution.",
+      "evidenceFlags": [],
+      "evidenceSummary": "No strong positive or negative disclosure signal was detected in the selected recent documents.",
       "evidenceSignals": {
         "capital_raise": [],
-        "options_issue": [
-          "lculating the required majority on a poll. 4(a) Grant of Rights to the MD and CEO, in respect of the FY26 STI Ordinary 3,637,722 1.24% 4(b) Grant of Performance Rights to the MD and CEO, in respect of the FY27-29 LTI Ordinary 34,153,583 11.66% 3(a) Re-election of Mr. Walter Pisciotta OAM as a Director Ordinary 1,"
-        ],
+        "options_issue": [],
         "guidance_raise": [],
         "guidance_reaffirm": [],
         "guidance_cut": [],
@@ -1466,36 +1526,256 @@
       "sectorEvidenceFamily": "industrials",
       "sectorEvidence": [
         {
-          "metric": "ebitda margin",
-          "evidence": "Cash Flow Conversion 100% Adjusted NPAT in constant currency $407m 11% Proforma EBITDA in constant currency with a 56% EBITDA margin $700m 12% These results reflect strong execution, balancing investment in growth with strong cost discipline which po"
+          "metric": "contract",
+          "evidence": "g the information \u2013 a copy of each document, endorsed with a statement that the copy is a true copy; and (b) for each contract, scheme or arrangement, or other agreement that is not both in writing and readily available to the person giving the"
         }
       ],
       "evidenceDocuments": [
         {
-          "date": "2026-08-10",
-          "headline": "FY26 Appendix 4E and Annual Report 153 pages 7.1MB",
+          "date": "2026-08-26",
+          "headline": "FY26 Appendix 4E / Annual Report 178 pages 13.9MB",
           "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123323",
-          "textChars": 21241
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130285",
+          "textChars": 18393
+        },
+        {
+          "date": "2026-12-15",
+          "headline": "Ceasing to be a substantial holder 8 pages 495.3KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179045",
+          "textChars": 23178
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "Change in substantial holding 8 pages 488.1KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177575",
+          "textChars": 22926
+        }
+      ],
+      "announcementsReviewed": 46,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T18:00:06.985201+00:00"
+    },
+    {
+      "ticker": "TCL",
+      "status": "OK",
+      "evidenceScore": 50,
+      "evidenceRisk": 39,
+      "managementDeliveryScore": 48,
+      "evidencePositives": [
+        "Recent disclosures show delivery/commissioning milestones being achieved."
+      ],
+      "evidenceFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Recent disclosures contain delay, deferral or operating interruption language."
+        }
+      ],
+      "evidenceSummary": "Positive evidence: Recent disclosures show delivery/commissioning milestones being achieved. Risks: Recent disclosures contain delay, deferral or operating interruption language.",
+      "evidenceSignals": {
+        "capital_raise": [],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [
+          "ons are intended to identify forward-looking statements. Indications of, and guidance on, future earnings, financial position, costs, distributions, capex requirements, performance, interest rate and CPI sensitivity and emission reduction targets are also forward-looking statements as are statements re"
+        ],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [
+          "partners have invested in building and managing toll roads in Sydney.\u201d \"During the year, we completed the Northern Extension of the 495 Express Lanes ahead of schedule, which is already delivering significant benefits to customers. We also opened the West Gate Tunnel Project, representing the largest addition to Me"
+        ],
+        "execution_negative": [
+          "arried 2(d) Re-election of Timothy Reed as a director (THL and TIL) Carried 3 Adoption of the Remuneration Report (THL and TIL) Carried 4 Grant of deferred securities and performance awards to the CEO and Managing Director (THL, TIL and THT) Carried Investor enquiries Craig Stafford, CFA General M",
+          "counted in calculating the required majority on a poll. Ordinary Shares Unit value** $102,477,219 $30,753,840 Carried $67,187,728 Item 4 Grant of deferred securities and performance awards to the CEO and Managing Director (THL, TIL and THT) 6,891,049 10,510,484 3,154,2402,439,547,624 $23,785,589,334 I",
+          "supported by strong housing construction up +20.2% year-on-year6 \u2022 +10% ADT on 495, driven by NEXT opening \u2022 1H26 volumes impacted by Government shutdown in Q2 moderating growth \u23bb North America ADT 1H26 +3.5% vs 2H26 +7.6%8 Sydney 1.2% Melbourne 3.1%2 Brisbane"
+        ]
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [
+        {
+          "metric": "contract",
+          "evidence": "Non-recurring items in FY26 include commercial receipts from third parties in connection with the Group\u2019s construction contracts recognised of $47m. FY25 non-recurring items include ConnectEast litigation liability costs recognised of $143m and re"
+        },
+        {
+          "metric": "ebitda margin",
+          "evidence": "7.5% and supported by proportional toll revenue growth of 6.7% to $3,982 million and operating costs growth6 of 3.3%. EBITDA margin improved to 75.7% from 74.9% in FY25 \u2022 Strong balance sheet with corporate liquidity of $3.7 billion at 30 June 20267."
+        },
+        {
+          "metric": "capex",
+          "evidence": "forward-looking statements. Indications of, and guidance on, future earnings, financial position, costs, distributions, capex requirements, performance, interest rate and CPI sensitivity and emission reduction targets are also forward-looking s"
+        }
+      ],
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-13",
+          "headline": "Transurban FY26 results and FY27 distribution guidance 8 pages 224.1KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124631",
+          "textChars": 18445
+        },
+        {
+          "date": "2026-10-21",
+          "headline": "Results of 2026 Annual General Meetings 2 pages 222.8KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155228",
+          "textChars": 3779
+        },
+        {
+          "date": "2026-08-13",
+          "headline": "Transurban FY26 investor presentation 74 pages 9.3MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124632",
+          "textChars": 19684
+        }
+      ],
+      "announcementsReviewed": 47,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T18:00:14.626279+00:00"
+    },
+    {
+      "ticker": "COL",
+      "status": "OK",
+      "evidenceScore": 46,
+      "evidenceRisk": 35,
+      "managementDeliveryScore": 50,
+      "evidencePositives": [],
+      "evidenceFlags": [
+        {
+          "severity": "LOW",
+          "text": "Options, performance rights or convertibles may add future dilution."
+        }
+      ],
+      "evidenceSummary": "Risks: Options, performance rights or convertibles may add future dilution.",
+      "evidenceSignals": {
+        "capital_raise": [],
+        "options_issue": [
+          "centive grant of STI Shares to the Managing Director and Chief Executive Officer Ordinary Carried Item 5 Approval of long-term incentive grant of performance rights to the Managing Director and Chief Executive Officer Ordinary Carried For personal use only DOCUMENT 2026-10-30 2027 First Quarter Sales Results 6"
+        ],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [],
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-25",
+          "headline": "Appendix 4E & 2026 Annual Report 188 pages 23.2MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129459",
+          "textChars": 16026
+        },
+        {
+          "date": "2026-11-06",
+          "headline": "Results of Meeting 2 pages 278.2KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163002",
+          "textChars": 2647
         },
         {
           "date": "2026-10-30",
-          "headline": "Results of Meeting 2 pages 296.9KB",
+          "headline": "2027 First Quarter Sales Results 6 pages 466.1KB",
           "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160195",
-          "textChars": 3128
-        },
-        {
-          "date": "2026-08-10",
-          "headline": "FY26 Results Presentation 46 pages 4.0MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123331",
-          "textChars": 6989
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159755",
+          "textChars": 11645
         }
       ],
-      "announcementsReviewed": 65,
+      "announcementsReviewed": 33,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:59:31.567049+00:00"
+      "analysedAt": "2026-12-16T18:00:23.988400+00:00"
+    },
+    {
+      "ticker": "ORG",
+      "status": "OK",
+      "evidenceScore": 38,
+      "evidenceRisk": 44,
+      "managementDeliveryScore": 50,
+      "evidencePositives": [],
+      "evidenceFlags": [
+        {
+          "severity": "HIGH",
+          "text": "Recent disclosures indicate rising project/capital costs."
+        }
+      ],
+      "evidenceSummary": "Risks: Recent disclosures indicate rising project/capital costs.",
+      "evidenceSignals": {
+        "capital_raise": [],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [
+          "egrated Gas Energy Markets Capital Expenditure Data Tables Conversion & abbreviation Analyst notes Directory QUARTERLY REPORT SEPTEMBER 2026 APLNG capital expenditure Quarterly APLNG1 capex (APLNG 100%) 278278278 236236236 226226 228228 5151 88 Sustain and Other Exploration and Appraisal Jun-26 QTR Sep-26 QTR (1) A",
+          "of the battery portfolio. Australia Pacific LNG production is estimated at 625\u2013670 PJ (APLNG 100 per cent), reflecting natural field decline. Total capital expenditure and operating expenditure is expected to be $3.0\u2013$3.3 billion with increased drilling activity planned to partially offset natural field decline in",
+          ") Energy Markets Electricity sales TWh 9.5 9.4 1% 9.2 3% 9.5 9.2 3% Natural gas sales PJ 48.1 39.2 22% 51.9 (7%) 48.1 51.9 (7%) Origin consolidated Capex $m 152 226 (33%) 199 (23%) 152 199 (23%) Investments $m 210 8 n/m (0) n/m 210 (0) n/m For further information: MEDIA INVESTORS Anneliis Allen Liam Ba"
+        ],
+        "capex_overrun": [
+          "28228 3636 88 Sustain and Other Exploration and Appraisal FYTD-26 (Sep-25 QTR) FYTD-27 (Sep-26 QTR) (1) APLNG capex is reported on an accrual basis \u2022 Capex in FYTD-27 increased by $17 million driven by higher well delivery activity, partially offset by lower exploration spend and timing of non-operated development. For per"
+        ],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [
+        {
+          "metric": "contract",
+          "evidence": "et by a change in sales mix with lower LNG spot sales. \u2013 Domestic revenue up 14% primarily driven by higher short-term contract volumes. FYTD-26 vs FYTD-27 (APLNG 100%) ($m) 2,1242,1242,124 2,6012,6012,601 372372 (166)(166) (29)(29) 177177 1,7521,"
+        },
+        {
+          "metric": "capex",
+          "evidence": "sales TWh 9.5 9.4 1% 9.2 3% 9.5 9.2 3% Natural gas sales PJ 48.1 39.2 22% 51.9 (7%) 48.1 51.9 (7%) Origin consolidated Capex $m 152 226 (33%) 199 (23%) 152 199 (23%) Investments $m 210 8 n/m (0) n/m 210 (0) n/m For further information: MEDIA IN"
+        }
+      ],
+      "evidenceDocuments": [
+        {
+          "date": "2026-10-30",
+          "headline": "September 2026 Quarterly Report 28 pages 1.8MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159707",
+          "textChars": 10138
+        },
+        {
+          "date": "2026-10-14",
+          "headline": "2026 Annual General Meeting - Results of Meeting 2 pages 156.3KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152251",
+          "textChars": 1857
+        },
+        {
+          "date": "2026-08-13",
+          "headline": "Full Year Results 2026 5 pages 280.1KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124676",
+          "textChars": 9579
+        }
+      ],
+      "announcementsReviewed": 31,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T18:00:29.297423+00:00"
     },
     {
       "ticker": "NEC",
@@ -1587,287 +1867,7 @@
       ],
       "announcementsReviewed": 33,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:59:38.515296+00:00"
-    },
-    {
-      "ticker": "COL",
-      "status": "OK",
-      "evidenceScore": 46,
-      "evidenceRisk": 35,
-      "managementDeliveryScore": 50,
-      "evidencePositives": [],
-      "evidenceFlags": [
-        {
-          "severity": "LOW",
-          "text": "Options, performance rights or convertibles may add future dilution."
-        }
-      ],
-      "evidenceSummary": "Risks: Options, performance rights or convertibles may add future dilution.",
-      "evidenceSignals": {
-        "capital_raise": [],
-        "options_issue": [
-          "centive grant of STI Shares to the Managing Director and Chief Executive Officer Ordinary Carried Item 5 Approval of long-term incentive grant of performance rights to the Managing Director and Chief Executive Officer Ordinary Carried For personal use only DOCUMENT 2026-10-30 2027 First Quarter Sales Results 6"
-        ],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [],
-        "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [],
-      "evidenceDocuments": [
-        {
-          "date": "2026-08-25",
-          "headline": "Appendix 4E & 2026 Annual Report 188 pages 23.2MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129459",
-          "textChars": 16026
-        },
-        {
-          "date": "2026-11-06",
-          "headline": "Results of Meeting 2 pages 278.2KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163002",
-          "textChars": 2647
-        },
-        {
-          "date": "2026-10-30",
-          "headline": "2027 First Quarter Sales Results 6 pages 466.1KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159755",
-          "textChars": 11645
-        }
-      ],
-      "announcementsReviewed": 33,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:59:48.291607+00:00"
-    },
-    {
-      "ticker": "TCL",
-      "status": "OK",
-      "evidenceScore": 50,
-      "evidenceRisk": 39,
-      "managementDeliveryScore": 48,
-      "evidencePositives": [
-        "Recent disclosures show delivery/commissioning milestones being achieved."
-      ],
-      "evidenceFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Recent disclosures contain delay, deferral or operating interruption language."
-        }
-      ],
-      "evidenceSummary": "Positive evidence: Recent disclosures show delivery/commissioning milestones being achieved. Risks: Recent disclosures contain delay, deferral or operating interruption language.",
-      "evidenceSignals": {
-        "capital_raise": [],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [
-          "ons are intended to identify forward-looking statements. Indications of, and guidance on, future earnings, financial position, costs, distributions, capex requirements, performance, interest rate and CPI sensitivity and emission reduction targets are also forward-looking statements as are statements re"
-        ],
-        "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [
-          "partners have invested in building and managing toll roads in Sydney.\u201d \"During the year, we completed the Northern Extension of the 495 Express Lanes ahead of schedule, which is already delivering significant benefits to customers. We also opened the West Gate Tunnel Project, representing the largest addition to Me"
-        ],
-        "execution_negative": [
-          "arried 2(d) Re-election of Timothy Reed as a director (THL and TIL) Carried 3 Adoption of the Remuneration Report (THL and TIL) Carried 4 Grant of deferred securities and performance awards to the CEO and Managing Director (THL, TIL and THT) Carried Investor enquiries Craig Stafford, CFA General M",
-          "counted in calculating the required majority on a poll. Ordinary Shares Unit value** $102,477,219 $30,753,840 Carried $67,187,728 Item 4 Grant of deferred securities and performance awards to the CEO and Managing Director (THL, TIL and THT) 6,891,049 10,510,484 3,154,2402,439,547,624 $23,785,589,334 I",
-          "supported by strong housing construction up +20.2% year-on-year6 \u2022 +10% ADT on 495, driven by NEXT opening \u2022 1H26 volumes impacted by Government shutdown in Q2 moderating growth \u23bb North America ADT 1H26 +3.5% vs 2H26 +7.6%8 Sydney 1.2% Melbourne 3.1%2 Brisbane"
-        ]
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "contract",
-          "evidence": "Non-recurring items in FY26 include commercial receipts from third parties in connection with the Group\u2019s construction contracts recognised of $47m. FY25 non-recurring items include ConnectEast litigation liability costs recognised of $143m and re"
-        },
-        {
-          "metric": "ebitda margin",
-          "evidence": "7.5% and supported by proportional toll revenue growth of 6.7% to $3,982 million and operating costs growth6 of 3.3%. EBITDA margin improved to 75.7% from 74.9% in FY25 \u2022 Strong balance sheet with corporate liquidity of $3.7 billion at 30 June 20267."
-        },
-        {
-          "metric": "capex",
-          "evidence": "forward-looking statements. Indications of, and guidance on, future earnings, financial position, costs, distributions, capex requirements, performance, interest rate and CPI sensitivity and emission reduction targets are also forward-looking s"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-08-13",
-          "headline": "Transurban FY26 results and FY27 distribution guidance 8 pages 224.1KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124631",
-          "textChars": 18445
-        },
-        {
-          "date": "2026-10-21",
-          "headline": "Results of 2026 Annual General Meetings 2 pages 222.8KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155228",
-          "textChars": 3779
-        },
-        {
-          "date": "2026-08-13",
-          "headline": "Transurban FY26 investor presentation 74 pages 9.3MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124632",
-          "textChars": 19684
-        }
-      ],
-      "announcementsReviewed": 47,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T02:59:55.262231+00:00"
-    },
-    {
-      "ticker": "DMP",
-      "status": "OK",
-      "evidenceScore": 50,
-      "evidenceRisk": 30,
-      "managementDeliveryScore": 50,
-      "evidencePositives": [],
-      "evidenceFlags": [],
-      "evidenceSummary": "No strong positive or negative disclosure signal was detected in the selected recent documents.",
-      "evidenceSignals": {
-        "capital_raise": [],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [],
-        "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "contract",
-          "evidence": "g the information \u2013 a copy of each document, endorsed with a statement that the copy is a true copy; and (b) for each contract, scheme or arrangement, or other agreement that is not both in writing and readily available to the person giving the"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-08-26",
-          "headline": "FY26 Appendix 4E / Annual Report 178 pages 13.9MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130285",
-          "textChars": 18393
-        },
-        {
-          "date": "2026-12-15",
-          "headline": "Ceasing to be a substantial holder 8 pages 495.3KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179045",
-          "textChars": 23178
-        },
-        {
-          "date": "2026-12-10",
-          "headline": "Change in substantial holding 8 pages 488.1KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177575",
-          "textChars": 22926
-        }
-      ],
-      "announcementsReviewed": 46,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:00:02.917375+00:00"
-    },
-    {
-      "ticker": "ORG",
-      "status": "OK",
-      "evidenceScore": 38,
-      "evidenceRisk": 44,
-      "managementDeliveryScore": 50,
-      "evidencePositives": [],
-      "evidenceFlags": [
-        {
-          "severity": "HIGH",
-          "text": "Recent disclosures indicate rising project/capital costs."
-        }
-      ],
-      "evidenceSummary": "Risks: Recent disclosures indicate rising project/capital costs.",
-      "evidenceSignals": {
-        "capital_raise": [],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [
-          "egrated Gas Energy Markets Capital Expenditure Data Tables Conversion & abbreviation Analyst notes Directory QUARTERLY REPORT SEPTEMBER 2026 APLNG capital expenditure Quarterly APLNG1 capex (APLNG 100%) 278278278 236236236 226226 228228 5151 88 Sustain and Other Exploration and Appraisal Jun-26 QTR Sep-26 QTR (1) A",
-          "of the battery portfolio. Australia Pacific LNG production is estimated at 625\u2013670 PJ (APLNG 100 per cent), reflecting natural field decline. Total capital expenditure and operating expenditure is expected to be $3.0\u2013$3.3 billion with increased drilling activity planned to partially offset natural field decline in",
-          ") Energy Markets Electricity sales TWh 9.5 9.4 1% 9.2 3% 9.5 9.2 3% Natural gas sales PJ 48.1 39.2 22% 51.9 (7%) 48.1 51.9 (7%) Origin consolidated Capex $m 152 226 (33%) 199 (23%) 152 199 (23%) Investments $m 210 8 n/m (0) n/m 210 (0) n/m For further information: MEDIA INVESTORS Anneliis Allen Liam Ba"
-        ],
-        "capex_overrun": [
-          "28228 3636 88 Sustain and Other Exploration and Appraisal FYTD-26 (Sep-25 QTR) FYTD-27 (Sep-26 QTR) (1) APLNG capex is reported on an accrual basis \u2022 Capex in FYTD-27 increased by $17 million driven by higher well delivery activity, partially offset by lower exploration spend and timing of non-operated development. For per"
-        ],
-        "major_customer": [],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "contract",
-          "evidence": "et by a change in sales mix with lower LNG spot sales. \u2013 Domestic revenue up 14% primarily driven by higher short-term contract volumes. FYTD-26 vs FYTD-27 (APLNG 100%) ($m) 2,1242,1242,124 2,6012,6012,601 372372 (166)(166) (29)(29) 177177 1,7521,"
-        },
-        {
-          "metric": "capex",
-          "evidence": "sales TWh 9.5 9.4 1% 9.2 3% 9.5 9.2 3% Natural gas sales PJ 48.1 39.2 22% 51.9 (7%) 48.1 51.9 (7%) Origin consolidated Capex $m 152 226 (33%) 199 (23%) 152 199 (23%) Investments $m 210 8 n/m (0) n/m 210 (0) n/m For further information: MEDIA IN"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-10-30",
-          "headline": "September 2026 Quarterly Report 28 pages 1.8MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159707",
-          "textChars": 10138
-        },
-        {
-          "date": "2026-10-14",
-          "headline": "2026 Annual General Meeting - Results of Meeting 2 pages 156.3KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152251",
-          "textChars": 1857
-        },
-        {
-          "date": "2026-08-13",
-          "headline": "Full Year Results 2026 5 pages 280.1KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124676",
-          "textChars": 9579
-        }
-      ],
-      "announcementsReviewed": 31,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:00:08.099878+00:00"
+      "analysedAt": "2026-12-16T18:00:37.329620+00:00"
     },
     {
       "ticker": "AMC",
@@ -1920,9 +1920,9 @@
           "textChars": 23109
         }
       ],
-      "announcementsReviewed": 37,
+      "announcementsReviewed": 36,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:00:16.687676+00:00"
+      "analysedAt": "2026-12-16T18:00:46.192772+00:00"
     },
     {
       "ticker": "SUN",
@@ -2009,70 +2009,7 @@
       ],
       "announcementsReviewed": 73,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:00:28.378113+00:00"
-    },
-    {
-      "ticker": "ANZ",
-      "status": "OK",
-      "evidenceScore": 50,
-      "evidenceRisk": 36,
-      "managementDeliveryScore": 50,
-      "evidencePositives": [],
-      "evidenceFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Customer-concentration language appears in recent disclosures; dependency should be checked."
-        }
-      ],
-      "evidenceSummary": "Risks: Customer-concentration language appears in recent disclosures; dependency should be checked.",
-      "evidenceSignals": {
-        "capital_raise": [],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [],
-        "capex_overrun": [],
-        "major_customer": [
-          "alculated based on the number of approved solution design decisions and deliverables (also defined as work packages) in Suncorp Bank Integration and Single Customer Front-End (\u2018SCFE\u2019) program plans, completed as at 30 September 2026. Deliverables in plan vary in size and complexity, and remain subject to change.",
-          "ing the estimated $875m announced at 1H26. Program announced in September 20253 to reduce roles by ~3,500 now complete Accelerate the delivery of the single customer front-end On track to deliver to all Retail and SME customers by September 2027. 45% of activities completed as at end-September 2026.2 Expect"
-        ],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [],
-      "evidenceDocuments": [
-        {
-          "date": "2026-11-09",
-          "headline": "2026 ANZBGL Annual Report 241 pages 9.7MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163347",
-          "textChars": 19531
-        },
-        {
-          "date": "2026-11-09",
-          "headline": "ANZ 2026 Annual Report 349 pages 18.2MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163290",
-          "textChars": 23139
-        },
-        {
-          "date": "2026-11-09",
-          "headline": "ANZ 2026 FY Results Presentation & Investor Discussion Pack 111 pages 13.2MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163272",
-          "textChars": 11860
-        }
-      ],
-      "announcementsReviewed": 62,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:00:41.798745+00:00"
+      "analysedAt": "2026-12-16T18:00:55.697282+00:00"
     },
     {
       "ticker": "GMG",
@@ -2139,9 +2076,9 @@
           "textChars": 7848
         }
       ],
-      "announcementsReviewed": 39,
+      "announcementsReviewed": 38,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:00:53.594172+00:00"
+      "analysedAt": "2026-12-16T18:01:08.549275+00:00"
     },
     {
       "ticker": "WOW",
@@ -2201,9 +2138,9 @@
           "textChars": 26683
         }
       ],
-      "announcementsReviewed": 36,
+      "announcementsReviewed": 37,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:01:02.113320+00:00"
+      "analysedAt": "2026-12-16T18:01:16.248606+00:00"
     },
     {
       "ticker": "JHX",
@@ -2293,67 +2230,7 @@
       ],
       "announcementsReviewed": 149,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:01:10.668458+00:00"
-    },
-    {
-      "ticker": "CBA",
-      "status": "OK",
-      "evidenceScore": 50,
-      "evidenceRisk": 30,
-      "managementDeliveryScore": 50,
-      "evidencePositives": [],
-      "evidenceFlags": [],
-      "evidenceSummary": "No strong positive or negative disclosure signal was detected in the selected recent documents.",
-      "evidenceSignals": {
-        "capital_raise": [],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [],
-        "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "contract",
-          "evidence": "growing by 15%. Operating expenses grew 16% to $1,645 million, predominantly driven by the settlement of the Credit Contracts and Consumer Finance Act 2003 class action proceedings, increased costs due to inflation, and hiring more people to s"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-08-12",
-          "headline": "2026 Annual Report 412 pages 20.2MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124133",
-          "textChars": 44933
-        },
-        {
-          "date": "2026-10-14",
-          "headline": "2026 Annual General Meeting Results 3 pages 229.0KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152439",
-          "textChars": 4015
-        },
-        {
-          "date": "2026-08-12",
-          "headline": "ASB 2026 Full Year Financial Results Media Release 4 pages 256.6KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124262",
-          "textChars": 8445
-        }
-      ],
-      "announcementsReviewed": 111,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:01:20.315979+00:00"
+      "analysedAt": "2026-12-16T18:01:24.913008+00:00"
     },
     {
       "ticker": "GOLD",
@@ -2361,16 +2238,19 @@
       "reason": "Exchange-traded product; issuer operating evidence is not comparable with a company."
     },
     {
-      "ticker": "DRO",
+      "ticker": "ANZ",
       "status": "OK",
-      "evidenceScore": 58,
-      "evidenceRisk": 30,
+      "evidenceScore": 50,
+      "evidenceRisk": 36,
       "managementDeliveryScore": 50,
-      "evidencePositives": [
-        "Recent disclosures contain contract/customer win evidence."
+      "evidencePositives": [],
+      "evidenceFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Customer-concentration language appears in recent disclosures; dependency should be checked."
+        }
       ],
-      "evidenceFlags": [],
-      "evidenceSummary": "Positive evidence: Recent disclosures contain contract/customer win evidence.",
+      "evidenceSummary": "Risks: Customer-concentration language appears in recent disclosures; dependency should be checked.",
       "evidenceSignals": {
         "capital_raise": [],
         "options_issue": [],
@@ -2382,307 +2262,10 @@
         "cash_burn": [],
         "capex": [],
         "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [
-          "ust 2026 is the value of hardware, services, warranties and subscriptions delivered and scheduled for delivery within the period, based on confirmed purchase orders and prevailing exchange rates when reported. 3 Based on FY2026 Committed Revenue and expected deliveries in 2H 2026. For personal use only D"
+        "major_customer": [
+          "alculated based on the number of approved solution design decisions and deliverables (also defined as work packages) in Suncorp Bank Integration and Single Customer Front-End (\u2018SCFE\u2019) program plans, completed as at 30 September 2026. Deliverables in plan vary in size and complexity, and remain subject to change.",
+          "ing the estimated $875m announced at 1H26. Program announced in September 20253 to reduce roles by ~3,500 now complete Accelerate the delivery of the single customer front-end On track to deliver to all Retail and SME customers by September 2027. 45% of activities completed as at end-September 2026.2 Expect"
         ],
-        "contract_loss": [],
-        "execution_positive": [],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "contract",
-          "evidence": "tralised inter-agency procurement panels, with DroneShield becoming an approved supplier on such portals. \u2022 Material contracts announced in the Interim Period comprised those for a Western military end-customer in February 2026 and US Departme"
-        },
-        {
-          "metric": "utilisation",
-          "evidence": "ng existing end-users in Europe and the UK. \u2022 In the United States, the Company continued to benefit from increased utilisation of centralised inter-agency procurement panels, with DroneShield becoming an approved supplier on such portals. \u2022 Ma"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-08-26",
-          "headline": "Half Yearly Report and Accounts 29 pages 941.9KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130270",
-          "textChars": 19597
-        },
-        {
-          "date": "2026-08-26",
-          "headline": "1H 2026 Results - Sustained Growth and Investing for Scale 4 pages 310.0KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130350",
-          "textChars": 9953
-        },
-        {
-          "date": "2026-12-03",
-          "headline": "December 2026 Investor Presentation 21 pages 2.9MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174367",
-          "textChars": 14833
-        }
-      ],
-      "announcementsReviewed": 43,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:01:27.837094+00:00"
-    },
-    {
-      "ticker": "APA",
-      "status": "OK",
-      "evidenceScore": 42,
-      "evidenceRisk": 40,
-      "managementDeliveryScore": 50,
-      "evidencePositives": [],
-      "evidenceFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Recent capital raising/share issuance creates dilution and funding-dependence risk."
-        }
-      ],
-      "evidenceSummary": "Risks: Recent capital raising/share issuance creates dilution and funding-dependence risk.",
-      "evidenceSignals": {
-        "capital_raise": [
-          "r certain non-operating items, less stay-in-business capital expenditure. Stay-in-business capital expenditure comprises operation asset lifecycle replacement costs and technology lifecycle costs. Free Cash Flow per security has been determined using the number of securities entitled to distributions as a",
-          "certain non-operating items, less stay-in-business capital expenditure. Stay-in-business capital expenditure comprises operational asset lifecycle replacement costs and technology lifecycle costs. Underlying earnings before interest, tax, depreciation and amortisation (EBITDA) excludes recurring items aris",
-          "ution. Securities will be allocated to security holders under the DRP for the 2026 final distribution at an amount equal to the allocation price for securities issued pursuant to the DRP, being the 10-day volume weighted average price which commenced 7 trading days after the record date of 30 June 2026. APA Group"
-        ],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [
-          "ee Cash Flow is defined as Operating Cash Flow adjusted for certain non-operating items, less stay-in-business capital expenditure. Stay-in-business capital expenditure comprises operation asset lifecycle replacement costs and technology lifecycle costs. Free Cash Flow per security has been determined using the numb",
-          "e indications of, and guidance on, future earnings and financial position and performance, statements regarding APA Group\u2019s future strategies and capital expenditure, statements regarding estimates of future demand and consumption, and statements regarding APA\u2019s sustainability and climate transition plans and",
-          "tions of, and guidance on, future earnings and financial position and performance, statements regarding APA Group\u2019s future strategies and potential capital expenditure, statements regarding estimates of future demand and consumption, the future gas market and potential pricing and statements regarding APA\u2019s sustain"
-        ],
-        "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "contract",
-          "evidence": "cheme that delivers reliable and affordable gas for end- users, a stable regulatory environment, a return to long-term contracts and a strong liquified natural gas (LNG) export market. We made good progress on our work in the emerging Beetalo"
-        },
-        {
-          "metric": "ebitda margin",
-          "evidence": "l Fraser Chairman For personal use only FY26 overview Our year in numbers UNDERLYING EBITDA +8.3% to $2,183m UNDERLYING EBITDA MARGIN +370bps to 77.9% FREE CASH FLOW (FCF) +3.2% to $1,118m FY26 DPS 58.0cps 1 cps increase on FY25 FY27 UNDERLYING EBITDA G"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-08-20",
-          "headline": "APA FY26 Appendix 4E and Annual Report 248 pages 19.1MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127268",
-          "textChars": 29938
-        },
-        {
-          "date": "2026-10-22",
-          "headline": "Results of 2026 Annual Meeting 2 pages 184.6KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155869",
-          "textChars": 4334
-        },
-        {
-          "date": "2026-08-20",
-          "headline": "APA FY26 Results Presentation 49 pages 12.9MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127302",
-          "textChars": 16415
-        }
-      ],
-      "announcementsReviewed": 41,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:01:38.125897+00:00"
-    },
-    {
-      "ticker": "BHP",
-      "status": "OK",
-      "evidenceScore": 50,
-      "evidenceRisk": 40,
-      "managementDeliveryScore": 58,
-      "evidencePositives": [
-        "Recent disclosures show delivery/commissioning milestones being achieved."
-      ],
-      "evidenceFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Recent capital raising/share issuance creates dilution and funding-dependence risk."
-        }
-      ],
-      "evidenceSummary": "Positive evidence: Recent disclosures show delivery/commissioning milestones being achieved. Risks: Recent capital raising/share issuance creates dilution and funding-dependence risk.",
-      "evidenceSignals": {
-        "capital_raise": [
-          "tralia 60.7 kt \uf0c816% Production decreased primarily due to the underground conveyor belt failure at Carrapateena, disclosed with the FY26 results. A replacement belt was installed and was operational within seven weeks, followed by a progressive ramp-up through September. The conveyor is now operating at full",
-          "to be sold in H1 FY27. In July 2026, there was an unplanned failure of the underground conveyor belt at Carrapateena. No one was injured, however a replacement belt will be required to be installed. The recovery and replacement process is expected to result in up to eight weeks of mine production impact. We",
-          "of the underground conveyor belt at Carrapateena. No one was injured, however a replacement belt will be required to be installed. The recovery and replacement process is expected to result in up to eight weeks of mine production impact. We also plan to increase our anode inventory in FY27 to supply the refi"
-        ],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [
-          "facilities and addition of rail cars to facilitate production of an incremental 4.36 Mtpa 6,900 Late-FY31 Project is 18% complete i Includes project capital expenditure, project operating expenditure, cost to construct right-of-use assets (i.e. Westshore port terminal and third-party rail line) and related contingenc",
-          "acilities and addition of rail cars to facilitate production of an incremental 4.36 Mtpa. 6,900 Late-FY31 Project is 16% complete i Includes: project capital expenditure, project operating expenditure, cost to construct right-of-use assets (i.e. Westshore port terminal and third-party rail line) and related contingenc"
-        ],
-        "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [
-          "ing the safety incident at Peak Downs. 4.4 Mt \uf0c76% Q4 FY26 4.2 Mt Higher production due to increased bypass coal. This was supported by the completion ahead of schedule of the annual wash plant maintenance. For personal use only BHP | Operational review for the quarter ended 30 September 2026 5 Appendix 1 Average rea",
-          "also expanding our copper growth pipeline across the Americas. Jansen is rapidly taking shape, with Stage 1 now 87 per cent complete and on track for first production in mid-2027, adding a new and important commodity to our portfolio. Global markets remain volatile, with geopolitical tensions, trade uncertainty and",
-          "duction, reflecting planned lower feed grade of 0.53% (Q1 FY26: 0.65%) and ongoing challenges in managing ore variability. Progress continues towards first production from the Concentrator Upgrade Recovery project in FY28 and the Spence Chalcopyrite Leaching project in CY28. Production guidance for FY27 remains unc"
-        ],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "contract",
-          "evidence": "pact of BHP Brasil\u2019s obligations relating to the Samarco dam failure: - Proceeds received from forward exchange hedging contracts - Settlement payments made in relation to the agreement with Brazil public authorities ~350 ~900 Operating cash flow I"
-        },
-        {
-          "metric": "utilisation",
-          "evidence": "nsion of all mining activities, and severe weather in July and August constrained operational logistics and truck fleet utilisation. Cathode production increased, supported by higher Full SaL recoveries and improved sulphide leaching performance. A ne"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-10-20",
-          "headline": "Quarterly Activities Report 30 pages 1.2MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154361",
-          "textChars": 30770
-        },
-        {
-          "date": "2026-07-16",
-          "headline": "Quarterly Activities Report 25 pages 655.2KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115448",
-          "textChars": 37977
-        },
-        {
-          "date": "2026-08-19",
-          "headline": "2026 US Annual Report (Form 20-F) 1028 pages 19.2MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126614",
-          "textChars": 27201
-        }
-      ],
-      "announcementsReviewed": 41,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:01:46.250818+00:00"
-    },
-    {
-      "ticker": "SEK",
-      "status": "OK",
-      "evidenceScore": 42,
-      "evidenceRisk": 40,
-      "managementDeliveryScore": 50,
-      "evidencePositives": [],
-      "evidenceFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Recent capital raising/share issuance creates dilution and funding-dependence risk."
-        }
-      ],
-      "evidenceSummary": "Risks: Recent capital raising/share issuance creates dilution and funding-dependence risk.",
-      "evidenceSignals": {
-        "capital_raise": [
-          "rams, maintained gender balance and strengthened engagement People Yield 18% yield growth across APAC 6th consecutive year of double-digit growth Placements Placement share stable across Australia and Asia Positive trajectory over many years Earnings EBITDA up 15% Adjusted EPS up 28% EBITDA margin",
-          "ined gender balance and strengthened engagement People Yield 18% yield growth across APAC 6th consecutive year of double-digit growth Placements Placement share stable across Australia and Asia Positive trajectory over many years Earnings EBITDA up 15% Adjusted EPS up 28% EBITDA margin up two perce",
-          "nsecutive year of double - digit growth Operating leverage 10% revenue growth and 8% total cost growth; 4th consecutive half of operating leverage Placements Placement share stable across Australia and Asia; positive trajectory over many years Earnings EBITDA up 15%; Adjusted EPS up 28%; EBITDA margin up"
-        ],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [
-          "on the latest Fund total portfolio value. FY26 financial performance 8 SALES REVENUE $1,284m NET REVENUE $1,199m TOTAL EXPENDITURE $821m OPEX $669m CAPEX $152m EBITDA $530m ADJUSTED PROFIT $199m REPORTED LOSS 1 ($307m) 56cps FULL YEAR DIVIDEND 52cps ADJUSTED EPS \u25b2 + 17% \u25b2 + 10% + 8% + 6%"
-        ],
-        "capex_overrun": [],
-        "major_customer": [],
-        "contract_win": [],
-        "contract_loss": [],
-        "execution_positive": [],
-        "execution_negative": []
-      },
-      "sectorEvidenceFamily": "industrials",
-      "sectorEvidence": [
-        {
-          "metric": "ebitda margin",
-          "evidence": "re stable across Australia and Asia Positive trajectory over many years Earnings EBITDA up 15% Adjusted EPS up 28% EBITDA margin up two percentage points to 44% Operating leverage 10% revenue growth 8% total cost growth 4th consecutive half o"
-        },
-        {
-          "metric": "capex",
-          "evidence": "olio value. FY26 financial performance 8 SALES REVENUE $1,284m NET REVENUE $1,199m TOTAL EXPENDITURE $821m OPEX $669m CAPEX $152m EBITDA $530m ADJUSTED PROFIT $199m REPORTED LOSS 1 ($307m) 56cps FULL YEAR DIVIDEND 52cps ADJUSTED EPS \u25b2 +"
-        }
-      ],
-      "evidenceDocuments": [
-        {
-          "date": "2026-08-12",
-          "headline": "Appendix 4E and FY2026 Annual Report 158 pages 9.3MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124207",
-          "textChars": 20308
-        },
-        {
-          "date": "2026-11-18",
-          "headline": "Results of 2026 AGM 2 pages 446.8KB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167399",
-          "textChars": 3945
-        },
-        {
-          "date": "2026-08-12",
-          "headline": "SEEK FY2026 Full Year Results Presentation 52 pages 9.2MB",
-          "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124226",
-          "textChars": 9029
-        }
-      ],
-      "announcementsReviewed": 38,
-      "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:01:56.390165+00:00"
-    },
-    {
-      "ticker": "WBC",
-      "status": "OK",
-      "evidenceScore": 50,
-      "evidenceRisk": 30,
-      "managementDeliveryScore": 50,
-      "evidencePositives": [],
-      "evidenceFlags": [],
-      "evidenceSummary": "No strong positive or negative disclosure signal was detected in the selected recent documents.",
-      "evidenceSignals": {
-        "capital_raise": [],
-        "options_issue": [],
-        "guidance_raise": [],
-        "guidance_reaffirm": [],
-        "guidance_cut": [],
-        "debt_refi_positive": [],
-        "debt_stress": [],
-        "cash_burn": [],
-        "capex": [],
-        "capex_overrun": [],
-        "major_customer": [],
         "contract_win": [],
         "contract_loss": [],
         "execution_positive": [],
@@ -2692,30 +2275,30 @@
       "sectorEvidence": [],
       "evidenceDocuments": [
         {
-          "date": "2026-11-02",
-          "headline": "Westpac 2026 Group Annual Report and Appendix 4E 255 pages 17.1MB",
+          "date": "2026-11-09",
+          "headline": "2026 ANZBGL Annual Report 241 pages 9.7MB",
           "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160745",
-          "textChars": 17292
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163347",
+          "textChars": 19531
         },
         {
-          "date": "2026-11-02",
-          "headline": "Westpac 2026 Full Year Results email to shareholders 5 pages 383.0KB",
+          "date": "2026-11-09",
+          "headline": "ANZ 2026 Annual Report 349 pages 18.2MB",
           "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160750",
-          "textChars": 8693
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163290",
+          "textChars": 23139
         },
         {
-          "date": "2026-11-02",
-          "headline": "Westpac 2026 Full Year Financial Results Announcement 70 pages 3.8MB",
+          "date": "2026-11-09",
+          "headline": "ANZ 2026 FY Results Presentation & Investor Discussion Pack 111 pages 13.2MB",
           "priceSensitive": false,
-          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160747",
-          "textChars": 18408
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163272",
+          "textChars": 11860
         }
       ],
-      "announcementsReviewed": 58,
+      "announcementsReviewed": 61,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:02:05.196789+00:00"
+      "analysedAt": "2026-12-16T18:01:37.673341+00:00"
     },
     {
       "ticker": "RIO",
@@ -2826,7 +2409,424 @@
       ],
       "announcementsReviewed": 43,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:02:12.303960+00:00"
+      "analysedAt": "2026-12-16T18:01:45.607685+00:00"
+    },
+    {
+      "ticker": "BHP",
+      "status": "OK",
+      "evidenceScore": 50,
+      "evidenceRisk": 40,
+      "managementDeliveryScore": 58,
+      "evidencePositives": [
+        "Recent disclosures show delivery/commissioning milestones being achieved."
+      ],
+      "evidenceFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Recent capital raising/share issuance creates dilution and funding-dependence risk."
+        }
+      ],
+      "evidenceSummary": "Positive evidence: Recent disclosures show delivery/commissioning milestones being achieved. Risks: Recent capital raising/share issuance creates dilution and funding-dependence risk.",
+      "evidenceSignals": {
+        "capital_raise": [
+          "tralia 60.7 kt \uf0c816% Production decreased primarily due to the underground conveyor belt failure at Carrapateena, disclosed with the FY26 results. A replacement belt was installed and was operational within seven weeks, followed by a progressive ramp-up through September. The conveyor is now operating at full",
+          "to be sold in H1 FY27. In July 2026, there was an unplanned failure of the underground conveyor belt at Carrapateena. No one was injured, however a replacement belt will be required to be installed. The recovery and replacement process is expected to result in up to eight weeks of mine production impact. We",
+          "of the underground conveyor belt at Carrapateena. No one was injured, however a replacement belt will be required to be installed. The recovery and replacement process is expected to result in up to eight weeks of mine production impact. We also plan to increase our anode inventory in FY27 to supply the refi"
+        ],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [
+          "facilities and addition of rail cars to facilitate production of an incremental 4.36 Mtpa 6,900 Late-FY31 Project is 18% complete i Includes project capital expenditure, project operating expenditure, cost to construct right-of-use assets (i.e. Westshore port terminal and third-party rail line) and related contingenc",
+          "acilities and addition of rail cars to facilitate production of an incremental 4.36 Mtpa. 6,900 Late-FY31 Project is 16% complete i Includes: project capital expenditure, project operating expenditure, cost to construct right-of-use assets (i.e. Westshore port terminal and third-party rail line) and related contingenc"
+        ],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [
+          "ing the safety incident at Peak Downs. 4.4 Mt \uf0c76% Q4 FY26 4.2 Mt Higher production due to increased bypass coal. This was supported by the completion ahead of schedule of the annual wash plant maintenance. For personal use only BHP | Operational review for the quarter ended 30 September 2026 5 Appendix 1 Average rea",
+          "also expanding our copper growth pipeline across the Americas. Jansen is rapidly taking shape, with Stage 1 now 87 per cent complete and on track for first production in mid-2027, adding a new and important commodity to our portfolio. Global markets remain volatile, with geopolitical tensions, trade uncertainty and",
+          "duction, reflecting planned lower feed grade of 0.53% (Q1 FY26: 0.65%) and ongoing challenges in managing ore variability. Progress continues towards first production from the Concentrator Upgrade Recovery project in FY28 and the Spence Chalcopyrite Leaching project in CY28. Production guidance for FY27 remains unc"
+        ],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [
+        {
+          "metric": "contract",
+          "evidence": "pact of BHP Brasil\u2019s obligations relating to the Samarco dam failure: - Proceeds received from forward exchange hedging contracts - Settlement payments made in relation to the agreement with Brazil public authorities ~350 ~900 Operating cash flow I"
+        },
+        {
+          "metric": "utilisation",
+          "evidence": "nsion of all mining activities, and severe weather in July and August constrained operational logistics and truck fleet utilisation. Cathode production increased, supported by higher Full SaL recoveries and improved sulphide leaching performance. A ne"
+        }
+      ],
+      "evidenceDocuments": [
+        {
+          "date": "2026-10-20",
+          "headline": "Quarterly Activities Report 30 pages 1.2MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154361",
+          "textChars": 30770
+        },
+        {
+          "date": "2026-07-16",
+          "headline": "Quarterly Activities Report 25 pages 655.2KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115448",
+          "textChars": 37977
+        },
+        {
+          "date": "2026-08-19",
+          "headline": "2026 US Annual Report (Form 20-F) 1028 pages 19.2MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126614",
+          "textChars": 27201
+        }
+      ],
+      "announcementsReviewed": 41,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T18:01:55.185410+00:00"
+    },
+    {
+      "ticker": "CBA",
+      "status": "OK",
+      "evidenceScore": 50,
+      "evidenceRisk": 30,
+      "managementDeliveryScore": 50,
+      "evidencePositives": [],
+      "evidenceFlags": [],
+      "evidenceSummary": "No strong positive or negative disclosure signal was detected in the selected recent documents.",
+      "evidenceSignals": {
+        "capital_raise": [],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [
+        {
+          "metric": "contract",
+          "evidence": "growing by 15%. Operating expenses grew 16% to $1,645 million, predominantly driven by the settlement of the Credit Contracts and Consumer Finance Act 2003 class action proceedings, increased costs due to inflation, and hiring more people to s"
+        }
+      ],
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-12",
+          "headline": "2026 Annual Report 412 pages 20.2MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124133",
+          "textChars": 44933
+        },
+        {
+          "date": "2026-10-14",
+          "headline": "2026 Annual General Meeting Results 3 pages 229.0KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152439",
+          "textChars": 4015
+        },
+        {
+          "date": "2026-08-12",
+          "headline": "ASB 2026 Full Year Financial Results Media Release 4 pages 256.6KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124262",
+          "textChars": 8445
+        }
+      ],
+      "announcementsReviewed": 105,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T18:02:04.369262+00:00"
+    },
+    {
+      "ticker": "WBC",
+      "status": "OK",
+      "evidenceScore": 50,
+      "evidenceRisk": 30,
+      "managementDeliveryScore": 50,
+      "evidencePositives": [],
+      "evidenceFlags": [],
+      "evidenceSummary": "No strong positive or negative disclosure signal was detected in the selected recent documents.",
+      "evidenceSignals": {
+        "capital_raise": [],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [],
+      "evidenceDocuments": [
+        {
+          "date": "2026-11-02",
+          "headline": "Westpac 2026 Group Annual Report and Appendix 4E 255 pages 17.1MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160745",
+          "textChars": 17292
+        },
+        {
+          "date": "2026-12-16",
+          "headline": "2026 Annual General Meeting Results 2 pages 217.4KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179538",
+          "textChars": 2884
+        },
+        {
+          "date": "2026-11-02",
+          "headline": "Westpac 2026 Full Year Results email to shareholders 5 pages 383.0KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160750",
+          "textChars": 8693
+        }
+      ],
+      "announcementsReviewed": 59,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T18:02:12.547725+00:00"
+    },
+    {
+      "ticker": "DRO",
+      "status": "OK",
+      "evidenceScore": 58,
+      "evidenceRisk": 30,
+      "managementDeliveryScore": 50,
+      "evidencePositives": [
+        "Recent disclosures contain contract/customer win evidence."
+      ],
+      "evidenceFlags": [],
+      "evidenceSummary": "Positive evidence: Recent disclosures contain contract/customer win evidence.",
+      "evidenceSignals": {
+        "capital_raise": [],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [
+          "ust 2026 is the value of hardware, services, warranties and subscriptions delivered and scheduled for delivery within the period, based on confirmed purchase orders and prevailing exchange rates when reported. 3 Based on FY2026 Committed Revenue and expected deliveries in 2H 2026. For personal use only D"
+        ],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [
+        {
+          "metric": "contract",
+          "evidence": "tralised inter-agency procurement panels, with DroneShield becoming an approved supplier on such portals. \u2022 Material contracts announced in the Interim Period comprised those for a Western military end-customer in February 2026 and US Departme"
+        },
+        {
+          "metric": "utilisation",
+          "evidence": "ng existing end-users in Europe and the UK. \u2022 In the United States, the Company continued to benefit from increased utilisation of centralised inter-agency procurement panels, with DroneShield becoming an approved supplier on such portals. \u2022 Ma"
+        }
+      ],
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-26",
+          "headline": "Half Yearly Report and Accounts 29 pages 941.9KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130270",
+          "textChars": 19597
+        },
+        {
+          "date": "2026-08-26",
+          "headline": "1H 2026 Results - Sustained Growth and Investing for Scale 4 pages 310.0KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130350",
+          "textChars": 9953
+        },
+        {
+          "date": "2026-12-03",
+          "headline": "December 2026 Investor Presentation 21 pages 2.9MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174367",
+          "textChars": 14833
+        }
+      ],
+      "announcementsReviewed": 42,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T18:02:19.728204+00:00"
+    },
+    {
+      "ticker": "APA",
+      "status": "OK",
+      "evidenceScore": 42,
+      "evidenceRisk": 40,
+      "managementDeliveryScore": 50,
+      "evidencePositives": [],
+      "evidenceFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Recent capital raising/share issuance creates dilution and funding-dependence risk."
+        }
+      ],
+      "evidenceSummary": "Risks: Recent capital raising/share issuance creates dilution and funding-dependence risk.",
+      "evidenceSignals": {
+        "capital_raise": [
+          "r certain non-operating items, less stay-in-business capital expenditure. Stay-in-business capital expenditure comprises operation asset lifecycle replacement costs and technology lifecycle costs. Free Cash Flow per security has been determined using the number of securities entitled to distributions as a",
+          "certain non-operating items, less stay-in-business capital expenditure. Stay-in-business capital expenditure comprises operational asset lifecycle replacement costs and technology lifecycle costs. Underlying earnings before interest, tax, depreciation and amortisation (EBITDA) excludes recurring items aris",
+          "ution. Securities will be allocated to security holders under the DRP for the 2026 final distribution at an amount equal to the allocation price for securities issued pursuant to the DRP, being the 10-day volume weighted average price which commenced 7 trading days after the record date of 30 June 2026. APA Group"
+        ],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [
+          "ee Cash Flow is defined as Operating Cash Flow adjusted for certain non-operating items, less stay-in-business capital expenditure. Stay-in-business capital expenditure comprises operation asset lifecycle replacement costs and technology lifecycle costs. Free Cash Flow per security has been determined using the numb",
+          "e indications of, and guidance on, future earnings and financial position and performance, statements regarding APA Group\u2019s future strategies and capital expenditure, statements regarding estimates of future demand and consumption, and statements regarding APA\u2019s sustainability and climate transition plans and",
+          "tions of, and guidance on, future earnings and financial position and performance, statements regarding APA Group\u2019s future strategies and potential capital expenditure, statements regarding estimates of future demand and consumption, the future gas market and potential pricing and statements regarding APA\u2019s sustain"
+        ],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [
+        {
+          "metric": "contract",
+          "evidence": "cheme that delivers reliable and affordable gas for end- users, a stable regulatory environment, a return to long-term contracts and a strong liquified natural gas (LNG) export market. We made good progress on our work in the emerging Beetalo"
+        },
+        {
+          "metric": "ebitda margin",
+          "evidence": "l Fraser Chairman For personal use only FY26 overview Our year in numbers UNDERLYING EBITDA +8.3% to $2,183m UNDERLYING EBITDA MARGIN +370bps to 77.9% FREE CASH FLOW (FCF) +3.2% to $1,118m FY26 DPS 58.0cps 1 cps increase on FY25 FY27 UNDERLYING EBITDA G"
+        }
+      ],
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-20",
+          "headline": "APA FY26 Appendix 4E and Annual Report 248 pages 19.1MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127268",
+          "textChars": 29938
+        },
+        {
+          "date": "2026-10-22",
+          "headline": "Results of 2026 Annual Meeting 2 pages 184.6KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155869",
+          "textChars": 4334
+        },
+        {
+          "date": "2026-08-20",
+          "headline": "APA FY26 Results Presentation 49 pages 12.9MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127302",
+          "textChars": 16415
+        }
+      ],
+      "announcementsReviewed": 41,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T18:02:29.283568+00:00"
+    },
+    {
+      "ticker": "SEK",
+      "status": "OK",
+      "evidenceScore": 42,
+      "evidenceRisk": 40,
+      "managementDeliveryScore": 50,
+      "evidencePositives": [],
+      "evidenceFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Recent capital raising/share issuance creates dilution and funding-dependence risk."
+        }
+      ],
+      "evidenceSummary": "Risks: Recent capital raising/share issuance creates dilution and funding-dependence risk.",
+      "evidenceSignals": {
+        "capital_raise": [
+          "rams, maintained gender balance and strengthened engagement People Yield 18% yield growth across APAC 6th consecutive year of double-digit growth Placements Placement share stable across Australia and Asia Positive trajectory over many years Earnings EBITDA up 15% Adjusted EPS up 28% EBITDA margin",
+          "ined gender balance and strengthened engagement People Yield 18% yield growth across APAC 6th consecutive year of double-digit growth Placements Placement share stable across Australia and Asia Positive trajectory over many years Earnings EBITDA up 15% Adjusted EPS up 28% EBITDA margin up two perce",
+          "nsecutive year of double - digit growth Operating leverage 10% revenue growth and 8% total cost growth; 4th consecutive half of operating leverage Placements Placement share stable across Australia and Asia; positive trajectory over many years Earnings EBITDA up 15%; Adjusted EPS up 28%; EBITDA margin up"
+        ],
+        "options_issue": [],
+        "guidance_raise": [],
+        "guidance_reaffirm": [],
+        "guidance_cut": [],
+        "debt_refi_positive": [],
+        "debt_stress": [],
+        "cash_burn": [],
+        "capex": [
+          "on the latest Fund total portfolio value. FY26 financial performance 8 SALES REVENUE $1,284m NET REVENUE $1,199m TOTAL EXPENDITURE $821m OPEX $669m CAPEX $152m EBITDA $530m ADJUSTED PROFIT $199m REPORTED LOSS 1 ($307m) 56cps FULL YEAR DIVIDEND 52cps ADJUSTED EPS \u25b2 + 17% \u25b2 + 10% + 8% + 6%"
+        ],
+        "capex_overrun": [],
+        "major_customer": [],
+        "contract_win": [],
+        "contract_loss": [],
+        "execution_positive": [],
+        "execution_negative": []
+      },
+      "sectorEvidenceFamily": "industrials",
+      "sectorEvidence": [
+        {
+          "metric": "ebitda margin",
+          "evidence": "re stable across Australia and Asia Positive trajectory over many years Earnings EBITDA up 15% Adjusted EPS up 28% EBITDA margin up two percentage points to 44% Operating leverage 10% revenue growth 8% total cost growth 4th consecutive half o"
+        },
+        {
+          "metric": "capex",
+          "evidence": "olio value. FY26 financial performance 8 SALES REVENUE $1,284m NET REVENUE $1,199m TOTAL EXPENDITURE $821m OPEX $669m CAPEX $152m EBITDA $530m ADJUSTED PROFIT $199m REPORTED LOSS 1 ($307m) 56cps FULL YEAR DIVIDEND 52cps ADJUSTED EPS \u25b2 +"
+        }
+      ],
+      "evidenceDocuments": [
+        {
+          "date": "2026-08-12",
+          "headline": "Appendix 4E and FY2026 Annual Report 158 pages 9.3MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124207",
+          "textChars": 20308
+        },
+        {
+          "date": "2026-11-18",
+          "headline": "Results of 2026 AGM 2 pages 446.8KB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167399",
+          "textChars": 3945
+        },
+        {
+          "date": "2026-08-12",
+          "headline": "SEEK FY2026 Full Year Results Presentation 52 pages 9.2MB",
+          "priceSensitive": false,
+          "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03124226",
+          "textChars": 9029
+        }
+      ],
+      "announcementsReviewed": 37,
+      "documentsRead": 3,
+      "analysedAt": "2026-12-16T18:02:38.282288+00:00"
     },
     {
       "ticker": "MIN",
@@ -2905,7 +2905,7 @@
       ],
       "announcementsReviewed": 63,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:02:20.360378+00:00"
+      "analysedAt": "2026-12-16T18:02:47.372862+00:00"
     },
     {
       "ticker": "ETPMAG",
@@ -3003,7 +3003,7 @@
       ],
       "announcementsReviewed": 52,
       "documentsRead": 3,
-      "analysedAt": "2026-12-16T03:02:27.895851+00:00"
+      "analysedAt": "2026-12-16T18:02:55.406591+00:00"
     }
   ]
 }
