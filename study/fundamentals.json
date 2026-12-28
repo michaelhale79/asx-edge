@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:45:10.278362+00:00",
+  "updated": "2026-12-28T17:44:17.360462+00:00",
   "coverage": 56,
   "method": "Financial statement, balance sheet, cash-flow, valuation and dilution enrichment. Growth and margins are derived from reported annual data where available; missing fields remain null rather than being guessed.",
   "companies": [
@@ -7,7 +7,7 @@
       "ticker": "BXB",
       "status": "OK",
       "financialCurrency": "AUD",
-      "marketCap": 32095389696.0,
+      "marketCap": 32093106176.0,
       "revenue": 7256699904.0,
       "revenueGrowthPct": null,
       "earningsGrowthPct": null,
@@ -54,7 +54,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:55.114891+00:00"
+      "analysedAt": "2026-12-28T17:43:51.339362+00:00"
     },
     {
       "ticker": "PME",
@@ -99,7 +99,47 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:55.361595+00:00"
+      "analysedAt": "2026-12-28T17:43:51.850207+00:00"
+    },
+    {
+      "ticker": "DTL",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 2855372032.0,
+      "revenue": 907297984.0,
+      "revenueGrowthPct": 4.9,
+      "earningsGrowthPct": 21.2,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 7.698,
+      "profitMarginPct": 1.6105614928636607,
+      "operatingCashflow": 23254000.0,
+      "freeCashflow": 10555250.0,
+      "cash": 326047008.0,
+      "debt": 22672000.0,
+      "netCash": 303375008.0,
+      "debtToEquityPct": 23.825,
+      "currentRatio": 1.073,
+      "quickRatio": 0.986,
+      "returnOnEquityPct": 60.806000000000004,
+      "returnOnAssetsPct": 4.2859998,
+      "trailingPE": 52.57143,
+      "forwardPE": 37.3771,
+      "priceToBook": 29.967424,
+      "evToEbitda": 36.004,
+      "dividendYieldPct": 1.9800000000000002,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 69,
+      "growthFundamentalScore": 64,
+      "balanceSheetScore": 72,
+      "cashflowScore": 53,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 17,
+      "fundamentalScore": 61,
+      "fundamentalRisk": 37,
+      "riskFlags": [],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:43:52.250352+00:00"
     },
     {
       "ticker": "XRO",
@@ -144,145 +184,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:55.622481+00:00"
-    },
-    {
-      "ticker": "TLS",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 58433171456.0,
-      "revenue": 22936999936.0,
-      "revenueGrowthPct": -2.0,
-      "earningsGrowthPct": 0.8999999999999999,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 18.333,
-      "profitMarginPct": 9.199491740787803,
-      "operatingCashflow": 7553999872.0,
-      "freeCashflow": 3436624896.0,
-      "cash": 1176999936.0,
-      "debt": 18923999232.0,
-      "netCash": -17746999296.0,
-      "debtToEquityPct": 126.278,
-      "currentRatio": 0.595,
-      "quickRatio": 0.449,
-      "returnOnEquityPct": 15.373000000000001,
-      "returnOnAssetsPct": 5.8999999999999995,
-      "trailingPE": 26.5,
-      "forwardPE": 23.182575,
-      "priceToBook": 4.6902657,
-      "evToEbitda": 11.11,
-      "dividendYieldPct": 3.9600000000000004,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 65,
-      "growthFundamentalScore": 49,
-      "balanceSheetScore": 13,
-      "cashflowScore": 83,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 48,
-      "fundamentalScore": 53,
-      "fundamentalRisk": 85,
-      "riskFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Elevated debt-to-equity (126%)."
-        },
-        {
-          "severity": "MEDIUM",
-          "text": "Debt is more than twice cash on hand."
-        },
-        {
-          "severity": "HIGH",
-          "text": "Current ratio below 1 (0.59)."
-        }
-      ],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:55.882918+00:00"
-    },
-    {
-      "ticker": "DTL",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 2855372032.0,
-      "revenue": 907297984.0,
-      "revenueGrowthPct": 4.9,
-      "earningsGrowthPct": 21.2,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 7.698,
-      "profitMarginPct": 1.6105614928636607,
-      "operatingCashflow": 23254000.0,
-      "freeCashflow": 10555250.0,
-      "cash": 326047008.0,
-      "debt": 22672000.0,
-      "netCash": 303375008.0,
-      "debtToEquityPct": 23.825,
-      "currentRatio": 1.073,
-      "quickRatio": 0.986,
-      "returnOnEquityPct": 60.806000000000004,
-      "returnOnAssetsPct": 4.2859998,
-      "trailingPE": 52.57143,
-      "forwardPE": 37.3771,
-      "priceToBook": 29.967424,
-      "evToEbitda": 36.004,
-      "dividendYieldPct": 1.9800000000000002,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 69,
-      "growthFundamentalScore": 64,
-      "balanceSheetScore": 72,
-      "cashflowScore": 53,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 17,
-      "fundamentalScore": 61,
-      "fundamentalRisk": 37,
-      "riskFlags": [],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:56.176177+00:00"
-    },
-    {
-      "ticker": "ALL",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 41470107648.0,
-      "revenue": 6092400128.0,
-      "revenueGrowthPct": -6.1,
-      "earningsGrowthPct": -12.3,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 30.444,
-      "profitMarginPct": 22.510012474558465,
-      "operatingCashflow": 1889100032.0,
-      "freeCashflow": 1023512512.0,
-      "cash": 389700000.0,
-      "debt": 1819399936.0,
-      "netCash": -1429699936.0,
-      "debtToEquityPct": 31.976,
-      "currentRatio": 1.328,
-      "quickRatio": 1.104,
-      "returnOnEquityPct": 22.281000000000002,
-      "returnOnAssetsPct": 11.812000000000001,
-      "trailingPE": 31.316965,
-      "forwardPE": 21.258413,
-      "priceToBook": 7.3027277,
-      "evToEbitda": 18.88,
-      "dividendYieldPct": 1.4400001,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 81,
-      "growthFundamentalScore": 39,
-      "balanceSheetScore": 61,
-      "cashflowScore": 87,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 48,
-      "fundamentalScore": 66,
-      "fundamentalRisk": 47,
-      "riskFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Debt is more than twice cash on hand."
-        }
-      ],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:56.441403+00:00"
+      "analysedAt": "2026-12-28T17:43:52.768249+00:00"
     },
     {
       "ticker": "CPU",
@@ -322,7 +224,7 @@
       "fundamentalRisk": 36,
       "riskFlags": [],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:56.713916+00:00"
+      "analysedAt": "2026-12-28T17:43:53.216456+00:00"
     },
     {
       "ticker": "ASX",
@@ -367,47 +269,52 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:56.971770+00:00"
+      "analysedAt": "2026-12-28T17:43:53.665749+00:00"
     },
     {
-      "ticker": "QBE",
+      "ticker": "ALL",
       "status": "OK",
       "financialCurrency": "AUD",
-      "marketCap": 43210948608.0,
-      "revenue": 19446999040.0,
-      "revenueGrowthPct": 8.3,
-      "earningsGrowthPct": 4.2,
-      "grossMarginPct": 18.028,
-      "operatingMarginPct": 16.398,
-      "profitMarginPct": 11.148,
-      "operatingCashflow": 3519000064.0,
-      "freeCashflow": 3444999936.0,
-      "cash": 6040999936.0,
-      "debt": 4387999744.0,
-      "netCash": 1653000192.0,
-      "debtToEquityPct": 37.604,
-      "currentRatio": 62.126,
-      "quickRatio": 28.541,
-      "returnOnEquityPct": 19.285,
-      "returnOnAssetsPct": 4.1490003,
-      "trailingPE": 13.7061615,
-      "forwardPE": 13.397201,
-      "priceToBook": 2.6117923,
-      "evToEbitda": 12.962,
-      "dividendYieldPct": 3.8399997999999997,
+      "marketCap": 41470107648.0,
+      "revenue": 6092400128.0,
+      "revenueGrowthPct": -6.1,
+      "earningsGrowthPct": -12.3,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 30.444,
+      "profitMarginPct": 22.510012474558465,
+      "operatingCashflow": 1889100032.0,
+      "freeCashflow": 1023512512.0,
+      "cash": 389700000.0,
+      "debt": 1819399936.0,
+      "netCash": -1429699936.0,
+      "debtToEquityPct": 31.976,
+      "currentRatio": 1.328,
+      "quickRatio": 1.104,
+      "returnOnEquityPct": 22.281000000000002,
+      "returnOnAssetsPct": 11.812000000000001,
+      "trailingPE": 31.316965,
+      "forwardPE": 21.258413,
+      "priceToBook": 7.3027277,
+      "evToEbitda": 18.88,
+      "dividendYieldPct": 1.4400001,
       "annualDilutionPct": null,
       "cashRunwayYears": null,
-      "profitabilityScore": 68,
-      "growthFundamentalScore": 59,
-      "balanceSheetScore": 82,
-      "cashflowScore": 89,
+      "profitabilityScore": 81,
+      "growthFundamentalScore": 39,
+      "balanceSheetScore": 61,
+      "cashflowScore": 87,
       "dilutionScore": 70,
-      "valuationFundamentalScore": 63,
-      "fundamentalScore": 73,
-      "fundamentalRisk": 34,
-      "riskFlags": [],
+      "valuationFundamentalScore": 48,
+      "fundamentalScore": 66,
+      "fundamentalRisk": 47,
+      "riskFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Debt is more than twice cash on hand."
+        }
+      ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:57.268105+00:00"
+      "analysedAt": "2026-12-28T17:43:54.215530+00:00"
     },
     {
       "ticker": "STO",
@@ -452,7 +359,47 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:57.518893+00:00"
+      "analysedAt": "2026-12-28T17:43:55.004834+00:00"
+    },
+    {
+      "ticker": "QBE",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 43210948608.0,
+      "revenue": 19446999040.0,
+      "revenueGrowthPct": 8.3,
+      "earningsGrowthPct": 4.2,
+      "grossMarginPct": 18.028,
+      "operatingMarginPct": 16.398,
+      "profitMarginPct": 11.148,
+      "operatingCashflow": 3519000064.0,
+      "freeCashflow": 3444999936.0,
+      "cash": 6040999936.0,
+      "debt": 4387999744.0,
+      "netCash": 1653000192.0,
+      "debtToEquityPct": 37.604,
+      "currentRatio": 62.126,
+      "quickRatio": 28.541,
+      "returnOnEquityPct": 19.285,
+      "returnOnAssetsPct": 4.1490003,
+      "trailingPE": 13.7061615,
+      "forwardPE": 13.397201,
+      "priceToBook": 2.6117923,
+      "evToEbitda": 12.962,
+      "dividendYieldPct": 3.8399997999999997,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 68,
+      "growthFundamentalScore": 59,
+      "balanceSheetScore": 82,
+      "cashflowScore": 89,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 63,
+      "fundamentalScore": 73,
+      "fundamentalRisk": 34,
+      "riskFlags": [],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:43:55.455835+00:00"
     },
     {
       "ticker": "IAG",
@@ -492,7 +439,7 @@
       "fundamentalRisk": 36,
       "riskFlags": [],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:57.803269+00:00"
+      "analysedAt": "2026-12-28T17:43:55.904309+00:00"
     },
     {
       "ticker": "COL",
@@ -545,52 +492,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:58.064416+00:00"
-    },
-    {
-      "ticker": "S32",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 21010208768.0,
-      "revenue": 5939999744.0,
-      "revenueGrowthPct": 1.0999999999999999,
-      "earningsGrowthPct": null,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 15.606,
-      "profitMarginPct": 18.689821182943604,
-      "operatingCashflow": 1634000000.0,
-      "freeCashflow": -13375000.0,
-      "cash": 2134000000.0,
-      "debt": 1851000064.0,
-      "netCash": 282999936.0,
-      "debtToEquityPct": 19.055,
-      "currentRatio": 2.435,
-      "quickRatio": 1.66,
-      "returnOnEquityPct": 11.405,
-      "returnOnAssetsPct": 4.106,
-      "trailingPE": 13.457143,
-      "forwardPE": 19.068827,
-      "priceToBook": 1.5298576,
-      "evToEbitda": 16.914,
-      "dividendYieldPct": 2.77,
-      "annualDilutionPct": null,
-      "cashRunwayYears": 159.55140186915887,
-      "profitabilityScore": 73,
-      "growthFundamentalScore": 52,
-      "balanceSheetScore": 81,
-      "cashflowScore": 50,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 57,
-      "fundamentalScore": 65,
-      "fundamentalRisk": 42,
-      "riskFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Free cash flow is negative."
-        }
-      ],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:58.331887+00:00"
+      "analysedAt": "2026-12-28T17:43:56.352288+00:00"
     },
     {
       "ticker": "CAR",
@@ -635,7 +537,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:58.619432+00:00"
+      "analysedAt": "2026-12-28T17:43:56.776233+00:00"
     },
     {
       "ticker": "TWE",
@@ -688,7 +590,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:58.887814+00:00"
+      "analysedAt": "2026-12-28T17:43:57.216806+00:00"
     },
     {
       "ticker": "SUN",
@@ -737,47 +639,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:59.145491+00:00"
-    },
-    {
-      "ticker": "MPL",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 14954236928.0,
-      "revenue": 9297600512.0,
-      "revenueGrowthPct": 12.6,
-      "earningsGrowthPct": 109.89999999999999,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 10.2869995,
-      "profitMarginPct": 7.006977356503423,
-      "operatingCashflow": 511600000.0,
-      "freeCashflow": 583374976.0,
-      "cash": 3502400000.0,
-      "debt": 273900000.0,
-      "netCash": 3228500000.0,
-      "debtToEquityPct": 11.362,
-      "currentRatio": 1.958,
-      "quickRatio": 1.938,
-      "returnOnEquityPct": 27.231002,
-      "returnOnAssetsPct": 12.647,
-      "trailingPE": 23.608694,
-      "forwardPE": 20.174623,
-      "priceToBook": 6.14949,
-      "evToEbitda": 12.0,
-      "dividendYieldPct": 3.54,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 67,
-      "growthFundamentalScore": 83,
-      "balanceSheetScore": 94,
-      "cashflowScore": 64,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 50,
-      "fundamentalScore": 74,
-      "fundamentalRisk": 31,
-      "riskFlags": [],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:59.398772+00:00"
+      "analysedAt": "2026-12-28T17:43:57.658547+00:00"
     },
     {
       "ticker": "SHL",
@@ -826,7 +688,194 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:59.654918+00:00"
+      "analysedAt": "2026-12-28T17:43:58.100289+00:00"
+    },
+    {
+      "ticker": "MPL",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 14954236928.0,
+      "revenue": 9297600512.0,
+      "revenueGrowthPct": 12.6,
+      "earningsGrowthPct": 109.89999999999999,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 10.2869995,
+      "profitMarginPct": 7.006977356503423,
+      "operatingCashflow": 511600000.0,
+      "freeCashflow": 583374976.0,
+      "cash": 3502400000.0,
+      "debt": 273900000.0,
+      "netCash": 3228500000.0,
+      "debtToEquityPct": 11.362,
+      "currentRatio": 1.958,
+      "quickRatio": 1.938,
+      "returnOnEquityPct": 27.231002,
+      "returnOnAssetsPct": 12.647,
+      "trailingPE": 23.608694,
+      "forwardPE": 20.174623,
+      "priceToBook": 6.14949,
+      "evToEbitda": 12.0,
+      "dividendYieldPct": 3.54,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 67,
+      "growthFundamentalScore": 83,
+      "balanceSheetScore": 94,
+      "cashflowScore": 64,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 50,
+      "fundamentalScore": 74,
+      "fundamentalRisk": 31,
+      "riskFlags": [],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:43:58.499281+00:00"
+    },
+    {
+      "ticker": "TLS",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 58296270848.0,
+      "revenue": 22936999936.0,
+      "revenueGrowthPct": -2.0,
+      "earningsGrowthPct": 0.8999999999999999,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 18.333,
+      "profitMarginPct": 9.199491740787803,
+      "operatingCashflow": 7553999872.0,
+      "freeCashflow": 3436624896.0,
+      "cash": 1176999936.0,
+      "debt": 18923999232.0,
+      "netCash": -17746999296.0,
+      "debtToEquityPct": 126.278,
+      "currentRatio": 0.595,
+      "quickRatio": 0.449,
+      "returnOnEquityPct": 15.373000000000001,
+      "returnOnAssetsPct": 5.8999999999999995,
+      "trailingPE": 26.5,
+      "forwardPE": 23.182575,
+      "priceToBook": 4.6902657,
+      "evToEbitda": 11.11,
+      "dividendYieldPct": 3.9600000000000004,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 65,
+      "growthFundamentalScore": 49,
+      "balanceSheetScore": 13,
+      "cashflowScore": 83,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 48,
+      "fundamentalScore": 53,
+      "fundamentalRisk": 85,
+      "riskFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Elevated debt-to-equity (126%)."
+        },
+        {
+          "severity": "MEDIUM",
+          "text": "Debt is more than twice cash on hand."
+        },
+        {
+          "severity": "HIGH",
+          "text": "Current ratio below 1 (0.59)."
+        }
+      ],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:43:58.935987+00:00"
+    },
+    {
+      "ticker": "WDS",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 62907404288.0,
+      "revenue": 13840000000.0,
+      "revenueGrowthPct": 13.0,
+      "earningsGrowthPct": 26.900000000000002,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 21.676001,
+      "profitMarginPct": 20.933456561922366,
+      "operatingCashflow": 6865999872.0,
+      "freeCashflow": 562499968.0,
+      "cash": 4457999872.0,
+      "debt": 13667999744.0,
+      "netCash": -9209999872.0,
+      "debtToEquityPct": 32.758,
+      "currentRatio": 1.389,
+      "quickRatio": 1.268,
+      "returnOnEquityPct": 7.678,
+      "returnOnAssetsPct": 2.8289999999999997,
+      "trailingPE": 13.962026,
+      "forwardPE": 16.102974,
+      "priceToBook": 1.226527,
+      "evToEbitda": 9.731,
+      "dividendYieldPct": 4.93,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 74,
+      "growthFundamentalScore": 73,
+      "balanceSheetScore": 51,
+      "cashflowScore": 59,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 61,
+      "fundamentalScore": 64,
+      "fundamentalRisk": 50,
+      "riskFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Debt is more than twice cash on hand."
+        }
+      ],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:43:59.433731+00:00"
+    },
+    {
+      "ticker": "LYC",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 16229906432.0,
+      "revenue": 977945024.0,
+      "revenueGrowthPct": 86.7,
+      "earningsGrowthPct": 59.203,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 24.5,
+      "profitMarginPct": 22.73770324164025,
+      "operatingCashflow": 318809984.0,
+      "freeCashflow": -95856248.0,
+      "cash": 1209099008.0,
+      "debt": 338336000.0,
+      "netCash": 870763008.0,
+      "debtToEquityPct": 9.693,
+      "currentRatio": 9.347,
+      "quickRatio": 8.005,
+      "returnOnEquityPct": 7.611,
+      "returnOnAssetsPct": 4.118,
+      "trailingPE": 73.22728,
+      "forwardPE": 20.909315,
+      "priceToBook": 4.645329,
+      "evToEbitda": 55.079,
+      "dividendYieldPct": 0.0,
+      "annualDilutionPct": null,
+      "cashRunwayYears": 12.613669251898948,
+      "profitabilityScore": 76,
+      "growthFundamentalScore": 100,
+      "balanceSheetScore": 85,
+      "cashflowScore": 28,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 51,
+      "fundamentalScore": 71,
+      "fundamentalRisk": 49,
+      "riskFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Free cash flow is negative."
+        },
+        {
+          "severity": "MEDIUM",
+          "text": "High trailing P/E (73.2x)."
+        }
+      ],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:43:59.981860+00:00"
     },
     {
       "ticker": "AIA",
@@ -883,107 +932,13 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:44:59.919256+00:00"
-    },
-    {
-      "ticker": "WDS",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 62907404288.0,
-      "revenue": 13840000000.0,
-      "revenueGrowthPct": 13.0,
-      "earningsGrowthPct": 26.900000000000002,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 21.676001,
-      "profitMarginPct": 20.933456561922366,
-      "operatingCashflow": 6865999872.0,
-      "freeCashflow": 562499968.0,
-      "cash": 4457999872.0,
-      "debt": 13667999744.0,
-      "netCash": -9209999872.0,
-      "debtToEquityPct": 32.758,
-      "currentRatio": 1.389,
-      "quickRatio": 1.268,
-      "returnOnEquityPct": 7.678,
-      "returnOnAssetsPct": 2.8289999999999997,
-      "trailingPE": 13.962026,
-      "forwardPE": 16.102974,
-      "priceToBook": 1.226527,
-      "evToEbitda": 9.731,
-      "dividendYieldPct": 4.93,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 74,
-      "growthFundamentalScore": 73,
-      "balanceSheetScore": 51,
-      "cashflowScore": 59,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 61,
-      "fundamentalScore": 64,
-      "fundamentalRisk": 50,
-      "riskFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Debt is more than twice cash on hand."
-        }
-      ],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:00.186583+00:00"
-    },
-    {
-      "ticker": "LYC",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 16229906432.0,
-      "revenue": 977945024.0,
-      "revenueGrowthPct": 86.7,
-      "earningsGrowthPct": 59.203,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 24.5,
-      "profitMarginPct": 22.73770324164025,
-      "operatingCashflow": 318809984.0,
-      "freeCashflow": -95856248.0,
-      "cash": 1209099008.0,
-      "debt": 338336000.0,
-      "netCash": 870763008.0,
-      "debtToEquityPct": 9.693,
-      "currentRatio": 9.347,
-      "quickRatio": 8.005,
-      "returnOnEquityPct": 7.611,
-      "returnOnAssetsPct": 4.118,
-      "trailingPE": 73.22728,
-      "forwardPE": 20.909315,
-      "priceToBook": 4.645329,
-      "evToEbitda": 55.079,
-      "dividendYieldPct": 0.0,
-      "annualDilutionPct": null,
-      "cashRunwayYears": 12.613669251898948,
-      "profitabilityScore": 76,
-      "growthFundamentalScore": 100,
-      "balanceSheetScore": 85,
-      "cashflowScore": 28,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 51,
-      "fundamentalScore": 71,
-      "fundamentalRisk": 49,
-      "riskFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Free cash flow is negative."
-        },
-        {
-          "severity": "MEDIUM",
-          "text": "High trailing P/E (73.2x)."
-        }
-      ],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:00.475805+00:00"
+      "analysedAt": "2026-12-28T17:44:00.384126+00:00"
     },
     {
       "ticker": "TCL",
       "status": "OK",
       "financialCurrency": "AUD",
-      "marketCap": 47472164864.0,
+      "marketCap": 47473803264.0,
       "revenue": 3895000064.0,
       "revenueGrowthPct": -9.8,
       "earningsGrowthPct": -62.4,
@@ -1034,7 +989,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:00.770846+00:00"
+      "analysedAt": "2026-12-28T17:44:00.859447+00:00"
     },
     {
       "ticker": "RMD",
@@ -1074,7 +1029,7 @@
       "fundamentalRisk": 34,
       "riskFlags": [],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:01.032200+00:00"
+      "analysedAt": "2026-12-28T17:44:01.270650+00:00"
     },
     {
       "ticker": "CSL",
@@ -1123,7 +1078,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:01.300032+00:00"
+      "analysedAt": "2026-12-28T17:44:01.715200+00:00"
     },
     {
       "ticker": "WOR",
@@ -1168,56 +1123,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:01.674872+00:00"
-    },
-    {
-      "ticker": "ORG",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 21448208384.0,
-      "revenue": 15612000256.0,
-      "revenueGrowthPct": -10.2,
-      "earningsGrowthPct": 119.0,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 8.545,
-      "profitMarginPct": 8.598467254993034,
-      "operatingCashflow": 1916999936.0,
-      "freeCashflow": 818625024.0,
-      "cash": 866000000.0,
-      "debt": 5006000128.0,
-      "netCash": -4140000128.0,
-      "debtToEquityPct": 49.398,
-      "currentRatio": 1.089,
-      "quickRatio": 0.847,
-      "returnOnEquityPct": 15.698,
-      "returnOnAssetsPct": 3.9920002,
-      "trailingPE": 13.681318,
-      "forwardPE": 19.749992,
-      "priceToBook": 2.1101694,
-      "evToEbitda": 14.883,
-      "dividendYieldPct": 4.82,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 64,
-      "growthFundamentalScore": 64,
-      "balanceSheetScore": 38,
-      "cashflowScore": 62,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 55,
-      "fundamentalScore": 58,
-      "fundamentalRisk": 61,
-      "riskFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Debt is more than twice cash on hand."
-        },
-        {
-          "severity": "MEDIUM",
-          "text": "Revenue is shrinking (-10.2% year-on-year)."
-        }
-      ],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:01.947638+00:00"
+      "analysedAt": "2026-12-28T17:44:02.237858+00:00"
     },
     {
       "ticker": "GMG",
@@ -1241,7 +1147,7 @@
       "returnOnEquityPct": 11.5159996,
       "returnOnAssetsPct": 4.603,
       "trailingPE": 22.112782,
-      "forwardPE": 18.429626,
+      "forwardPE": 18.426857,
       "priceToBook": 2.410458,
       "evToEbitda": 25.9,
       "dividendYieldPct": 1.0199999,
@@ -1257,7 +1163,7 @@
       "fundamentalRisk": 35,
       "riskFlags": [],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:02.224998+00:00"
+      "analysedAt": "2026-12-28T17:44:02.701851+00:00"
     },
     {
       "ticker": "SEK",
@@ -1310,7 +1216,158 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:02.497007+00:00"
+      "analysedAt": "2026-12-28T17:44:03.247233+00:00"
+    },
+    {
+      "ticker": "S32",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 21010208768.0,
+      "revenue": 5939999744.0,
+      "revenueGrowthPct": 1.0999999999999999,
+      "earningsGrowthPct": null,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 15.606,
+      "profitMarginPct": 18.689821182943604,
+      "operatingCashflow": 1634000000.0,
+      "freeCashflow": -13375000.0,
+      "cash": 2134000000.0,
+      "debt": 1851000064.0,
+      "netCash": 282999936.0,
+      "debtToEquityPct": 19.055,
+      "currentRatio": 2.435,
+      "quickRatio": 1.66,
+      "returnOnEquityPct": 11.405,
+      "returnOnAssetsPct": 4.106,
+      "trailingPE": 13.457143,
+      "forwardPE": 19.068827,
+      "priceToBook": 1.5298576,
+      "evToEbitda": 16.914,
+      "dividendYieldPct": 2.77,
+      "annualDilutionPct": null,
+      "cashRunwayYears": 159.55140186915887,
+      "profitabilityScore": 73,
+      "growthFundamentalScore": 52,
+      "balanceSheetScore": 81,
+      "cashflowScore": 50,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 57,
+      "fundamentalScore": 65,
+      "fundamentalRisk": 42,
+      "riskFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Free cash flow is negative."
+        }
+      ],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:44:03.653964+00:00"
+    },
+    {
+      "ticker": "ORG",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 21448208384.0,
+      "revenue": 15612000256.0,
+      "revenueGrowthPct": -10.2,
+      "earningsGrowthPct": 119.0,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 8.545,
+      "profitMarginPct": 8.598467254993034,
+      "operatingCashflow": 1916999936.0,
+      "freeCashflow": 818625024.0,
+      "cash": 866000000.0,
+      "debt": 5006000128.0,
+      "netCash": -4140000128.0,
+      "debtToEquityPct": 49.398,
+      "currentRatio": 1.089,
+      "quickRatio": 0.847,
+      "returnOnEquityPct": 15.698,
+      "returnOnAssetsPct": 3.9920002,
+      "trailingPE": 13.681318,
+      "forwardPE": 19.749992,
+      "priceToBook": 2.1101694,
+      "evToEbitda": 14.883,
+      "dividendYieldPct": 4.82,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 64,
+      "growthFundamentalScore": 64,
+      "balanceSheetScore": 38,
+      "cashflowScore": 62,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 55,
+      "fundamentalScore": 58,
+      "fundamentalRisk": 61,
+      "riskFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Debt is more than twice cash on hand."
+        },
+        {
+          "severity": "MEDIUM",
+          "text": "Revenue is shrinking (-10.2% year-on-year)."
+        }
+      ],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:44:04.068588+00:00"
+    },
+    {
+      "ticker": "NXT",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 10123781120.0,
+      "revenue": 496492000.0,
+      "revenueGrowthPct": 19.400000000000002,
+      "earningsGrowthPct": null,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": -7.278999999999999,
+      "profitMarginPct": 16.535750251762334,
+      "operatingCashflow": 99887000.0,
+      "freeCashflow": -1722313856.0,
+      "cash": 875977984.0,
+      "debt": 3367548928.0,
+      "netCash": -2491570944.0,
+      "debtToEquityPct": 55.252,
+      "currentRatio": 1.861,
+      "quickRatio": 1.801,
+      "returnOnEquityPct": 1.6019999999999999,
+      "returnOnAssetsPct": -0.28400002,
+      "trailingPE": 95.071434,
+      "forwardPE": -47.827805,
+      "priceToBook": 1.6587737,
+      "evToEbitda": 66.646,
+      "dividendYieldPct": 0.0,
+      "annualDilutionPct": null,
+      "cashRunwayYears": 0.5086053165910314,
+      "profitabilityScore": 68,
+      "growthFundamentalScore": 79,
+      "balanceSheetScore": 47,
+      "cashflowScore": 0,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 14,
+      "fundamentalScore": 48,
+      "fundamentalRisk": 85,
+      "riskFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Debt is more than twice cash on hand."
+        },
+        {
+          "severity": "MEDIUM",
+          "text": "Free cash flow is negative."
+        },
+        {
+          "severity": "HIGH",
+          "text": "Estimated cash runway is only about 0.5 years at the current FCF burn rate."
+        },
+        {
+          "severity": "MEDIUM",
+          "text": "High trailing P/E (95.1x)."
+        }
+      ],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:44:04.539885+00:00"
     },
     {
       "ticker": "ZIP",
@@ -1363,7 +1420,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:02.752413+00:00"
+      "analysedAt": "2026-12-28T17:44:05.070731+00:00"
     },
     {
       "ticker": "DMP",
@@ -1424,64 +1481,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:03.097019+00:00"
-    },
-    {
-      "ticker": "NXT",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 10123781120.0,
-      "revenue": 496492000.0,
-      "revenueGrowthPct": 19.400000000000002,
-      "earningsGrowthPct": null,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": -7.278999999999999,
-      "profitMarginPct": 16.535750251762334,
-      "operatingCashflow": 99887000.0,
-      "freeCashflow": -1722313856.0,
-      "cash": 875977984.0,
-      "debt": 3367548928.0,
-      "netCash": -2491570944.0,
-      "debtToEquityPct": 55.252,
-      "currentRatio": 1.861,
-      "quickRatio": 1.801,
-      "returnOnEquityPct": 1.6019999999999999,
-      "returnOnAssetsPct": -0.28400002,
-      "trailingPE": 95.071434,
-      "forwardPE": -47.827805,
-      "priceToBook": 1.6587737,
-      "evToEbitda": 66.646,
-      "dividendYieldPct": 0.0,
-      "annualDilutionPct": null,
-      "cashRunwayYears": 0.5086053165910314,
-      "profitabilityScore": 68,
-      "growthFundamentalScore": 79,
-      "balanceSheetScore": 47,
-      "cashflowScore": 0,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 14,
-      "fundamentalScore": 48,
-      "fundamentalRisk": 85,
-      "riskFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Debt is more than twice cash on hand."
-        },
-        {
-          "severity": "MEDIUM",
-          "text": "Free cash flow is negative."
-        },
-        {
-          "severity": "HIGH",
-          "text": "Estimated cash runway is only about 0.5 years at the current FCF burn rate."
-        },
-        {
-          "severity": "MEDIUM",
-          "text": "High trailing P/E (95.1x)."
-        }
-      ],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:03.351552+00:00"
+      "analysedAt": "2026-12-28T17:44:05.527707+00:00"
     },
     {
       "ticker": "ANZ",
@@ -1521,7 +1521,7 @@
       "fundamentalRisk": 40,
       "riskFlags": [],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:03.613702+00:00"
+      "analysedAt": "2026-12-28T17:44:05.939930+00:00"
     },
     {
       "ticker": "NEC",
@@ -1578,47 +1578,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:03.923621+00:00"
-    },
-    {
-      "ticker": "CBA",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 269331922944.0,
-      "revenue": 29365000192.0,
-      "revenueGrowthPct": 6.5,
-      "earningsGrowthPct": 10.4,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 55.852000000000004,
-      "profitMarginPct": 35.95156167284277,
-      "operatingCashflow": -86123003904.0,
-      "freeCashflow": null,
-      "cash": 213133000704.0,
-      "debt": 346637991936.0,
-      "netCash": -133504991232.0,
-      "debtToEquityPct": null,
-      "currentRatio": null,
-      "quickRatio": null,
-      "returnOnEquityPct": 13.857000999999999,
-      "returnOnAssetsPct": 0.7779999999999999,
-      "trailingPE": 24.70859,
-      "forwardPE": 23.923695,
-      "priceToBook": 3.4220533,
-      "evToEbitda": null,
-      "dividendYieldPct": 3.1300000000000003,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 87,
-      "growthFundamentalScore": 60,
-      "balanceSheetScore": 40,
-      "cashflowScore": 0,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 48,
-      "fundamentalScore": 50,
-      "fundamentalRisk": 44,
-      "riskFlags": [],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:04.186478+00:00"
+      "analysedAt": "2026-12-28T17:44:06.385064+00:00"
     },
     {
       "ticker": "DRO",
@@ -1663,7 +1623,47 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:04.445093+00:00"
+      "analysedAt": "2026-12-28T17:44:06.823639+00:00"
+    },
+    {
+      "ticker": "CBA",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 269331922944.0,
+      "revenue": 29365000192.0,
+      "revenueGrowthPct": 6.5,
+      "earningsGrowthPct": 10.4,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 55.852000000000004,
+      "profitMarginPct": 35.95156167284277,
+      "operatingCashflow": -86123003904.0,
+      "freeCashflow": null,
+      "cash": 213133000704.0,
+      "debt": 346637991936.0,
+      "netCash": -133504991232.0,
+      "debtToEquityPct": null,
+      "currentRatio": null,
+      "quickRatio": null,
+      "returnOnEquityPct": 13.857000999999999,
+      "returnOnAssetsPct": 0.7779999999999999,
+      "trailingPE": 24.70859,
+      "forwardPE": 23.923695,
+      "priceToBook": 3.4220533,
+      "evToEbitda": null,
+      "dividendYieldPct": 3.1300000000000003,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 87,
+      "growthFundamentalScore": 60,
+      "balanceSheetScore": 40,
+      "cashflowScore": 0,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 48,
+      "fundamentalScore": 50,
+      "fundamentalRisk": 44,
+      "riskFlags": [],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:44:07.485680+00:00"
     },
     {
       "ticker": "AMC",
@@ -1686,7 +1686,7 @@
       "quickRatio": 0.694,
       "returnOnEquityPct": 9.2530005,
       "returnOnAssetsPct": 3.505,
-      "trailingPE": 18.715975,
+      "trailingPE": 18.771513,
       "forwardPE": 15.023737,
       "priceToBook": 1.7504457,
       "evToEbitda": 12.677,
@@ -1712,47 +1712,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:04.706217+00:00"
-    },
-    {
-      "ticker": "REA",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 21216301056.0,
-      "revenue": 1976899968.0,
-      "revenueGrowthPct": null,
-      "earningsGrowthPct": null,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 49.527,
-      "profitMarginPct": 30.770947227490797,
-      "operatingCashflow": 771400000.0,
-      "freeCashflow": 515700000.0,
-      "cash": 392700000.0,
-      "debt": 75600000.0,
-      "netCash": 317100000.0,
-      "debtToEquityPct": 3.961,
-      "currentRatio": 2.169,
-      "quickRatio": 1.953,
-      "returnOnEquityPct": 34.877,
-      "returnOnAssetsPct": 21.285999,
-      "trailingPE": 31.915356,
-      "forwardPE": 25.146454,
-      "priceToBook": 11.167517,
-      "evToEbitda": 21.067,
-      "dividendYieldPct": 2.1300000999999997,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 94,
-      "growthFundamentalScore": 50,
-      "balanceSheetScore": 79,
-      "cashflowScore": 100,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 39,
-      "fundamentalScore": 75,
-      "fundamentalRisk": 35,
-      "riskFlags": [],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:05.018197+00:00"
+      "analysedAt": "2026-12-28T17:44:07.923553+00:00"
     },
     {
       "ticker": "MQG",
@@ -1792,7 +1752,47 @@
       "fundamentalRisk": 40,
       "riskFlags": [],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:05.285131+00:00"
+      "analysedAt": "2026-12-28T17:44:08.347725+00:00"
+    },
+    {
+      "ticker": "REA",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 21216301056.0,
+      "revenue": 1976899968.0,
+      "revenueGrowthPct": null,
+      "earningsGrowthPct": null,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 49.527,
+      "profitMarginPct": 30.770947227490797,
+      "operatingCashflow": 771400000.0,
+      "freeCashflow": 515700000.0,
+      "cash": 392700000.0,
+      "debt": 75600000.0,
+      "netCash": 317100000.0,
+      "debtToEquityPct": 3.961,
+      "currentRatio": 2.169,
+      "quickRatio": 1.953,
+      "returnOnEquityPct": 34.877,
+      "returnOnAssetsPct": 21.285999,
+      "trailingPE": 31.915356,
+      "forwardPE": 25.146454,
+      "priceToBook": 11.167517,
+      "evToEbitda": 21.067,
+      "dividendYieldPct": 2.1300000999999997,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 94,
+      "growthFundamentalScore": 50,
+      "balanceSheetScore": 79,
+      "cashflowScore": 100,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 39,
+      "fundamentalScore": 75,
+      "fundamentalRisk": 35,
+      "riskFlags": [],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:44:08.770330+00:00"
     },
     {
       "ticker": "BHP",
@@ -1832,7 +1832,7 @@
       "fundamentalRisk": 38,
       "riskFlags": [],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:05.553883+00:00"
+      "analysedAt": "2026-12-28T17:44:09.192726+00:00"
     },
     {
       "ticker": "RIO",
@@ -1877,7 +1877,64 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:05.821029+00:00"
+      "analysedAt": "2026-12-28T17:44:09.612773+00:00"
+    },
+    {
+      "ticker": "APA",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 14552638464.0,
+      "revenue": 3003000064.0,
+      "revenueGrowthPct": -12.3,
+      "earningsGrowthPct": 53.6,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 35.564,
+      "profitMarginPct": 7.792207792207792,
+      "operatingCashflow": 1252000000.0,
+      "freeCashflow": 135750000.0,
+      "cash": 1647000064.0,
+      "debt": 14188999680.0,
+      "netCash": -12541999616.0,
+      "debtToEquityPct": 525.713,
+      "currentRatio": 1.364,
+      "quickRatio": 1.135,
+      "returnOnEquityPct": 8.72,
+      "returnOnAssetsPct": 3.3259999999999996,
+      "trailingPE": 63.312504,
+      "forwardPE": 37.989876,
+      "priceToBook": 4.9681215,
+      "evToEbitda": 12.586,
+      "dividendYieldPct": 5.53,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 61,
+      "growthFundamentalScore": 62,
+      "balanceSheetScore": 0,
+      "cashflowScore": 60,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 27,
+      "fundamentalScore": 31,
+      "fundamentalRisk": 100,
+      "riskFlags": [
+        {
+          "severity": "HIGH",
+          "text": "High debt-to-equity (526%)."
+        },
+        {
+          "severity": "MEDIUM",
+          "text": "Debt is more than twice cash on hand."
+        },
+        {
+          "severity": "MEDIUM",
+          "text": "Revenue is shrinking (-12.3% year-on-year)."
+        },
+        {
+          "severity": "MEDIUM",
+          "text": "High trailing P/E (63.3x)."
+        }
+      ],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:44:10.140967+00:00"
     },
     {
       "ticker": "FMG",
@@ -1917,7 +1974,7 @@
       "fundamentalRisk": 35,
       "riskFlags": [],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:06.106687+00:00"
+      "analysedAt": "2026-12-28T17:44:10.599602+00:00"
     },
     {
       "ticker": "MIN",
@@ -1966,56 +2023,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:06.369734+00:00"
-    },
-    {
-      "ticker": "MP1",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 4121959680.0,
-      "revenue": 312187008.0,
-      "revenueGrowthPct": 47.4,
-      "earningsGrowthPct": null,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": -10.2740005,
-      "profitMarginPct": -12.49251250052052,
-      "operatingCashflow": 82072000.0,
-      "freeCashflow": -139969504.0,
-      "cash": 436003008.0,
-      "debt": 106395000.0,
-      "netCash": 329608008.0,
-      "debtToEquityPct": 10.625,
-      "currentRatio": 2.226,
-      "quickRatio": 2.162,
-      "returnOnEquityPct": -6.61,
-      "returnOnAssetsPct": -2.325,
-      "trailingPE": null,
-      "forwardPE": 18.098543,
-      "priceToBook": 3.486828,
-      "evToEbitda": 787.895,
-      "dividendYieldPct": 0.0,
-      "annualDilutionPct": null,
-      "cashRunwayYears": 3.114985732892216,
-      "profitabilityScore": 35,
-      "growthFundamentalScore": 100,
-      "balanceSheetScore": 86,
-      "cashflowScore": 0,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 56,
-      "fundamentalScore": 58,
-      "fundamentalRisk": 49,
-      "riskFlags": [
-        {
-          "severity": "MEDIUM",
-          "text": "Free cash flow is negative."
-        },
-        {
-          "severity": "MEDIUM",
-          "text": "Company is currently loss-making on reported profit margin."
-        }
-      ],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:06.636592+00:00"
+      "analysedAt": "2026-12-28T17:44:11.166423+00:00"
     },
     {
       "ticker": "GOLD",
@@ -2077,149 +2085,56 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:07.166534+00:00"
+      "analysedAt": "2026-12-28T17:44:12.152837+00:00"
     },
     {
-      "ticker": "APA",
+      "ticker": "MP1",
       "status": "OK",
       "financialCurrency": "AUD",
-      "marketCap": 14552638464.0,
-      "revenue": 3003000064.0,
-      "revenueGrowthPct": -12.3,
-      "earningsGrowthPct": 53.6,
+      "marketCap": 4121959680.0,
+      "revenue": 312187008.0,
+      "revenueGrowthPct": 47.4,
+      "earningsGrowthPct": null,
       "grossMarginPct": 0.0,
-      "operatingMarginPct": 35.564,
-      "profitMarginPct": 7.792207792207792,
-      "operatingCashflow": 1252000000.0,
-      "freeCashflow": 135750000.0,
-      "cash": 1647000064.0,
-      "debt": 14188999680.0,
-      "netCash": -12541999616.0,
-      "debtToEquityPct": 525.713,
-      "currentRatio": 1.364,
-      "quickRatio": 1.135,
-      "returnOnEquityPct": 8.72,
-      "returnOnAssetsPct": 3.3259999999999996,
-      "trailingPE": 63.312504,
-      "forwardPE": 37.989876,
-      "priceToBook": 4.9681215,
-      "evToEbitda": 12.586,
-      "dividendYieldPct": 5.53,
+      "operatingMarginPct": -10.2740005,
+      "profitMarginPct": -12.49251250052052,
+      "operatingCashflow": 82072000.0,
+      "freeCashflow": -139969504.0,
+      "cash": 436003008.0,
+      "debt": 106395000.0,
+      "netCash": 329608008.0,
+      "debtToEquityPct": 10.625,
+      "currentRatio": 2.226,
+      "quickRatio": 2.162,
+      "returnOnEquityPct": -6.61,
+      "returnOnAssetsPct": -2.325,
+      "trailingPE": null,
+      "forwardPE": 18.098543,
+      "priceToBook": 3.486828,
+      "evToEbitda": 787.895,
+      "dividendYieldPct": 0.0,
       "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 61,
-      "growthFundamentalScore": 62,
-      "balanceSheetScore": 0,
-      "cashflowScore": 60,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 27,
-      "fundamentalScore": 31,
-      "fundamentalRisk": 100,
-      "riskFlags": [
-        {
-          "severity": "HIGH",
-          "text": "High debt-to-equity (526%)."
-        },
-        {
-          "severity": "MEDIUM",
-          "text": "Debt is more than twice cash on hand."
-        },
-        {
-          "severity": "MEDIUM",
-          "text": "Revenue is shrinking (-12.3% year-on-year)."
-        },
-        {
-          "severity": "MEDIUM",
-          "text": "High trailing P/E (63.3x)."
-        }
-      ],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:07.432586+00:00"
-    },
-    {
-      "ticker": "NAB",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 111600173056.0,
-      "revenue": 20694999040.0,
-      "revenueGrowthPct": -3.1,
-      "earningsGrowthPct": 10.299999999999999,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 52.432995999999996,
-      "profitMarginPct": 27.904969564822384,
-      "operatingCashflow": -59692998656.0,
-      "freeCashflow": null,
-      "cash": 176705994752.0,
-      "debt": 293140987904.0,
-      "netCash": -116434993152.0,
-      "debtToEquityPct": null,
-      "currentRatio": null,
-      "quickRatio": null,
-      "returnOnEquityPct": 9.6920006,
-      "returnOnAssetsPct": 0.5459999999999999,
-      "trailingPE": 18.116161,
-      "forwardPE": 15.300615,
-      "priceToBook": 1.7819176,
-      "evToEbitda": null,
-      "dividendYieldPct": 4.7399998,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 82,
-      "growthFundamentalScore": 52,
-      "balanceSheetScore": 40,
+      "cashRunwayYears": 3.114985732892216,
+      "profitabilityScore": 35,
+      "growthFundamentalScore": 100,
+      "balanceSheetScore": 86,
       "cashflowScore": 0,
       "dilutionScore": 70,
-      "valuationFundamentalScore": 61,
-      "fundamentalScore": 49,
-      "fundamentalRisk": 44,
-      "riskFlags": [],
-      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:07.722689+00:00"
-    },
-    {
-      "ticker": "WBC",
-      "status": "OK",
-      "financialCurrency": "AUD",
-      "marketCap": 115780829184.0,
-      "revenue": 21738000384.0,
-      "revenueGrowthPct": -6.4,
-      "earningsGrowthPct": 0.1,
-      "grossMarginPct": 0.0,
-      "operatingMarginPct": 50.092000000000006,
-      "profitMarginPct": 30.002642240620048,
-      "operatingCashflow": -73051996160.0,
-      "freeCashflow": null,
-      "cash": 123785003008.0,
-      "debt": 267832000512.0,
-      "netCash": -144046997504.0,
-      "debtToEquityPct": null,
-      "currentRatio": null,
-      "quickRatio": null,
-      "returnOnEquityPct": 9.46,
-      "returnOnAssetsPct": 0.592,
-      "trailingPE": 17.035177,
-      "forwardPE": 15.84964,
-      "priceToBook": 1.6301997,
-      "evToEbitda": null,
-      "dividendYieldPct": 4.54,
-      "annualDilutionPct": null,
-      "cashRunwayYears": null,
-      "profitabilityScore": 85,
-      "growthFundamentalScore": 45,
-      "balanceSheetScore": 40,
-      "cashflowScore": 0,
-      "dilutionScore": 70,
-      "valuationFundamentalScore": 61,
-      "fundamentalScore": 48,
-      "fundamentalRisk": 52,
+      "valuationFundamentalScore": 56,
+      "fundamentalScore": 58,
+      "fundamentalRisk": 49,
       "riskFlags": [
         {
           "severity": "MEDIUM",
-          "text": "Debt is more than twice cash on hand."
+          "text": "Free cash flow is negative."
+        },
+        {
+          "severity": "MEDIUM",
+          "text": "Company is currently loss-making on reported profit margin."
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:07.986803+00:00"
+      "analysedAt": "2026-12-28T17:44:12.597598+00:00"
     },
     {
       "ticker": "JHX",
@@ -2264,7 +2179,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:08.264164+00:00"
+      "analysedAt": "2026-12-28T17:44:13.038417+00:00"
     },
     {
       "ticker": "PLS",
@@ -2304,7 +2219,47 @@
       "fundamentalRisk": 32,
       "riskFlags": [],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:08.525168+00:00"
+      "analysedAt": "2026-12-28T17:44:13.507593+00:00"
+    },
+    {
+      "ticker": "NAB",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 111600173056.0,
+      "revenue": 20694999040.0,
+      "revenueGrowthPct": -3.1,
+      "earningsGrowthPct": 10.299999999999999,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 52.432995999999996,
+      "profitMarginPct": 27.904969564822384,
+      "operatingCashflow": -59692998656.0,
+      "freeCashflow": null,
+      "cash": 176705994752.0,
+      "debt": 293140987904.0,
+      "netCash": -116434993152.0,
+      "debtToEquityPct": null,
+      "currentRatio": null,
+      "quickRatio": null,
+      "returnOnEquityPct": 9.6920006,
+      "returnOnAssetsPct": 0.5459999999999999,
+      "trailingPE": 18.116161,
+      "forwardPE": 15.300615,
+      "priceToBook": 1.7819176,
+      "evToEbitda": null,
+      "dividendYieldPct": 4.7399998,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 82,
+      "growthFundamentalScore": 52,
+      "balanceSheetScore": 40,
+      "cashflowScore": 0,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 61,
+      "fundamentalScore": 49,
+      "fundamentalRisk": 44,
+      "riskFlags": [],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:44:13.957229+00:00"
     },
     {
       "ticker": "WES",
@@ -2353,7 +2308,52 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:08.807802+00:00"
+      "analysedAt": "2026-12-28T17:44:14.349291+00:00"
+    },
+    {
+      "ticker": "WBC",
+      "status": "OK",
+      "financialCurrency": "AUD",
+      "marketCap": 115780829184.0,
+      "revenue": 21738000384.0,
+      "revenueGrowthPct": -6.4,
+      "earningsGrowthPct": 0.1,
+      "grossMarginPct": 0.0,
+      "operatingMarginPct": 50.092000000000006,
+      "profitMarginPct": 30.002642240620048,
+      "operatingCashflow": -73051996160.0,
+      "freeCashflow": null,
+      "cash": 123785003008.0,
+      "debt": 267832000512.0,
+      "netCash": -144046997504.0,
+      "debtToEquityPct": null,
+      "currentRatio": null,
+      "quickRatio": null,
+      "returnOnEquityPct": 9.46,
+      "returnOnAssetsPct": 0.592,
+      "trailingPE": 17.035177,
+      "forwardPE": 15.84964,
+      "priceToBook": 1.6301997,
+      "evToEbitda": null,
+      "dividendYieldPct": 4.54,
+      "annualDilutionPct": null,
+      "cashRunwayYears": null,
+      "profitabilityScore": 85,
+      "growthFundamentalScore": 45,
+      "balanceSheetScore": 40,
+      "cashflowScore": 0,
+      "dilutionScore": 70,
+      "valuationFundamentalScore": 61,
+      "fundamentalScore": 48,
+      "fundamentalRisk": 52,
+      "riskFlags": [
+        {
+          "severity": "MEDIUM",
+          "text": "Debt is more than twice cash on hand."
+        }
+      ],
+      "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
+      "analysedAt": "2026-12-28T17:44:14.853273+00:00"
     },
     {
       "ticker": "WOW",
@@ -2406,7 +2406,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:09.102821+00:00"
+      "analysedAt": "2026-12-28T17:44:15.414888+00:00"
     },
     {
       "ticker": "LTR",
@@ -2451,7 +2451,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:09.364844+00:00"
+      "analysedAt": "2026-12-28T17:44:15.911088+00:00"
     },
     {
       "ticker": "BRN",
@@ -2500,12 +2500,7 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:09.625367+00:00"
-    },
-    {
-      "ticker": "ETPMAG",
-      "status": "NOT_APPLICABLE",
-      "reason": "Exchange-traded product; company balance-sheet analysis is not meaningful."
+      "analysedAt": "2026-12-28T17:44:16.389656+00:00"
     },
     {
       "ticker": "WBT",
@@ -2550,7 +2545,12 @@
         }
       ],
       "source": "Yahoo Finance reported financial modules/time-series; derived ratios preferred over convenience percentages",
-      "analysedAt": "2026-12-25T14:45:10.158185+00:00"
+      "analysedAt": "2026-12-28T17:44:16.811212+00:00"
+    },
+    {
+      "ticker": "ETPMAG",
+      "status": "NOT_APPLICABLE",
+      "reason": "Exchange-traded product; company balance-sheet analysis is not meaningful."
     }
   ]
 }
